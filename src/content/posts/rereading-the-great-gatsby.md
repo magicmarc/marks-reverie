@@ -19,9 +19,9 @@ My resistance began with the book itself. Here was a supposed classic of America
 
 Then there was Gatsby. He lied about his origins and his education, deceiving the very people whose friendship he sought. I was apparently meant to grieve when his desires came to nothing, but I felt little sympathy. Could money buy him friends? He loved a married woman; did becoming rich entitle him to expect her to abandon her husband and child? And if she would not love him, must it end in death? None of this moved me. I could see little that was great about the book.
 
-On this second reading, something shifted. I began to see both the novel and Gatsby himself differently.
+On this second reading, something shifted.
 
-A classic need not offer a lesson, nor must it furnish us with a model of virtue. What draws me to this book now is its fidelity to human nature. There are no paragons of selflessness here, no Lei Fengs. Everyone has their failings. Apart from Gatsby, whose portrait is so deeply coloured by the narrator's feelings, the characters reveal a detachment, even a coldness, that is all too recognisable. It is this recognition that makes sympathy possible. *The Great Gatsby* is a classic not because it promotes some noble ideal, but because it captures a human tragedy amid economic prosperity.
+A classic need not offer a lesson, nor must it furnish us with a model of virtue. What draws me to this book now is its fidelity to human nature. There are no paragons of selflessness here, no Lei Fengs. Apart from Gatsby, whose portrait is so deeply coloured by the narrator's feelings, the characters reveal a detachment, even a coldness, that is all too recognisable. It is this recognition that makes sympathy possible. *The Great Gatsby* is a classic not because it promotes some noble ideal, but because it captures a human tragedy amid economic prosperity.
 
 Looking back, I wonder whether the film adaptation also led me astray. For all the drama in this story, there are limits to what the screen can convey. The director's attention seems to have settled on Gatsby's mansion and his parties, and the production spared little expense in bringing them to life. Their splendour matters in the novel, certainly. On screen, though, it swells until it threatens to become the subject itself, as if the story existed to show us just how magnificent a house could be.
 
@@ -31,7 +31,7 @@ The novel, too, dwells lavishly on the mansion. Yet its opulence carries more th
 
 And then there is Gatsby himself. I now feel tenderness and regret for this “rich man who lies,” precisely because he is no moral exemplar. He is a tragic figure in a golden age.
 
-He lies because he wants to be accepted into the upper class. In those days, “nouveau riche” was an insult. Perhaps it still is. A man might possess an immense fortune, yet without the right birth or education he could still be dismissed as uncultured, despised by people of established pedigree who had less money than he did. Money cannot buy everything. Being rich is not enough; you also have to appear well-bred and cultured. So Gatsby claims that Oxford is a family tradition, and that his inheritance was so large he scarcely knew what to do with it. To spend money you have earned is somehow vulgar; to spend money you have inherited is a mark of distinction.
+He lies because he wants to be accepted into the upper class. In those days, “nouveau riche” was an insult. Perhaps it still is. A man might possess an immense fortune, yet without the right birth or education he could still be dismissed as uncultured, despised by people of established pedigree who had less money than he did. Being rich is not enough; you also have to appear well-bred and cultured. So Gatsby claims that Oxford is a family tradition, and that his inheritance was so large he scarcely knew what to do with it. To spend money you have earned is somehow vulgar; to spend money you have inherited is a mark of distinction.
 
 His fortune may, of course, have come from dishonourable dealings. The novel leaves much unsaid, but we can imagine businesses of doubtful respectability, and people hurt along the way. Yet we are told of no criminal record, no conviction or prison sentence.
 
@@ -51,7 +51,7 @@ What he fails to see is that, by the time they meet again, they have reached dif
 
 Gatsby has only just arrived in a social class where his footing is still uncertain. Daisy was born there. Love is no longer her central concern, though it still matters; nor is money, though she has not outgrown her taste for comfort. She has spent years in this marriage. There is her daughter, the families on both sides, the web of their social connections. She has her grievances against her husband, and her lingering feelings for Gatsby. But these are not enough to make her abandon the familiar for the wholly unknown. What would a grander house really change? What, even, does her husband's infidelity change? Neither can tip the balance decisively. At most, they disturb it for a while, leaving a few tremors behind.
 
-Their reunion begins, then, from different places. Towards the end, Nick condemns Daisy's coldness and cruelty. At this point in my own life, I find I can understand her. They have never truly belonged to the same class, and now they are at different stages of life as well. How could their lives readily become one?
+Towards the end, Nick condemns Daisy's coldness and cruelty. At this point in my own life, I find I can understand her. They have never truly belonged to the same class, and now they are at different stages of life as well. How could their lives readily become one?
 
 The novel is, in this sense, an exploration of money and class. Wealth matters, but it cannot necessarily unsettle the class order. Even in a rising America, even for someone who has climbed to the summit of wealth, the passage from one class to another remains that unreachable green light across the water.
 
@@ -69,4 +69,4 @@ Tom, Daisy's husband, is also richly drawn, as are the others, though I won't dw
 
 One last thing I wanted to remember. My boss and I have seldom found much common ground outside work, but this week we discovered that we both love this book. We ended up talking about it for a long time.
 
-He said he especially enjoys considering the conflict between “old money” and “new money” against the backdrop of that golden age. It made me smile to find, so unexpectedly, something we could share. That doesn't happen often with us. I wanted to put it down here.
+He said he especially enjoys considering the conflict between “old money” and “new money” against the backdrop of that golden age. It made me smile to find, so unexpectedly, something we could share. I wanted to put it down here.
