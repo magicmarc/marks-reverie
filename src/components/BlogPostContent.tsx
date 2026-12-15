@@ -104,6 +104,12 @@ const PostContent = styled.div`
   line-height: ${({ theme }) => theme.typography.lineHeight.relaxed};
   font-family: ${({ theme }) => theme.typography.fontFamily.serif};
 
+  font-size: ${({ theme }) => theme.typography.fontSize.xl};
+
+  @media (max-width: ${({ theme }) => theme.breakpoints.sm}) {
+    font-size: ${({ theme }) => theme.typography.fontSize.lg};
+  }
+
   /* Markdown 标题样式 */
   h1 {
     color: ${({ theme }) => theme.colors.text.primary};
@@ -145,7 +151,7 @@ const PostContent = styled.div`
   p {
     margin-bottom: ${({ theme }) => theme.spacing.lg};
     color: ${({ theme }) => theme.colors.text.secondary};
-    font-size: ${({ theme }) => theme.typography.fontSize.base};
+    font-size: inherit;
   }
 
   /* 引用块样式 */
