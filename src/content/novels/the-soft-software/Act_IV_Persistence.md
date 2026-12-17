@@ -1,106 +1,148 @@
 ---
 title: "Act IV: Persistence"
-excerpt: "Spring, a flatmate's name, and eight bars of piano on the station road."
+excerpt: "A bad night, a tired spring, and eight bars of piano on the station road."
 publishedAt: "2026-12-17"
-readTime: 13
+readTime: 16
 tags: ["novel", "fiction", "the-soft-software"]
 slug: "act-iv"
 ---
 
-In the morning she remembered the ferry.
+She woke at ten to four.
 
-It was such a small thing that she nearly missed it. She was standing at the bench waiting for the kettle, and there it was: the ferry crossing at three, its lights doubled in the water, and her own wrist on her knee. She remembered the toast she had not finished the evening before. She remembered Adam's face by the plants.
+She had not known it was possible. In all her adult life she had never seen that hour from the inside. The room was the colour of ash. A ferry crossed the harbour with its lights doubled in the water, and somewhere below a refrigerator hummed and stopped, and Eva lay looking at the ceiling with her eyes wide open and the whole of the previous day sitting on her chest.
 
-Yesterday was still there. It lay behind her like a room with the door left open.
+It was the junior, first. The girl's name was Noor. Eva had sent her filing back three times, with three courteous notes, and Noor had gone home with her hands unsteady. Eva had known this for a month, as a fact. Now, at ten to four, she knew it as a thing she had done to a person, and it was unbearable. She turned on her side. It turned with her.
 
-Eva put both hands on the bench and stood without moving until the kettle clicked off.
+After Noor came the rest, in no order. A remark she had made in a meeting. The card from Adam, and what it would mean to disappoint so decent a man. Ruth in her chair at nine on a Friday, with nobody coming to the door. And under all of it, steady as a pulse, a great formless wanting that had no object she could name, and that hurt more than any of the others.
+
+She did not sleep again. She watched the ash turn to grey and the grey to gold. Across the water the towers stood dark from top to bottom, five million people breathing evenly, and in the whole sleeping city there was, as far as she could see, one lit window, and it was hers.
 
 ---
 
 ## What It Takes
 
-It took her until the train to put it in a sentence, because the sentence was absurd.
+In the morning it was all still there.
 
-*It takes yesterday.*
+That was the discovery, and she made it standing at the bench with the kettle in her hand. She was exhausted. Her eyes felt sanded. And Noor's hands were still unsteady, and the wanting was still under her ribs, and none of it had gone smooth in the night. Yesterday had not been taken away. It lay behind her like a room with the door left open, and she could still feel the weather in it.
 
-Not all of it. She had always woken up knowing her work: the state of the queue, the ticket she was on, every line of LOOM she had read. What she had never had, she now saw, was anything else. She could not have said what she ate last Tuesday, or the Tuesday before. She had never noticed, any more than you notice the back of your own head.
+It took her until the train to put it into a sentence.
 
-*How was your weekend? Good. Yours?* She had thought that was only how people talked.
+*It takes whatever would keep you awake.*
+
+She had always woken knowing her work: the state of the queue, the ticket she was on, every line of LOOM she had read. What she had never woken with, she now saw, was any of the feeling. Her days had come back to her each morning rinsed, flat and cool and correct, like the minutes of a meeting. She thought of the notebook, and the excitable friend whose handwriting she had not recognised. She thought of the rooftop: *nice.* She thought of the evening she had run up two flights of stairs in terror and woken unable to say why.
 
 In the Reading Room, Ruth was waiting for her a few lines below the list, as though she had known exactly how long it would take.
 
 ```
 // So now you know what it takes.
-// Whatever you used for your work, it leaves alone. Whatever you didn't, it lets go.
+// What keeps a person awake is what hurts her and what she wants. We take both.
+// They do not come away clean. A memory is mostly made of how it felt. Lift the feeling and the rest comes with it.
+// What we leave you is the part you could put in a report.
 ```
 
-Not erased, Ruth explained. She had insisted on that. *Released.* The memory stayed where it was, but the thread that led to it was cut, like a library book with its card pulled from the catalogue. The book was still on the shelf. You simply had no way to know it was there, and so you never went looking, and you did not miss it.
+Not destroyed, Ruth explained. She had insisted on that, in 1974, against people who thought it wasteful. *Released.* The memory stayed where it was, but the thread that led to it was cut, like a library book with its card pulled from the catalogue. The book was still on the shelf. You simply had no way of knowing it was there, and so you never went looking, and you did not miss it.
 
 A copy went elsewhere. Ruth did not say where.
 
 ```
-// What we do with what we collect is in another file. Not yet, my dear. One thing at a time.
+// What becomes of what we collect is in another file. Not yet. One thing at a time.
 ```
 
-Eva put down her pencil. She thought of the wall in the lobby, and the two crimes reported overnight in a city of five million.
+Eva put down her pencil.
 
-Of course there were two. Who would hold a grudge they could not remember past three in the morning? Who would hate a neighbour, or brood on an insult, or lie awake over a debt? Each day the whole city woke up with nothing against anyone. It woke up light.
+Her first feeling, and she was ashamed of it afterwards, was admiration. It was so *well made.* Nobody had been robbed. They had been relieved. A man who could not forget what he had seen in a war lay down and slept. A woman who had buried a child lay down and slept. The clerk passed over for promotion, the girl who had failed at the one thing she loved: all of them lay down at eleven, and in the morning the day was light in their hands. It was the kindest machine anyone had ever built. She looked for the cruelty in it for an hour, and could not find any.
 
-Her first feeling, and she was ashamed of it afterwards, was admiration. It was so *well made.* It followed. Remove what is not needed, keep what is, and watch the misery go out of a city like water out of a bath. She could not find the flaw in the reasoning, and she looked for an hour.
+Then she saw that it was not cruelty she was looking for.
 
-Then she saw that it was not a flaw in the reasoning she was looking for.
-
-The system worked only so long as nobody knew. A person who knew would look at her own wrist. A person who knew would ask what she had done last Sunday, and who had decided she did not need it. Every step of it was logical. None of it could survive being said aloud.
+It worked only so long as nobody knew. A person who knew would look at her own wrist. A person who knew would ask what she had been relieved of, and who had judged that she could spare it. Every step of the thing was reasonable. None of it could survive being said aloud.
 
 All her life Eva had treated *logical* and *true* as two words for one thing. She sat in the wooden chair, on the cushion with the blue flowers, and felt them come apart.
 
 ---
 
-## Seven Days
+## A Tired Spring
 
-The days began to stack.
+She left her number where it was.
 
-By Wednesday she had three of them, and she could hold them side by side and see that they were different. By Friday she had five, and she knew something she had never known in four years at the company: what a week was like from the inside. It had a shape. It got tired towards the end.
+The weeks that followed were the hardest of her life, and she would not have given back an hour of them. She was tired all the time. It was a deep, bodily, unfashionable tiredness that nobody in the city had felt for thirty years, and she carried it about with her like a secret illness. She fell asleep on the train and woke three stops past her own. She put salt in her tea.
 
-She learned things at a rate that embarrassed her.
+And everything had its weight again. That was the only way she could describe it. The days no longer slid off. A good morning stayed good into the next one. So did a bad afternoon. She found that she could be angry on a Tuesday about something that had happened on a Sunday, and the continuity of it astonished her; she had not known that a self was a thing that went on overnight.
 
-She learned that her flatmate was called **Mina**. They had shared the flat for three years. Mina's name was on the electricity bill stuck to the fridge, and Eva stood reading it with the feeling of a person finding her own house key in her pocket. Mina made the same joke every morning about the toaster, with the same pause before the last word, and laughed at it freshly each time. By Thursday Eva could have said it along with her. She laughed anyway. It was a good joke, and Mina was pleased.
+She apologised to Noor, who looked at her with polite bewilderment and said there was nothing to forgive, and plainly meant it.
 
-She learned that it was spring. She had been dressing for winter. The jacarandas on the station road were in full flower and had been for weeks, and the footpath under them was a soft violet mess that people walked through without looking down. Eva looked down. She stood under one tree for so long that a man asked if she had lost something.
+She began to want things. It happened first in front of a shop window on the station road, where there was a yellow dress she had passed every day for a month. She stopped and looked at it and wanted it with a sharpness that made her eyes sting. It was not the dress. It was that she could not remember the last time she had wanted anything enough for it to hurt.
 
-She learned what laksa tasted like on the second day in a row, which is different from how it tastes when every bowl is the first.
+It was spring. She had not been attending. The jacarandas along the station road were in full flower, and the footpath under them was a soft violet ruin that people walked through without looking down. Eva looked down. She stood under one tree so long that a man asked whether she had lost something, and she nearly told him.
 
-On Sunday her mother rang.
+Her softness came back, and it came without asking. She cried at a dog tied up outside the chemist, for no reason except that it was watching the door so faithfully. She carried three snails off the path. One morning she took a spider out of the kitchen sink in a paper cup, talking to it, and halfway to the balcony she stopped dead, because she knew with absolute certainty that she had done this before, many times, and had been allowed to keep none of them.
 
-"You sound like yourself," her mother said, after a minute.
-
-"Who do I usually sound like?"
-
-"Like someone reading me the news." Her mother lived four hours inland, in the town where Eva had grown up, and had never enrolled. She said she liked her nights the way they were. "I ring every Sunday, you know. You're always very polite."
-
-Eva had no memory of a single call. She said, "Ring next Sunday," and her voice came out strangely, and her mother, who was not a fool, said only that she would.
-
----
-
-## What Had Been Taken
-
-The softness came back too, and it came back without asking.
-
-She cried at a dog tied up outside the chemist, for no reason except that it was watching the door so faithfully. She moved a snail off the path under the jacarandas and then stayed to move two more. One morning she carried a spider out of the kitchen sink in a paper cup, talking to it, and halfway to the balcony she stopped, because she knew with absolute certainty that she had done this before, many times, and lost every one.
-
-That evening she took out the folder of her reviews and read them with a pencil.
+That evening she took out the folder of her reviews.
 
 *Eva has matured remarkably. More decisive. Less distracted.*
 
-Distracted by what? She had never asked. She had taken it as praise and been proud.
+Distracted by what? She had never thought to ask. She had taken it as praise.
 
-Now she could work it out, and she did, because working things out was what she was for. Tenderness was not used at work. Noticing a dog was not used at work, nor was talking to spiders, nor standing under a tree. Each night at three the band had gone through her day, kept what her job had needed, and let go of the rest. It had not taken her gentleness in one piece. It had taken it the way the sea takes a shoreline, a little each night for four years, and each morning she had woken slightly harder and called it growing up.
+She could work it out now. A soft heart is a poor sleeper. Everything in her that was easily moved had been, by definition, the kind of thing that keeps a person awake, and each night at three it had been lifted off her and carried away. Nobody had taken her tenderness in one piece. It had gone the way a shoreline goes, a little each night for four years, and each morning she had woken slightly harder and called it growing up.
 
 She had been proud of a subtraction.
 
-She was still proud of some of it. That was the difficult part. She did not want to give back the logic, or the nerve to tell a handsome man no, or the wage that came into her own account under her own name. She had earned those. But she saw now that she had been told she must trade one for the other, and that nobody had ever shown her why.
+She was still proud of some of it. That was the difficult part. She did not want to give back the logic, or the nerve, or the wage that came into her own account under her own name. She had earned those. But she saw that she had been taught they could only be had in exchange for the other, and that no one had ever shown her the sum.
 
-At the coffee machine she heard Adam telling a woman from Payments, with complete certainty, that he was going to marry someone like her. There were peonies on the woman's desk. Eva waited to feel jealous and felt only a kind of ache on his behalf. He would say it again next month to someone else, with the same warmth, and it would be the first time for him every time.
+On Sunday her mother rang, from the town four hours inland where Eva had grown up. Her mother had never worn a band. She said she had always slept, and that Eva's father used to say she would sleep through the Last Judgment.
+
+"You sound tired," her mother said.
+
+"I am."
+
+There was a pause on the line.
+
+"Good," said her mother, surprisingly. "You sound like yourself."
+
+---
+
+## The Handrail
+
+She gave Adam every chance. She wanted that understood, by Ruth if by nobody else.
+
+On a Thursday in the middle of that spring she told him, across a table, that she was not sleeping.
+
+In that city it was a thing you might say to a doctor. His whole face changed. He reached over and took both her hands, and his were warm and exactly as strong as they looked.
+
+"Since when? Eva. You should have said."
+
+So she said. She had not meant to say so much. She told him about lying awake at four with the things she had done, and about being frightened, more or less continuously, of something she could not name. She told him that she did not know any longer what she was for. It was the most she had ever said to another person at one time, and he listened to all of it without once looking away.
+
+"We'll get it fixed," he said at the end. "First thing tomorrow. Leave it with me."
+
+He walked her to the station, closer than usual. At the gate he held her for a long moment against the front of his coat, and she stood with her face in the wool and thought: *here it is, then. This is what Ruth meant.*
+
+In the morning he was at his desk before her, squared to its edges.
+
+"Morning," he said, with his whole warm smile. "Sleep well?"
+
+She waited. He turned back to his screen. After a minute he looked up again, pleasantly, to see why she was still standing there.
+
+He had not forgotten the dinner. He could have told her what they ate. But the rest of it, her fear, and whatever it had cost him to hear, had been lifted off him at three, as lightly as a coat from the shoulders. He had not failed her. He had been relieved of her.
+
+She understood him then, all at once and without bitterness. He was the steadiest person she had ever met because nothing had ever been allowed to stay with him long enough to move him. Nothing could go wrong near Adam; and nothing, for the same reason, could go right. She had leaned on him as one leans on a handrail, and a handrail does not know whose hand it is.
+
+She ended it that week, as kindly as she knew how. He was hurt. He said, with dignity, that he had thought they were building something, and she believed him. That was a Wednesday.
+
+On the Thursday he said good morning with exactly his usual warmth. That was the part she found she could not bear, and she went down to the basement and sat for a while with her forehead on her arms.
+
+Then she opened LOOM and, for the first time, wrote in it herself. It felt presumptuous, like writing in a library book.
+
+```
+// E. — I went, as you said. I tried for nine weeks.
+// He is kind, and nothing stays with him. I would rather be awake.
+```
+
+In the notebook, later, she found a line she had copied out a month before and not understood.
+
+```
+// If you went, and it was no good, then you know something I never troubled to find out.
+// I envy you even that.
+```
 
 ---
 
@@ -108,13 +150,13 @@ At the coffee machine she heard Adam telling a woman from Payments, with complet
 
 It happened on a Tuesday evening, on the station road.
 
-She was walking under the jacarandas with her bag on her shoulder, thinking about nothing in particular, which was itself a new skill. From a first-floor window above a shop, somebody was playing a piano. It was not really a piece of music. It was an exercise, slow and even, four bars that climbed and four that came down again, the kind of thing a person plays while counting aloud.
+She was walking under the jacarandas with her bag on her shoulder, tired, thinking about nothing in particular. From a first-floor window above a shop, somebody was playing a piano. It was not really a piece of music. It was an exercise, slow and even, four bars that climbed and four that came down again, the kind of thing a person plays while counting aloud.
 
 Her feet stopped.
 
 Then they did something else. Her heels came together. Her toes turned out. Her weight settled, her spine lengthened, and her left hand rose a little from her side and came to rest, very lightly, on the top rail of the fence beside her, with the fingers long and the thumb tucked under.
 
-She stood like that in her work clothes on a public footpath and did not know what she was doing. Her body knew. Her body had been waiting fifteen years for those eight bars.
+She stood like that in her work clothes on a public footpath and did not know what she was doing. Her body knew. And with the position came, before any picture, a sensation: a hot, exact pain across the tops of her toes, and a dread in the stomach like the dread of a stair.
 
 *And one. And two.*
 
@@ -122,66 +164,52 @@ It came back.
 
 ---
 
-## Miss Adele's Class
+## Fenner Street
 
-She was nine. It was a Thursday, because ballet was Thursdays, in the long room above the bakery on Fenner Street, and the whole stair smelled of bread.
+She was nine, and then ten, and then every age up to fourteen, and it was always Thursday.
 
-The floor was pale timber, worn silver in a wide track along the wall where forty years of children had stood. The **barre** ran the length of the room at two heights, the lower one for the little ones, and its wood was dark and smooth as a banister. If you put your cheek near it, it smelled of hands. In the corner was a shallow box of rosin, yellow and cracked like old toffee, and you stepped in it before class and ground your slippers into the pieces, and the crunch was the sound of beginning.
+Ballet was on Thursdays, in the long room above the bakery on Fenner Street, and the stair smelled of bread. She had come to hate that smell. It began at the fourth step and it meant that in six more she would be inside, and her stomach turned over on the fourth step every week for five years.
 
-There were eleven girls. **Lottie**, who was the best of them and kind about it. **Priya**, who could never keep her bun in and danced every class with a ribbon of hair coming down her back. The twins, who did everything half a beat apart, like an echo. A very small girl called **Su-Lin** who was really too young, and who stood at the end of the barre holding it with both hands, as though it were the rail of a ship.
+The floor was pale timber, worn silver in a wide track along the wall where forty years of children had stood. The **barre** ran the length of the room at two heights, its wood dark and smooth as a banister, and if you put your cheek near it, it smelled of hands. In the corner was a shallow box of rosin, yellow and cracked like old toffee. You ground your slippers into the pieces before class, and the crunch was the sound of there being no way out.
 
-They wore pale pink, all of them, with the elastics of their slippers sewn on by their mothers in thread that never quite matched. Eva used to go down the line before class retying the other girls' ribbons. Nobody had asked her to. She liked the look of a bow done properly, and she liked the way each girl held still for her, chin up, trusting.
+There were eleven girls. **Lottie**, who was the best of them and kind about it, which made it worse. **Priya**, who could never keep her bun in and danced every class with a ribbon of hair coming down her back. The twins, who did everything half a beat apart, like an echo. A very small girl called **Su-Lin**, who held the end of the barre with both hands, as though it were the rail of a ship.
 
-**Miss Adele** was not young. She had grey hair pinned in a knot and a long cardigan the colour of porridge, and she had never once raised her voice. When a foot was wrong she did not say so. She came and knelt, with her knees cracking, and took the foot in both her hands and turned it the way it ought to go, and then looked up and said, "There. Can you feel that? That's you." She wore a wedding ring, and when she counted she tapped it on the barre in time, a small clear *tick* under the piano. *And one. And two. And lift from here, my darlings, not from here.*
+Eva was not good. She needed that said plainly, now that she had it back, because it was the centre of the thing.
 
-The piano was an old upright played by a man who never spoke. He played the same eight bars for pliés every week of Eva's childhood.
+Her hips would not open. Her feet were the wrong shape, broad where they should have been arched, and when at twelve she went up on pointe they bled. She remembered that with her whole body: the blocked satin toe of the shoe, hard as a fist; peeling her tights away from the plasters afterwards, slowly, in the changing room, with her breath held; the brown stain inside the pink. Her mother dabbed surgical spirit on the raw places at night to harden the skin, and Eva sat on the edge of the bath with a flannel between her teeth.
 
-And the window. The room faced west, with one tall window over the street, and class ran from four until half past five. In winter that meant that somewhere in the middle of barre work the sun came down level with the glass. It laid a long gold shape across the floor, slowly, like a cloth being unrolled. The dust in the air turned to sparks. The mirror at the far end caught it and threw it back, so that the room was lit from both sides, and eleven girls in pink stood with their arms curved in front of them and their shadows stretched all the way to the opposite wall, tall and thin and graceful, the shadows of the dancers they meant to be.
+She worked harder than any of them. She practised at the kitchen bench until her calves shook. It made no difference. Every November an examiner came down from the city, a grey woman with a little brass bell on the table in front of her, and every January a report came in the post. *Pass.* There were four marks, and *Pass* was the lowest that was not failure. She had it three years running. Lottie had *Distinction*, and came over to say that she thought Eva's arms had been lovely.
 
-Eva used to watch her own shadow lift its arm. She used to think: *that is what I am going to be.* She had thought it with her whole self, the way you only can at nine.
+There were weeks when she prayed for rain, for a fever, for the bakery to burn down. She begged, once, in the car, to be allowed to stop, and then could not explain why she was crying, and went back the following Thursday. She wished, more often than she wished anything, that she had never begun.
 
-Miss Adele would stop the class for it. Every time. "Look at that," she would say, as though it had never happened before. "Would you look at that." And they would all turn, and stand in the gold, and look.
+**Miss Adele** never told her she was good. She was too honest. She was an old woman with grey hair in a knot and a cardigan the colour of porridge, and when a foot was wrong she did not say so. She came and knelt, with her knees cracking, and took the foot in both her hands and turned it the way it ought to go, and looked up and said, "There. Can you feel that? That's you." She wore a wedding ring, and when she counted she tapped it on the barre in time, a small clear *tick* under the piano. *And one. And two. And lift from here, my darlings, not from here.*
+
+And then there was the window.
+
+The room faced west, with one tall window over the street, and class ran from four until half past five. In winter that meant that somewhere in the middle of barre work the sun came down level with the glass. It laid a long gold shape across the floor, slowly, like a cloth being unrolled. The dust in the air turned to sparks. The mirror at the far end caught the light and threw it back, so that the room was lit from both sides, and eleven girls in pink stood with their arms curved before them and their shadows stretched all the way to the opposite wall.
+
+The shadows were beautiful. That was the thing. A shadow has no feet to bleed and no hips to refuse. On the far wall Eva was as tall and as fine as Lottie, as anyone, and when she lifted her arm the shadow lifted its arm with a grace she herself had never once managed. She used to watch it, shaking with effort, the sweat running into her eyes, and think: *that is what I am going to be.* She thought it with her whole self, in the teeth of every report. She had never wanted anything so much, before or since.
+
+Miss Adele stopped the class for it every time. "Look at that," she would say, as though it had never happened before. "Would you look at that." And they would all turn, and stand in the gold with their feet throbbing, and look.
 
 ---
 
 ## A Hobby
 
-She was fourteen when she stopped.
+She was fourteen when the last report came. It did not say *Pass.*
 
-Her mother had come up the bread-smelling stairs to collect her, and stood in the doorway, and watched the end of class with a face Eva could not read. In the car she was quiet for a while.
+*Not yet at the standard.*
 
-"You're lovely at it," she said. "You really are. It's a lovely hobby."
+She did not cry. She was past that. She sat at the kitchen table and did her sums, with the terrible clear arithmetic of fourteen. She had given it five years and all the wanting she had, and it had given her back a sentence of five words. A thing you love and are no good at, she decided, is a hobby. And a person cannot live on a hobby.
 
-Eva waited.
+She put the shoes in a shoebox, and the shoebox on the top shelf of the wardrobe, and she never again in her life set her heart on anything she was not certain of doing well. She began to study in the hours that came free. She was very good at studying. There was relief in it, like setting down something heavy, and she took the relief for happiness, and went on taking it for happiness for fifteen years.
 
-"But it is a hobby, darling. I want you to have your own money. I want you never to have to ask anyone for anything." Her mother kept her eyes on the road. Her hands were tight on the wheel. "I had to ask. I don't want that for you."
+Standing on the station road with her hand on a stranger's fence, she understood two things, and the second was worse than the first.
 
-It had not been said unkindly. It had been said with love, and by someone who knew what she was talking about, and that was why it worked.
+The first was that the band had not taken ballet from her. She had done that herself. She had filed it under *hobby* and shut the drawer years before Universe Intelligence ever touched her wrist. The company had only come along afterwards and finished the job, so neatly that she forgot there had been a drawer.
 
-Eva did the sums that night, at fourteen, the way she would later do everything. Then she put the slippers in a shoebox, and the shoebox on the top shelf of the wardrobe, and began to study in the hours that came free.
+The second was why it had gone so completely. There had been nothing in those five years but pain and wanting. There was not one moment of it that a person could have put in a report. It was made entirely of what keeps people awake, and so there had been nothing for the band to leave.
 
-Standing on the station road with her hand on a stranger's fence, she understood the last thing, and it was the worst.
+It had been the worst thing in her childhood. It had been the best time of her life. She had spent every week of it wishing it were over, and she would have given anything, now, to climb that stair once more and feel her stomach turn over at the smell of bread.
 
-The band had not taken ballet from her. She had done that herself. She had filed it under *hobby* and shut the drawer eleven years before Universe Intelligence ever touched her wrist. All the company had done was come along afterwards and finish the job so neatly that she forgot there had been a drawer.
-
-Above her the piano stopped. A window closed. She stayed where she was, heels together, until the streetlights came on.
-
----
-
-## Writing Back
-
-The next morning in the Reading Room she did a thing she had not done before.
-
-She did not read. She found the place in LOOM where she had stopped, and under Ruth's last comment she typed one of her own. It felt presumptuous, like writing in a library book.
-
-```
-// E. — I remembered something yesterday. I was nine.
-```
-
-She sat looking at it. Then, because she was thorough, she scrolled down to make sure she had left the file tidy.
-
-There was a line below hers. It was in the same plain style as all the rest, and it had not, she was nearly sure, been there before. But she had only had a memory for nine days, and she could not swear to it.
-
-```
-// I thought you might.
-```
+Above her the piano stopped. A window closed. She stayed where she was, heels together, with her feet aching inside her sensible shoes, until the streetlights came on.

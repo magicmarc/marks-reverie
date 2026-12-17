@@ -2,20 +2,32 @@
 title: "Act I: Hello, World"
 excerpt: "Eva has the job she always wanted. A routine task sends her down to the oldest machine in the building."
 publishedAt: "2026-12-17"
-readTime: 10
+readTime: 11
 tags: ["novel", "fiction", "the-soft-software"]
 slug: "act-i"
 ---
 
 Eva liked things to be where they belonged.
 
-She liked a drawer that shut properly and a list with every line ticked. She liked the moment at the end of a day when the last thing was put back and a desk was only a desk again. As a small girl she had arranged her pencils by length, and then, feeling sorry for the shortest one out on the end, had moved it to the middle where it would have company.
+She liked a drawer that shut properly and a list with every line ticked. She liked the hour at the end of a day when the last thing had been put back and a desk was only a desk again, bare and quiet under the lamp. As a small girl she had arranged her pencils by length, and then, feeling sorry for the shortest one out on the end, had moved it to the middle where it would have company.
 
-She had never grown out of either half of that. She wanted things in order, and she wanted nothing left out. If you had asked her what she hoped to do with her life, she would have said, a little shyly, that she would like to be of use.
+She had never grown out of either half of that. She wanted things in order, and she could not bear for anything to be left out. If you had asked her what she hoped to do with her life, she would have said, a little shyly, that she would like to be of use.
 
-So she had wanted to work at Universe Intelligence, where keeping things in order was the whole of the business, and the order was for everybody's good.
+So she had wanted, for as long as she had wanted anything, to work at Universe Intelligence.
 
-It occupied the tallest building on the harbour, a column of pale glass that caught the morning before anything else in the city did. In the lobby, a wall three floors high showed the numbers. *Crimes reported overnight: 2. Children in school today: 99.8%.* Beneath them, in letters small enough to seem modest, was the company's only slogan: *A lighter world.*
+---
+
+## The Tired Years
+
+There had been a time, before Eva was born, when the city did not sleep.
+
+Her mother still spoke of it the way people speak of a drought. Nobody could say when it had begun. Work had grown until it no longer fitted inside the day, and then it had followed people home, up the stairs and into bed with them, and lain down between husbands and wives. At three in the morning the towers along the harbour were lit from top to bottom, and behind every lit window someone lay rigid on a pillow, drafting tomorrow, regretting yesterday, counting what was owed and what was hoped for. The chemists stayed open all night. People spoke of being tired the way they spoke of the weather, without expecting it to change.
+
+Universe Intelligence had changed it.
+
+The company made one thing, and gave it away. It was a band, finer than a hair, that sat beneath the skin of the left wrist and left a pale line there like an old scar. You wore it, and you slept. That was all anyone needed to know about it, and it was all most people did know. You lay down at eleven and the day slid from you like a coat from the shoulders, and you woke at seven with the light on the ceiling and nothing on your mind.
+
+The company's building was the tallest on the harbour, a column of pale glass that caught the morning before anything else in the city did. In the lobby, a wall three floors high showed a single line, renewed each dawn. *Last night the city slept for 8 hours and 6 minutes.* Beneath it, in letters small enough to seem modest, was the only slogan the company had ever used: *A lighter world.*
 
 Every morning Eva stood in front of that wall for a few seconds with her coffee. She did not think of it as a ritual. She thought of it as checking the work.
 
@@ -23,17 +35,17 @@ Every morning Eva stood in front of that wall for a few seconds with her coffee.
 
 ## The Records
 
-What Universe Intelligence kept in order was records.
+Her own part in it was the records.
 
-Everyone enrolled with the company had one, and nearly everyone in the city was enrolled. It was free, and most people liked the sleep band that came with it. Each night new entries arrived in their millions, from every counter and clinic and classroom in the city, as Eva supposed. Each morning they had to be filed, labelled, checked against the old ones and put where they belonged. That was her department. Its name was Records Integrity. The floors above called it housekeeping, and did not mean it kindly.
+Everyone who wore the band had one. Each night, from five million sleepers, new entries came in, and each morning they had to be filed, labelled, checked against the old ones and put where they belonged. That was Eva's department. Its name was Records Integrity. The floors above called it housekeeping, and did not mean it kindly.
 
 Eva did not mind. She liked housekeeping.
 
-She liked the morning queue, long and untidy, and the same queue at five o'clock with nothing in it. She liked finding a record filed under the wrong number and carrying it, so to speak, back to its own shelf. She thought of each one as belonging to somebody. She did not know whose, and it did not matter. It was theirs, it had been left in her care, and nothing left in Eva's care got lost.
+She liked the morning queue, long and untidy, and the same queue at five o'clock with nothing in it. She liked finding a record that had strayed under the wrong number and carrying it, so to speak, back to its own shelf. She thought of each one as belonging to somebody: a stranger asleep in some room across the water, who had left this in her keeping without knowing her name. She did not need them to know. Nothing left in Eva's care got lost.
 
-And the records were for something. That was the phrase on the plaque in the lobby: *for the research of humanity.* Other floors did the research. They put questions to the records, and the answers were the reason for the numbers on the wall, the reason there was almost no crime and almost every child was at a desk. Eva never asked the questions. She kept the shelves the whole good enterprise stood on, and kept them immaculate, and went home each evening knowing she had been of use to five million people.
+And the records were for something. A brass plaque by the lifts said so: *Kept in trust, for the research of humankind.* Other floors did the research. They put their questions to the records, and out of the answers came next year's band, a little better than this year's, and another minute on the wall. Eva never asked the questions. She kept the shelves the whole good enterprise stood on, and kept them immaculate, and rode the train home in the evenings with the plain contentment of someone who has been useful to five million people.
 
-She had never opened a record. Nobody did. It would have felt like going through a neighbour's letters. You did not read records; you kept them. She supposed they were what records always are: forms and dates, the paperwork of being a person.
+She had never opened a record. Nobody did. It would have felt like reading a neighbour's letters. You did not read records; you kept them. She supposed they were what the records of sleep would naturally be: hours and heartbeats, the turnings-over of the night, the small arithmetic of rest.
 
 ---
 
@@ -43,11 +55,11 @@ There was a second reason she had wanted the job, and it was a rule. She could n
 
 *A woman earns her own living. Everything else is a hobby.*
 
-She applied it to most things. Cooking was a hobby. Novels were a hobby. The harbour, the jacarandas along the station road, the question of whether to call her mother on Sunday: all of it went into a drawer marked *entertainment*, to be opened when the real work was done. The real work was never quite done, and the drawer stayed shut.
+She applied it to most things. Cooking was a hobby. Novels were a hobby. The harbour, the jacarandas along the station road, the question of whether to ring her mother on Sunday: all of it went into a drawer marked *entertainment*, to be opened when the real work was done. The real work was never quite done, and the drawer stayed shut.
 
-The job answered the rule handsomely. It paid well, into her own account, under her own name. But the rule was not why she was happy there. She was happy because every morning there was something to put straight, and by evening it was straight, and somebody she would never meet was better off for it.
+The job answered the rule handsomely. It paid well, into her own account, under her own name. But the rule was not why she was happy there. She was happy because every morning there was something to put straight, and by evening it was straight, and somewhere a stranger slept the better for it.
 
-Four years of it had changed her, and she was proud of the change. She was logical now. She was pragmatic. Her quarterly reviews said so in nearly the same words each time: *Eva has matured remarkably. More decisive. Less distracted.* She kept them in a folder and reread them the way other people look at photographs.
+Four years of it had changed her, and she was proud of the change. She had been a soft girl, easily moved, the kind who cried at the ends of films and could not walk past a bird on the pavement. She was logical now. She was pragmatic. Her quarterly reviews said so in nearly the same words each time: *Eva has matured remarkably. More decisive. Less distracted.* She kept them in a folder and reread them the way other people look at photographs.
 
 "I used to be so soft," she told a new graduate once, in the lift, as if it were something she had got over.
 
@@ -61,9 +73,9 @@ She was also diligent, and this was the thing the floor knew her for.
 
 In her second week at the company she had written the first of what everyone now called *Eva's skills*: the instructions the agents ran on. How to file a record. How to label one. What to check twice, what to report, what to skip. She had kept at it for months, evenings and weekends, until there were four hundred pages of them, each one careful and complete, each one closing the gaps the last had left.
 
-Nobody filed by hand any more, or wrote code by hand either. You told your agent what you wanted, and the agent consulted Eva's skills and did it. Hers was called **Tidy**. Most people's were.
+Nobody filed by hand any more, or wrote code by hand either. You told your agent what you wanted, and the agent consulted Eva's skills and did it. Hers was called **Tidy**. Most people's were. The agents were tireless. They seemed to want the work done more than anyone in the building did, and nobody found that strange.
 
-That was four years ago, and she could not have recited them now. But when she opened one she recognised the thoroughness as her own, the way you recognise your handwriting on an old envelope.
+That was four years ago, and she could not have recited the skills now. But when she opened one she recognised the thoroughness as her own, the way you recognise your handwriting on an old envelope.
 
 "How was your weekend?" someone asked her at the coffee machine.
 
@@ -71,27 +83,31 @@ That was four years ago, and she could not have recited them now. But when she o
 
 "Good."
 
-It was a busy building. Everyone's weekend was always good, and nobody ever went into detail.
+It was a contented building. Everyone's weekend was always good, and nobody ever went into detail.
 
 ---
 
 ## Adam
 
-He arrived on a Tuesday, transferred from Forecasting, and the floor rearranged itself around him.
+He had come across from Forecasting in the winter, and the floor had steadied around him, the way a table steadies when someone slides a folded card under the short leg.
 
-**Adam** was tall and broad in the shoulder, with rolled sleeves and the kind of jaw that made other men stand up straighter. He had a low, certain voice. When he said a thing would happen, people began getting ready for it. By Wednesday he had moved three desks, renamed a meeting and decided that the team needed plants.
+**Adam** was a large, calm man with a low voice and unhurried hands. He was the first in every morning. His desk was squared to its edges. When the lifts failed he was the one who found the stairs and stood holding the door, and when a meeting ran aground he would say, "Leave it with me," and the thing would be left with him, and it would be done. He carried an umbrella on bright mornings and was usually right by the afternoon. People brought him their difficulties the way you bring a ladder to a wall.
 
-Eva noticed him the way one notices weather. She noticed his forearms. She noticed that when he laughed, he tipped his head back as though the ceiling had said something funny. She filed all of this under *entertainment* and found, to her irritation, that the drawer would not quite close.
+Eva noticed him at first as one notices a handrail. Then, one evening in June, she worked late, and the lights on the floor timed out around her, and across the dark room he looked up from his own lamp and said, "I'll walk you down."
 
-On Thursday there were peonies on her desk, and a card.
+He walked her all the way to the station, on the outside of the pavement, talking a little about nothing. On the train she realised that she had not once looked over her shoulder. She tried to think when anyone had last seen her safely to a door, and could not. The feeling stayed with her past three stops, warm and unfamiliar, like a hand held flat between the shoulder blades. She filed it under *entertainment* and found, to her irritation, that the drawer would not quite close.
 
-*Dinner. Next Thursday. I've decided. — A.*
+On Thursday there was a card on her keyboard, in square, legible handwriting.
 
-She read it twice. Nobody had ever decided anything on her behalf, and she was surprised by how restful it felt.
+*Dinner next Thursday? I've booked somewhere. — A.*
 
-"He's very sure of himself," said the woman at the next desk.
+She read it twice. Nobody had ever arranged anything on her behalf, and she was surprised by how restful it was to be arranged for.
 
-"Yes," said Eva, and put the peonies in a water glass, and looked at them more often than was efficient.
+"He's very steady," said the woman at the next desk.
+
+"Yes," said Eva.
+
+She did not answer the card that day, or the next. She was not sure that dinner was a thing she did.
 
 ---
 
@@ -99,7 +115,7 @@ She read it twice. Nobody had ever decided anything on her behalf, and she was s
 
 **Hollis**, the director, called her in that afternoon. He was a mild man in a grey cardigan who always seemed pleased to see whoever came through his door, and slightly unsure of their name.
 
-"There's a module called LOOM," he said. "Oldest thing we have. Older than the building. It was the first records system, before any of this. Nobody's opened it in forty years, and it's costing us a machine in the basement that the fire inspectors hate. I'd like it retired. You're the most careful person I've got."
+"There's a module called LOOM," he said. "Oldest thing we have. Older than the building. It was the first records system, before any of this. Nobody's opened it in thirty years, and it's costing us a machine in the basement that the fire inspectors hate. I'd like it retired. You're the most careful person I've got."
 
 "Tidy can do it in an afternoon."
 
@@ -125,20 +141,23 @@ Inside was a single desk, a terminal with a curved glass screen, and a wooden ch
 
 Eva sat down. Green letters came up out of the dark.
 
-She had not read code line by line since her training, and it was slower than she remembered. Her eyes kept trying to skip ahead to a summary that was not there. She made herself go back. One line. The next. She found that she had to breathe differently to do it.
+She had not read code line by line since her training, and she had forgotten what it asked of a person. Her eyes kept sliding ahead in search of a summary that was not there. She made herself go back. One line. Then the next. She found that she had to breathe differently to do it, lower and slower, as one breathes to thread a needle. After a while the room went quiet in a way she had not known rooms could, and there was only the line she was on, and then the one beneath it.
 
-Most of it was plain: scheduling, lists, the patient housekeeping of an old machine. She was eleven hundred lines in, and beginning to draft her sign-off in her head, when she reached the comment.
+Most of it was plain: scheduling, lists, the patient housekeeping of an old machine. The code was dated 1974 and it was very good. It was clean in the way a scrubbed table is clean. Whoever had written it could not bear, any more than Eva could, to leave a thing half done.
+
+She was eleven hundred lines in, and beginning to draft her sign-off in her head, when she reached the comment.
 
 ```
-// R., 14 March 1974
-// My dear, if you are reading this slowly, look at what runs at 3 a.m.
+// R. Calloway, November 1990
+// If you are reading this line by line, then you are my kind, and I have been waiting for you.
+// Look at what runs at 3 a.m.
 ```
 
 She read it again.
 
-It was a comment. Comments did nothing; they were notes programmers left for one another, ignored by the machine. Tidy never reported them. One of her own skills, she seemed to recall, told the agents not to bother.
+It was a comment. Comments did nothing; they were notes programmers left for one another in the margins, ignored by the machine. Tidy never reported them. One of her own skills, she seemed to recall, told the agents not to bother.
 
-But nobody wrote comments like that. Nobody wrote *my dear.*
+But nobody wrote comments like that. Nobody wrote *I have been waiting for you.*
 
 She looked up the author on the terminal's staff file, which was as old as everything else down there.
 
@@ -148,21 +167,25 @@ She looked up the author on the terminal's staff file, which was as old as every
 
 Staff number three. Dead for longer than Eva had been alive.
 
-She sat very still. It was a note, she told herself, written fifty years ago by a woman being whimsical at the end of a long day. It was not addressed to her. It could not be addressed to anyone.
+She sat very still. It was a note, she told herself, left by an old woman at the end of her working life, being whimsical on a winter afternoon. It was not addressed to her. It could not be addressed to anyone.
 
 All the same, she opened the schedule.
 
 There was only one job at three in the morning. It ran every night, on every system the company owned, and it had run every night since 1974. It was called `collection`.
 
-*Garbage collection,* she thought, with relief. The oldest chore in computing: the machine clears out the memory that nothing is using. Of course it ran at three. Everything dull ran at three.
+*Garbage collection,* she thought, with relief. The oldest chore in computing: the machine clears away whatever nothing is using. Of course it ran at three. Everything dull ran at three.
 
-She went back to the file to finish. Her eye fell on the line beneath Ruth's comment, which she was certain she had read past a minute before.
+She went back to the file to finish. Her eye fell on the line beneath the comment, which she was certain she had read past a minute before.
 
 ```
-// You went and looked me up. Good. I'm afraid it's true.
-// Don't be frightened. Come back tomorrow.
+// You went and looked me up. I would have.
+// Yes, I am dead. Don't let it put you off. Come back tomorrow.
 ```
 
 Eva stood up so quickly that the embroidered cushion slid sideways on the chair.
 
-She climbed both flights without waiting for the lift. On the train home she held her bag in her lap with both hands. That night, for the first time since she had moved into the flat, she slept with the lamp on.
+She climbed both flights without waiting for the lift. On the train home she held her bag in her lap with both hands, and at the flat she checked the lock twice, and for the first time since she had moved in she left the lamp burning by the bed.
+
+Then she slept, as she always did, for eight hours, deeply and without a dream.
+
+In the morning she remembered the comment exactly, word for word, the way she remembered everything to do with her work. What she could not recover was why she had run. She stood at the bench with her tea, turning the evening over, and found it as smooth and cool as a stone from a river. There seemed to have been nothing in it to be afraid of.
