@@ -83,7 +83,7 @@ So she closed the gap, at eight minutes to five, and wrote herself into it by na
 
 Eva looked at the rule for a long time.
 
-She had expected, somewhere at the bottom of all this, to find an enemy. There was only a young engineer in a new jacket, on the first day of the only job she had ever wanted, who meant to be the best that building had seen. She had trusted the system more than she trusted herself. She had not been wrong about the danger, either. She had only been wrong about which of them to trust.
+She had expected, somewhere at the bottom of all this, to find an enemy. There was only a young engineer in a new jacket, on the first day of a job she had wanted since she was nineteen, doing a good deal more than anyone had asked of her. She had trusted the system more than she trusted herself. She had not been wrong about the danger, either. She had only been wrong about which of them to trust.
 
 ---
 
@@ -283,7 +283,7 @@ She closed the lid, and rinsed her cup, and put it where it belonged. Then she w
 
 ## Epilogue: Soft Reference
 
-By winter she was principal engineer, the youngest the building had ever had. Hollis had put her name forward in March, and it had gone through without a question. It was what she had always wanted. As far as she could remember, it was the only thing she ever had.
+By winter she was principal engineer, the youngest the building had ever had. Hollis had put her name forward in March, and it had gone through without a question. She moved her things to the new desk on a Friday, and had them in order by ten.
 
 Her reviews had seen it coming. *Eva has matured remarkably. More decisive. Less distracted.* She kept them in a folder. In the lobby the wall showed its single line, renewed each dawn, and she stood in front of it for a few seconds every morning with her coffee, checking the work. *Last night the city slept for 8 hours and 6 minutes.*
 

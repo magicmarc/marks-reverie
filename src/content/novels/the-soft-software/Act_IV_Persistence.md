@@ -233,7 +233,7 @@ The first was that the reset had not taken ballet from her. She had done that he
 
 The second was why it had gone so completely. There had been nothing in those five years but pain and wanting. There was not one moment of it that a person could have put in a report. It was made entirely of what keeps people awake, and so there had been nothing for the reset to leave.
 
-So she had come to the city believing that the job was the whole of her ambition, the first thing and the only thing she had ever wanted. She had remembered it that way for four years. It was her second ambition. The first had been larger, and she had not been equal to it.
+So she had come to the city believing that the job was the first thing and the only thing she had ever wanted. She had remembered it that way for four years. It was the second. The first had been larger, and she had not been equal to it.
 
 It had been the worst thing in her childhood. It had been the best time of her life. She had spent every week of it wishing it were over, and she would have given anything, now, to climb that stair once more and feel her stomach turn over at the smell of bread.
 

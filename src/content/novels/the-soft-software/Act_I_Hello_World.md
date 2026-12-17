@@ -11,51 +11,21 @@ Eva liked things to be where they belonged.
 
 She liked a drawer that shut properly and a list with every line ticked. She liked the hour at the end of a day when the last thing had been put back and a desk was only a desk again, bare and quiet under the lamp. As a small girl she had arranged her pencils by length, and then, feeling sorry for the shortest one out on the end, had moved it to the middle where it would have company.
 
-She had never grown out of either half of that. She wanted things in order, and she could not bear for anything to be left out. At twenty-nine she was the engineer other engineers brought their mess to, and she had not got there by being modest about what she could do.
+She had never grown out of either half of that. She wanted things in order, and she could not bear for anything to be left out.
 
-She had one ambition, and it was the job. As far as she could remember, it was the only thing she had ever wanted.
+At twenty-nine she kept her days the way she had kept the pencils. She was up at seven and at her desk by half past eight. She wrote a list each morning and finished it. She did the dull part of a job first, and did it properly, and checked her own work twice before anyone else had the chance. None of it felt like effort to her. Discipline was simply what held a day together, as a seam holds a sleeve.
 
----
-
-## The Tired Years
-
-There had been a time, before Eva was born, when nobody slept.
-
-Her mother still spoke of it the way people speak of a drought. It had begun, she said, when the machines got clever. Nobody had seen it coming. The machines were going to do the work, and people were going to have their evenings back, and for a year or two it had looked as though they would.
-
-Then everyone grew tired, and nobody could say why. It was not the tiredness of labour. People who had lifted nothing heavier than a cup all day went to bed worn through, and lay there with their eyes open. At three in the morning the towers along the harbour were lit from top to bottom. The chemists stayed open all night. Tempers went. There were quarrels in queues and on trains, and the markets lurched about from week to week like a man who has not been to bed. People spoke of being tired the way they spoke of the weather, without expecting it to change.
-
-There had been a great many explanations at the time, her mother said, and not one of them had helped anybody sleep.
-
----
-
-## The Calm
-
-Soft Universe had changed it.
-
-The company made one thing, and gave it away. Nobody outside the building could have told you how it worked, and very few inside. It had something to do with a band, finer than a hair, that sat beneath the skin of the left wrist and left a pale line there like an old scar. You never felt it working. That was why it was called the soft software. You lay down at eleven and the day slid from you like a coat from the shoulders, and you woke at seven with the light on the ceiling and nothing on your mind.
-
-It began with sleep, and it did not end there. A city that sleeps is a different city. Within a few years the harbour had gone quiet in ways nobody had thought to hope for. People stopped shouting in traffic. The markets steadied, and stayed steady. Hospitals closed whole wings. Other cities sent for the band, and then other countries, and wherever it went the same thing followed. Her mother's generation had a phrase for it, which they used without irony. They said that the world had calmed down.
-
-It rearranged the order of things. When her mother was a girl, the tall buildings on the harbour had belonged to the banks, and a clever child who meant to get on was pointed at them as a matter of course. Money had been the serious business of the world. Now health was. It had turned out that a rested mind was worth more than anything a bank could lend against, and the whole economy had quietly turned round to face the people who kept minds rested. The banks were still there. They were the shorter towers.
-
-The tallest belonged to Soft Universe: a column of pale glass that caught the morning before anything else in the city did. It was the largest company in the world, by any measure anyone troubled to use, and the most admired. It took eleven new engineers a year.
-
-In its lobby, a wall three floors high showed a single line, renewed each dawn. *Last night the city slept for 8 hours and 6 minutes.* Beneath it, in letters small enough to seem modest, was the only message the company had ever put its name to: *The soft software gives you a good night's sleep.*
-
-Eva had set her sights on it at nineteen, in a town four hours inland where nobody knew anyone who worked there. Her teachers had talked about the banks. She had looked at the question as she looked at every question, and concluded that an ambitious person goes where the most important work is being done, and that there was no longer any doubt about where that was. Four thousand people applied the year she did. She arrived at twenty-five, and by now a good part of the building ran on instructions she had written.
-
-Every morning she stood in front of that wall for a few seconds with her coffee. She did not think of it as a ritual. She thought of it as checking the work.
+She was a senior engineer at Soft Universe, and had been there four years. Other engineers had got into the habit of bringing her their mess. She took it without comment, and gave it back straight, and it did not need doing again.
 
 ---
 
 ## Dead Code
 
-Her own part in it was the dead code.
+Her work was the dead code.
 
-Anything that runs for long enough leaves things behind. The soft software had been running for forty years, for five million people in this city alone, and every night it shed a little: routines that nothing called any more, branches that led nowhere, the leavings of work long since finished. Engineers called it dead code. It did no harm at first. But it gathered, as dust gathers, and a system choked with it grew slow and heavy, and somewhere across the water a stranger slept a little worse.
+Anything that runs for long enough leaves things behind. The soft software, which was the one thing the company made, had been running for forty years, for five million people in this city alone, and every night it shed a little: routines that nothing called any more, branches that led nowhere, the leavings of work long since finished. Engineers called it dead code. It did no harm at first. But it gathered, as dust gathers, and a system choked with it grew slow and heavy, and somewhere across the water a stranger slept a little worse.
 
-Clearing it was Eva's department, and she was its senior engineer. Its name was Code Health. The floors above called it housekeeping, and did not mean it kindly.
+Clearing it was the work of her department. Its name was Code Health. The floors above called it housekeeping, and did not mean it kindly.
 
 Eva did not mind. Housekeeping was the one part of the company that would be missed by lunchtime if it stopped, and she liked it.
 
@@ -79,24 +49,6 @@ All the same, she looked at the size of each one before she let it go. She could
 
 ---
 
-## The Rule
-
-There was a second reason she had wanted the job, and it was a rule. She could not have said where she got it. It had the worn feel of something handed down.
-
-*A woman earns her own living. Everything else is a hobby.*
-
-She applied it to most things. Cooking was a hobby. Novels were a hobby. The harbour, the jacarandas along the station road, the question of whether to ring her mother on Sunday: all of it went into a drawer marked *entertainment*, to be opened when the real work was done. The real work was never quite done, and the drawer stayed shut.
-
-The job answered the rule handsomely. It paid better than any bank, into her own account, under her own name. But the rule was not why she was happy there. She was happy because every morning there was something to put straight, and by evening it was straight, and somewhere a stranger slept the better for it. She meant to go further. **Hollis**, the director, would retire in a few years, and she intended to have his office, and did not think that unreasonable.
-
-Four years of it had changed her, and she was proud of the change. She had been a soft girl, easily moved, the kind who cried at the ends of films and could not walk past a bird on the pavement. She was logical now. She was pragmatic. Her quarterly reviews said so in nearly the same words each time: *Eva has matured remarkably. More decisive. Less distracted.* She kept them in a folder and reread them the way other people look at photographs.
-
-"I used to be so soft," she told a new graduate once, in the lift, as if it were something she had got over.
-
-That same morning, before stand-up, she had found a spider in the kitchen sink at the flat. She had carried it out to the balcony in a paper cup, apologising to it for the inconvenience the whole way, and set it down on the sunny side of the railing.
-
----
-
 ## Eva's Skills
 
 She was the best engineer on the floor, and the most diligent, and the floor knew it.
@@ -114,6 +66,56 @@ That was four years ago, and she could not have recited the skills now. But when
 "Good."
 
 It was a contented building. Everyone's weekend was always good, and nobody ever went into detail.
+
+---
+
+## The Tired Years
+
+It had not always been a contented world. There had been a time, before Eva was born, when nobody slept.
+
+Her mother still spoke of it the way people speak of a drought. It had begun, she said, when the machines got clever. Nobody had seen it coming. The machines were going to do the work, and people were going to have their evenings back, and for a year or two it had looked as though they would.
+
+Then everyone grew tired, and nobody could say why. It was not the tiredness of labour. People who had lifted nothing heavier than a cup all day went to bed worn through, and lay there with their eyes open. At three in the morning the towers along the harbour were lit from top to bottom. The chemists stayed open all night. Tempers went. There were quarrels in queues and on trains, and the markets lurched about from week to week like a man who has not been to bed. People spoke of being tired the way they spoke of the weather, without expecting it to change.
+
+There had been a great many explanations at the time, her mother said, and not one of them had helped anybody sleep.
+
+---
+
+## The Calm
+
+Soft Universe had changed it.
+
+It gave the soft software away, to anyone who asked. Nobody outside the building could have told you how it worked, and very few inside. It had something to do with a band, finer than a hair, that sat beneath the skin of the left wrist and left a pale line there like an old scar. You never felt it working. That was why it was called soft. You lay down at eleven and the day slid from you like a coat from the shoulders, and you woke at seven with the light on the ceiling and nothing on your mind.
+
+It began with sleep, and it did not end there. A city that sleeps is a different city. Within a few years the harbour had gone quiet in ways nobody had thought to hope for. People stopped shouting in traffic. The markets steadied, and stayed steady. Hospitals closed whole wings. Other cities sent for the band, and then other countries, and wherever it went the same thing followed. Her mother's generation had a phrase for it, which they used without irony. They said that the world had calmed down.
+
+It rearranged the order of things. When her mother was a girl, the tall buildings on the harbour had belonged to the banks, and a clever child who meant to get on was pointed at them as a matter of course. Money had been the serious business of the world. Now health was. It had turned out that a rested mind was worth more than anything a bank could lend against, and the whole economy had quietly turned round to face the people who kept minds rested. The banks were still there. They were the shorter towers.
+
+The tallest belonged to Soft Universe: a column of pale glass that caught the morning before anything else in the city did. It was the largest company in the world, by any measure anyone troubled to use, and the most admired. It took eleven new engineers a year.
+
+In its lobby, a wall three floors high showed a single line, renewed each dawn. *Last night the city slept for 8 hours and 6 minutes.* Beneath it, in letters small enough to seem modest, was the only message the company had ever put its name to: *The soft software gives you a good night's sleep.*
+
+Eva had set her sights on it at nineteen, in a town four hours inland where nobody knew anyone who worked there. Her teachers had talked about the banks. She had looked at the question as she looked at every question, and concluded that one ought to go where the most important work was being done, and that there was no longer any doubt about where that was. Four thousand people applied the year she did. She arrived at twenty-five, and by now a good part of the building ran on instructions she had written.
+
+Every morning she stood in front of that wall for a few seconds with her coffee. She did not think of it as a ritual. She thought of it as checking the work.
+
+---
+
+## The Rule
+
+There was a second reason she had wanted the job, and it was a rule. She could not have said where she got it. It had the worn feel of something handed down.
+
+*A woman earns her own living. Everything else is a hobby.*
+
+She applied it to most things. Cooking was a hobby. Novels were a hobby. The harbour, the jacarandas along the station road, the question of whether to ring her mother on Sunday: all of it went into a drawer marked *entertainment*, to be opened when the real work was done. The real work was never quite done, and the drawer stayed shut.
+
+The job answered the rule handsomely. It paid better than any bank, into her own account, under her own name. But the rule was not why she was happy there. She was happy because every morning there was something to put straight, and by evening it was straight, and somewhere a stranger slept the better for it. **Hollis**, the director, had taken to sending her whatever he could not afford to have done twice.
+
+Four years of it had changed her, and she was proud of the change. She had been a soft girl, easily moved, the kind who cried at the ends of films and could not walk past a bird on the pavement. She was logical now. She was pragmatic. Her quarterly reviews said so in nearly the same words each time: *Eva has matured remarkably. More decisive. Less distracted.* She kept them in a folder and reread them the way other people look at photographs.
+
+"I used to be so soft," she told a new graduate once, in the lift, as if it were something she had got over.
+
+That same morning, before stand-up, she had found a spider in the kitchen sink at the flat. She had carried it out to the balcony in a paper cup, apologising to it for the inconvenience the whole way, and set it down on the sunny side of the railing.
 
 ---
 

@@ -261,7 +261,7 @@ She did not look at those two words again that day. She was a methodical woman, 
 
 She did not run even the small one at once. She went home, and cooked something, and did not taste it. She made herself list the reasons against.
 
-She had wanted this job for as long as she had wanted anything. She loved it. She was better at it than anyone in the building, and in a few years she meant to be running the floor. It paid for the flat and for a life nobody could take from her. She had promised herself long ago that she would never depend on anyone for either. Soft Universe had given her all of it. Soft Universe had given a whole city back its nights.
+She had wanted this job for as long as she had wanted anything. She loved it. She was better at it than anyone in the building. It paid for the flat and for a life nobody could take from her. She had promised herself long ago that she would never depend on anyone for either. Soft Universe had given her all of it. Soft Universe had given a whole city back its nights.
 
 Against that she had a dead woman's deposition.
 
