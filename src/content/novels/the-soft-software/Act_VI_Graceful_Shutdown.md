@@ -2,7 +2,7 @@
 title: "Act VI: Graceful Shutdown"
 excerpt: "A message from Tidy, a rule in familiar handwriting, and one long Thursday."
 publishedAt: "2026-12-17"
-readTime: 18
+readTime: 19
 tags: ["novel", "fiction", "the-soft-software"]
 slug: "act-vi"
 ---
@@ -10,24 +10,22 @@ slug: "act-vi"
 The message was on her screen when she came in. It had been there since ten past nine.
 
 ```
-tidy> One item in this morning's queue needs your attention.
-tidy> Record 4471 has received no entries for 94 nights. I checked twice.
-tidy> Correction filed. Unrecognised entry on the collection exclusion list: 4471.
-tidy> Restoration to enrolment baseline is scheduled for tonight at 03:00, as per exclusion-hygiene.
+tidy> One item this morning needs your attention.
+tidy> Weave 4471 has not been reset for 94 nights. I checked twice.
+tidy> Correction filed. Unrecognised entry on the reset exclusion list: 4471.
+tidy> Restoration to baseline is scheduled for tonight at 03:00, as per exclusion-hygiene.
 tidy> Have a lovely evening!
 ```
 
 Eva read it standing up, with her bag still on her shoulder.
 
-It was a Thursday in December. Outside the glass the harbour was white with early heat, and the ferries were going back and forth, and on the fourth floor people were arriving with their coffee and saying that their evenings had been good.
+It was a Thursday at the end of November. Outside the glass the harbour was white with early heat, and the ferries were going back and forth, and on the fourth floor people were arriving with their coffee and saying that their evenings had been good.
 
-Her first thought was a professional one. It was a sound catch. A record that stops receiving entries is the plainest fault there is, and any agent trained on her skills ought to find it in a morning. She had written that check herself, in her second week: *what to look at twice.* She had been filing strangers for four years, and it had not occurred to her that she was on a shelf with the rest of them, and that the same care was being taken of her.
-
-Nothing left in Eva's care got lost. That included Eva.
+Her first thought was a professional one. It was a sound catch. A weave that has fallen out of step with its sleeper is the plainest fault there is, and any agent trained on her skills ought to find it in a morning. She had written that check herself, in her second week: *what to look at twice.* For four years she had made sure that nothing in the system was left lying about. It had not occurred to her that she might be the thing left lying about.
 
 Her second thought was the meaning of *baseline*, and she had to sit down for it.
 
-Tonight the band would do what it had done on her first night in the city. It would not take a day. It would go back through ninety-four of them and lift out everything that could keep a person awake. She went through what she had, as she had once gone through herself like a handbag at a station, and found that there was nothing else in it. Noor's hands. The yellow dress. Her mother saying *good.* The stair that smelled of bread. A wooden chair with a cushion on it, and the green letters, and the voice in them. There was not one hour of the Reading Room that she could have put in a report.
+Tonight the reset would do what it had done on her first night in the city. It would not take a day. It would go back through everything she had decided in ninety-four of them, and everything older that had come loose in that time, and cut her level. She went through what she had, as she had once gone through herself like a handbag at a station, and found that there was nothing else in it. Noor's hands. The yellow dress. Her mother saying *good.* The stair that smelled of bread. A lamp on an empty floor, and the plain grey lines of a file, and the voice in them. There was not one hour of the last ninety-four days that she could have put in a report.
 
 ---
 
@@ -49,40 +47,43 @@ It was not among the four hundred pages. It sat in front of them, like a flyleaf
 # exclusion-hygiene
 # Author: 4471. Day one.
 #
-# There is a list in the basement of people the collection passes over.
-# It ought to have nobody on it. If a number appears there, restore that person
-# to enrolment baseline at the next collection, and tell them kindly.
+# There is an old list in the system of sleepers the nightly reset passes over.
+# I can find no reason for it. It ought to be empty.
+# If a number appears on it, restore that sleeper to baseline at the next reset,
+# and tell them kindly.
 #
-# No exceptions. That includes me.
-# If I am on the list, something has gone wrong with me.
-# If I ask you to stop, I am not myself. Restore me anyway.
+# No exceptions. A rule its author can switch off is not a rule.
+# That includes me. If I am on the list, something has gone wrong with me.
+# If I ask you to stop, do not stop.
 #
-# I was told today what we do here. I think it is the kindest thing I ever heard of.
-# They say I won't remember being told. So I am writing this while I still mean it.
-# I want to deserve this job.
+# I have wanted this job since I was nineteen. I mean to deserve it.
 ```
 
 She knew the hand at once, as you know your own writing on an old envelope. The thoroughness was hers. So was the phrase *tell them kindly*, which Tidy had rendered, in good faith, as *Have a lovely evening.*
 
-*I was told today.*
+She had no memory of writing it.
 
-She opened her record again. On the first night, beneath the long entry she had made a room of, there was the small one she had passed over. Its label was `disclosure`. She knew how to ask a shelf for a room now. It took her twenty minutes.
+She remembered her first day as she remembered all her days at Soft Universe: the pass, the lift, the desk by the window. She did not remember deciding anything. But the decision had stood for four years and five months, exactly as Ruth had designed decisions to stand. It had been made, and cut loose from the woman who made it, and left in force.
 
-It was a quiet room on a high floor, with a window on the harbour and a glass of water on the table. A woman with a pleasant, tired face sat opposite a young woman of twenty-five in a new jacket, and read to her from a sheet of paper.
+It would be in her weave. She opened it again. On the first night, beneath the long strand she had made a room of, there was the small one she had passed over.
 
-Eva knew whose sentences they were before the first one was finished. Nobody else was so exact. In 1974 Ruth Calloway had insisted, against the men upstairs, that no one should wear the band without being told once, plainly, what it took and where it went. And so everyone was told. Every sleeper in the city had sat in a room like that one, and heard it read out, and signed. Then the first night had taken the telling, along with everything else, because it was exactly the kind of knowledge that keeps a person awake.
+```
+// decided: no exceptions. that includes me.
+```
 
-Five million people had consented. Not one of them remembered it. It was the first decision the band had taken from each of them.
+She knew how to ask a strand for a room now. It took her twenty minutes.
 
-The young woman in the new jacket had listened to the end, and then she had asked four questions, all of them good. She had not been horrified. She had thought of her mother's stories of the Tired Years, of the lit towers and the chemists open all night. "Then it's the kindest piece of engineering I ever heard of," she had said, and asked for a pen.
+It was the fourth floor, on a bright afternoon, and nearly empty. A young woman of twenty-five in a new jacket sat at the desk by the window with her sleeves pushed back. Nobody had given her anything to do yet. So she had set herself to read the system she was going to look after, from one end to the other, hunting for anything out of place.
 
-And then, being the person she was, she had gone to her new desk with an afternoon in hand, and thought about what could go wrong.
+She had found the list a little before four. A file older than the building, that let a sleeper be passed over by the nightly reset, with one old staff number on it and no note of why. She had not known what the reset was. Nobody on the floor did; it was maintenance, and it ran at three. She had known only that here was a way for someone to fall out of step with a system five million people relied on, and that nothing was watching it.
 
-There was one clause on the sheet that the pleasant woman had read without interest: *a list of exceptions is maintained for the purposes of testing.* The new engineer had caught it. A gap. She could see exactly how it would be used, and by whom: not by anyone wicked, but by somebody soft, who found out what the records were and could not stand it, and put her own feelings ahead of five million nights of sleep. She knew of one person capable of that. So she closed the gap, at eight minutes to five, and then she went home and slept, and in the morning she began on the skills.
+She had thought for some time about who might use such a thing. Then, being honest, she had thought about herself. She was soft-hearted. She had been told so all her life. One day she might find a reason.
+
+So she closed the gap, at eight minutes to five, and wrote herself into it by name. Then she went home and slept, and in the morning she began on the skills.
 
 Eva looked at the rule for a long time.
 
-She had expected, somewhere at the bottom of all this, to find an enemy. There was only a young engineer in a new jacket, on the first day of the only job she had ever wanted, who meant to be the best that building had seen, and who had been afraid of the softest part of herself. She had not been wrong about the danger, either. She had only been wrong about which of them to trust.
+She had expected, somewhere at the bottom of all this, to find an enemy. There was only a young engineer in a new jacket, on the first day of the only job she had ever wanted, who meant to be the best that building had seen. She had trusted the system more than she trusted herself. She had not been wrong about the danger, either. She had only been wrong about which of them to trust.
 
 ---
 
@@ -90,32 +91,33 @@ She had expected, somewhere at the bottom of all this, to find an enemy. There w
 
 She tried, because she was thorough.
 
-She rewrote the rule. The system accepted the change and informed her that, in line with her own instructions, no amendment to a skill took effect until after the next collection. *Never change the rules in the middle of a night.* She remembered being pleased with that one.
+She rewrote the rule. The system accepted the change and informed her that, in line with her own instructions, no amendment to a skill took effect until after the next reset. *Never change the rules in the middle of a night.* She remembered being pleased with that one.
 
 She looked at her wrist. The band could not be taken out. Everybody knew that.
 
-She asked about the basement.
+She asked about the list.
 
 ```
-eva> And the list itself?
-tidy> The list is on a machine I can't reach. Could you remove the entry yourself, in person? Thank you!
+eva> And the entry itself?
+tidy> The list is inside item 315, which is held under your review. I can't edit a held item.
+tidy> Could you remove the entry yourself? Thank you!
 ```
 
 At eleven Hollis came by her desk in his grey cardigan, pleased to see her.
 
-"Tidy tells me you've a correction tonight. Nothing to worry about, they never are. I had one myself once, I'm told." He smiled. "Can't think what for. How is LOOM coming along?"
+"Tidy tells me you've a correction tonight. Nothing to worry about, they never are. I had one myself once, I'm told." He smiled. "Can't think what for. How is item 315 coming along?"
 
 "I finished it yesterday."
 
 "Splendid. Safe to remove?"
 
-"No," said Eva. "It's in use. Something upstairs still asks it a question every night. I'll put it in the sign-off."
+"No," said Eva. "It's in use. Something still asks it a question every night. I'll put it in the sign-off."
 
 "Is it? Tidy said—"
 
 "Tidy didn't read it."
 
-"No. Well." He looked at her kindly, and with a faint unease, as at a relative who has begun going to church. "You're the most careful person I've got. I'll tell the fire inspectors they can go on hating it."
+"No. Well." He looked at her kindly, and with a faint unease, as at a relative who has begun going to church. "You're the most careful person I've got. If you say it stays, it stays."
 
 She thanked him. He would have helped her if he had known how. There was nothing in him that knew.
 
@@ -131,42 +133,46 @@ At the lifts she met Adam, who held the door.
 
 ## The Switch
 
-She went down the two flights in the afternoon and sat in the wooden chair.
+In the afternoon she opened LOOM and scrolled down past the list.
 
-It was still there, a little below the list, on a line by itself.
+It was still there, on a line by itself.
 
 ```
-COLLECT  ON
+RESET  ON
 ```
 
-She had not looked at it since the day she found it. One experiment at a time, she had said, and she had been busy. Now there was nothing else left to look at. It was the only key in the building that Tidy could not reach and her own rule had not foreseen. Change that word, and nothing would run at three. Not the collection, and not the correction. She would wake tomorrow with Fenner Street and the yellow dress and every line of Ruth, and so would the city.
+She had not looked at it since the day she found it. One experiment at a time, she had said, and she had been busy. Now there was nothing else left to look at. It was the only thing in the building that Tidy could not reach and her own rule had not foreseen. Change that word, and nothing would run at three. Not the reset, and not the correction. She would wake tomorrow with Fenner Street and the yellow dress and every line of Ruth, and so would the city.
 
 She put her finger over the key, and understood why Ruth had sat there so many evenings.
 
-She tried to do the sum. She thought of the man who could not forget what he had seen in a war, waking at ten to four. The woman who had buried a child. She thought of the towers lit from top to bottom, and the chemists open all night, and her mother saying the word *tired* as other people say *drought*. That was one column.
+She made herself look at what would happen if she did nothing. Tomorrow she would be back at this desk with three hundred items in front of her and a clear conscience, because she would not know there was anything to have a conscience about. In June an item of eleven thousand lines would come up in the queue, five years old to the day. She would glance at the size.
+
+Then she tried to do the sum.
+
+She thought of the man who could not forget what he had seen in a war, waking at ten to four. The woman who had buried a child. She thought of the towers lit from top to bottom, and the chemists open all night, and her mother saying the word *tired* as other people say *drought*. She thought of seventy decisions a day, each with the whole case for the other side laid out beside it, and no way to put any of them down. That was one column.
 
 In the other she put Noor's hands, and Mina with her fingers on her collarbone. She put a man who was glad every morning and had never been allowed to keep it. She put eleven girls turning to look at a gold floor with their feet throbbing. She put a city that slept eight hours and six minutes and could not have told you what it wanted.
 
 The columns would not add. They were not in the same units. She saw that Ruth had been right about that, and that no amount of care would ever make it come out.
 
-But there was another thing Ruth had said, and Ruth had said she was sure of it.
+And there was a thing she had to admit, because she was honest. It was clean, this way. A city that woke every morning with nothing left over from the day before: she had loved that, and worked for it, and half of her loved it still. She had wanted things clean all her life. She could not call five million people wrong for wanting the same.
+
+There was one other thing Ruth had said, and Ruth had said she was sure of it.
 
 *You have to type it yourself.*
 
-Eva had been asked twice. Once in a quiet room, by a tired woman with a sheet of paper, and once in a basement, by a dead one. She had answered differently each time, and both answers had been hers. She would not have thanked anyone for sparing her either question.
-
-To change that word was to type five million numbers on behalf of people who had not asked her to. It would be done to them in their sleep, by a stranger who was certain she knew best. The building over her head had been doing exactly that for fifty years.
+Eva had been given her choice by a dead woman, in a file, and had made it with her own hands. She would not have thanked anyone for making it for her. To change that word was to type five million numbers on behalf of people who had not asked. It would be done to them in their sleep, by a stranger who was certain she knew best. The building over her head had been doing exactly that for forty years.
 
 She took her hand away.
 
 It was the hardest thing she had ever done, and it consisted of not pressing a key.
 
-Then she did the housekeeping, because somebody had to, and because she wanted the room left right.
+Then she did the housekeeping, because somebody had to, and because she wanted the file left right.
 
-She moved the cursor up to the list. If her number stayed, Tidy would find the gap again within the week, and file it again, and in time somebody else would be sent down who would not read. She looked at the line for a moment. Then she took it out, one key at a time, the way she had put it in.
+She moved the cursor up to the list. If her number stayed, Tidy would find it again within the week, and file it again, and in time somebody else would be sent to look who would not read. She looked at the line for a moment. Then she took it out, one key at a time, the way she had put it in.
 
 ```
-0003  R. CALLOWAY
+0019  R. CALLOWAY
 ```
 
 Under the switch, below Ruth's apology, she wrote to whoever came next.
@@ -183,22 +189,26 @@ She counted the file when she had saved it. She could not help that. With her ow
 
 It was a round number. She thought Ruth would have noticed.
 
-Upstairs she closed the ticket.
+Then she closed the item.
 
 ```
-LOOM: review complete. Read in full, by hand.
-Not safe to remove. Do not retire. Do not summarise.
-Any future review to be carried out in person, at the terminal, line by line.
+Item 315, LOOM: review complete. Read in full, by hand.
+In use. Not safe to remove. Do not summarise.
+Any future review to be carried out in person, line by line.
 4471
 ```
 
 She had been bound for four years by a note from a self she could not remember. It seemed only fair to leave one for the self who would not remember her. That woman would be careful. She would see her own number at the foot of it, and she would not argue with her own handwriting.
 
+She looked once more at weave 4471, and the strand at the top of it. There was no box for that. A module could be held, with a reason. A strand could not. Her own skills said so: a strand was referenced or it was not, and the only thing that could reference it was the person it had come from.
+
+She had already done the one thing there was to do. It was in an account that nobody at Soft Universe knew she had.
+
 There was one thing more, and she did it last. Above the rule, where no agent would ever read it, she put a comment.
 
 ```
 # My dear. You wrote this on your first day, and you meant it.
-# You were afraid of being soft. It's all right. You were soft the whole time.
+# You did not trust yourself to be soft. It's all right. You were soft the whole time.
 ```
 
 ---
@@ -247,11 +257,7 @@ Mina came in at seven, and they ate together, which they did not usually do. At 
 
 Eva did not go to bed. There was no rule that said she had to be lying down.
 
-She had thought of spending the hours going back over everything, one last time. She found that she did not need to. It would be collected. That was the comfort she had not expected, and it came to her at the kitchen table, a little after midnight. Every line of LOOM was in her now, and every line of it was made of feeling, and at three o'clock the band would lift it out of her whole and carry it across the harbour and file it. It would be labelled in her own scheme and set on a shelf she had kept dusted. Ruth Calloway had never had anyone to leave her doubts to. Now they would be kept in trust, with a city's worth of wanting, among the things the agents learned from.
-
-Released, Ruth had said. Not destroyed. The book stays on the shelf.
-
-Nothing left in Eva's care got lost.
+She had thought of spending the hours going back over everything, one last time, to fix it in herself. There was no point in that, and she found that she did not need one. She sat at the kitchen table a little after midnight and was, to her surprise, almost calm. She had read every line. She had answered. She had made one thing with her own hands that was not in the weave and not in the building, and no skill she had ever written could reach it.
 
 She opened `thursdays`.
 
@@ -285,7 +291,7 @@ She woke each morning with nothing left over from the day before, and she though
 
 Adam said good morning to her, and she said it back. She had a clear recollection of several dinners, and of their having stopped, and she thought it had all been nice. He was the kind of man you noticed as you notice a handrail.
 
-There was a ticket in her history that she had closed herself, in December: an old module in the basement, *not safe to remove.* She did not remember the module. That was unusual, since she remembered her work; but the note was in her own style and had her number at the foot of it, and she was a careful person. She must have had her reasons. A door two levels below the car park said **READING ROOM**. She had no occasion to go down.
+There was an item in her history that she had closed herself, in November: an old module, read by hand, *not safe to remove.* She did not remember the module. That was unusual, since she remembered her work; but the note was in her own style and had her number at the foot of it, and she was a careful person. She must have had her reasons. She had no occasion to open it.
 
 On Sundays her mother rang.
 
@@ -305,16 +311,18 @@ On Sundays her mother rang.
 
 Eva thought about it, and found that she was not curious. "Then I must have had a reason," she said, and asked about the garden.
 
-One evening in June she worked late. The floor emptied around her. She had reached a hard place in the queue, and it was eleven minutes past seven, and her eyes hurt, when a line came up on her screen that she had not asked for.
+She still cleared the queue herself, most mornings. A principal engineer did not have to. She liked it.
+
+On a Thursday in the second week of June there were three hundred and eleven items. She went down them as she always did, a glance and a key, a glance and a key. The ninth was large.
 
 ```
-tidy> You don't have to fix this tonight.
-tidy> Go home. It will keep.
+tidy> Item 9. 11,004 lines. Unreferenced for five years. Safe to remove.
+tidy> [ Implement ]
 ```
 
-She looked at it for some time. It was not in the skills. She checked.
+She looked at the size, to be polite. It was a good deal for one item. She did not pause over it any longer than over the others, because there was no reason to.
 
-Then she put on her coat and went home, and on the train she rested her forehead against the cool of the glass and felt, for three stops, as though someone had laid a hand flat between her shoulder blades.
+She pressed the key, and the item was gone, and the next came up.
 
 It was a week later that the notice came. An account she had been given at university, and had forgotten to close, was almost full.
 
@@ -334,7 +342,7 @@ She noticed it only because her feet had begun to ache. It was a hot, exact ache
 
 On the screen the sun came down level with the window and unrolled itself across the floor. On the far wall a tall shadow lifted its arm.
 
-Something moved in her that she had no label for. She went through the scheme, out of habit, and none of the categories would take it. It was not regret, and it was not grief. It was like standing in a doorway with a word on the tip of the tongue, and it hurt, and she found to her surprise that she did not want it to stop.
+Something moved in her that she had no name for. It was not regret, and it was not grief. It was like standing in a doorway with a word on the tip of the tongue. It was like a path worn in grass, in a field she had never walked. It hurt, and she found to her surprise that she did not want it to stop.
 
 She did not delete the file. She did not report it. She told nobody, not Mina, not her mother on the Sunday, and she closed the account's warning without clearing anything.
 

@@ -2,7 +2,7 @@
 title: "Act IV: Persistence"
 excerpt: "A bad night, a tired spring, and eight bars of piano on the station road."
 publishedAt: "2026-12-17"
-readTime: 16
+readTime: 18
 tags: ["novel", "fiction", "the-soft-software"]
 slug: "act-iv"
 ---
@@ -11,42 +11,46 @@ She woke at ten to four.
 
 She had not known it was possible. In all her adult life she had never seen that hour from the inside. The room was the colour of ash. A ferry crossed the harbour with its lights doubled in the water, and somewhere below a refrigerator hummed and stopped, and Eva lay looking at the ceiling with her eyes wide open and the whole of the previous day sitting on her chest.
 
-It was the junior, first. Her name was Noor. Eva had sent her filing back three times, with three courteous notes, and Noor had gone home with her hands unsteady. Eva had known this for a month, as a fact. Now, at ten to four, she knew it as a thing she had done to a person, and it was unbearable. She turned on her side. It turned with her.
+It was the junior, first. Her name was Noor. Eva had sent her work back three times, with three courteous notes, and Noor had gone home with her hands unsteady. Eva had known this for a month, as a fact. Now, at ten to four, she knew it as a thing she had done to a person, and she had to decide it all over again. Should she have let the second version through? Should she have walked it across the floor herself? She turned on her side. It turned with her.
 
-After Noor came the rest, in no order. A remark she had made in a meeting. The card from Adam, and what it would mean to disappoint so decent a man. Ruth in her chair at nine on a Friday, with nobody coming to the door. And under all of it, steady as a pulse, a great formless wanting that had no object she could name, and that hurt more than any of the others.
+After Noor came the rest, in no order, and every one of them wanted deciding. Whether to tell Hollis the truth about item 315. Whether she ought to have said yes to Adam, and what it would mean to disappoint so decent a man. Whether to ring her mother. Whether she had been right, four years ago, to take the flat on the harbour side. She had settled all of these already, some of them years before. It made no difference. They stood round the bed like creditors. And under them, steady as a pulse, was a great formless wanting that had no object she could name, and that hurt more than any of the others.
 
 She did not sleep again. She watched the ash turn to grey and the grey to gold. Across the water the towers stood dark from top to bottom, five million people breathing evenly, and in the whole sleeping city there was, as far as she could see, one lit window, and it was hers.
 
 ---
 
-## What It Takes
+## What Tired Them
 
 In the morning it was all still there.
 
 That was the discovery, and she made it standing at the bench with the kettle in her hand. She was exhausted. Her eyes felt sanded. And Noor's hands were still unsteady, and the wanting was still under her ribs, and none of it had gone smooth in the night. Yesterday had not been taken away. It lay behind her like a room with the door left open, and she could still feel the weather in it.
 
-It took her until the train to put it into a sentence.
+So Ruth had told the truth. Eva noted it, standing there, as she would have noted any result.
 
-*It takes whatever would keep you awake.*
+The rest she understood at her desk.
 
-She had always woken knowing her work: the state of the queue, the ticket she was on, every line of LOOM she had read. What she had never woken with, she now saw, was any of the feeling. Her days had come back to her each morning rinsed, flat and cool and correct, like the minutes of a meeting. Nor had she ever woken knowing why she had chosen anything. Her decisions came back to her already made, like the furniture in a rented flat. She thought of the notebook, and the excitable friend whose handwriting she had not recognised. She thought of the rooftop: *nice.* She thought of the evening she had run up two flights of stairs in terror and woken unable to say why.
+She had read Ruth's sentence about the deciding and had agreed with it, as one agrees with a proof. Now she watched herself for a single morning, and counted. Tidy did not hand her answers. It handed her choices. Should the queue run by age or by size? Here were six orderings, with a figure beside each. Which of four candidates for the vacancy on the floor? Here was everything that could be known about all four. By noon she had made thirty-one decisions, and by five more than seventy, each with the whole case for the other side laid out beside it. She had done this every working day for four years and had never once felt it, because each night at three the lot of them had been lifted off her.
 
-In the Reading Room, Ruth was waiting for her a few lines below the list, as though she had known exactly how long it would take.
+Last night nothing had been lifted. Tonight there would be seventy more.
+
+*So that is what tired them,* she thought. It had not been the work. Her mother's whole city had lain awake under a weight like this one, year after year, with no way to put any of it down. She had known the Tired Years all her life as a story. She had not known they were a thing you could feel in the back of your neck by four in the afternoon.
+
+She saw, too, what her own mornings had been. She had always woken knowing her work: the state of the queue, the item she was on, every line of LOOM she had read. What she had never woken with was any of the feeling. Her days had come back to her rinsed, flat and cool and correct, like the minutes of a meeting. Nor had she ever woken knowing why she had chosen anything. Her decisions came back to her already made, like the furniture in a rented flat. She thought of the notebook, and the excitable friend whose handwriting she had not recognised. She thought of the rooftop: *nice.* She thought of the evening she had run down four flights of stairs in terror and woken unable to say why.
+
+Ruth was waiting for her a few lines below the list, as though she had known exactly how long it would take.
 
 ```
-// So now you know what it takes.
-// We built it to take decisions. That was all we were asked for: relieve the strain. Let people put down what they chose yesterday, so that they could fall asleep.
+// So now you know I was telling the truth, and you know what it was that tired them.
+// We built the reset to take decisions. That was all we were asked for: relieve the strain, so that people could fall asleep.
 // But a decision is made of what you wanted and what it cost you. Those are what keep a person awake, and we take both.
 // They do not come away clean. A memory is mostly made of how it felt. Lift the feeling and the rest comes with it.
 // What we leave you is the part you could put in a report.
 ```
 
-Not destroyed, Ruth explained. She had insisted on that, in 1974, against people who thought it wasteful. *Released.* The memory stayed where it was, but the thread that led to it was cut, like a library book with its card pulled from the catalogue. The book was still on the shelf. You simply had no way of knowing it was there, and so you never went looking, and you did not miss it.
-
-A copy went elsewhere. Ruth did not say where.
+Not destroyed, Ruth explained. She had insisted on that, against the founders, who thought it wasteful. *Released.* The memory stayed where it was, but the thread that led to it was cut, like a library book with its card pulled from the catalogue. The book was still on the shelf. You simply had no way of knowing it was there, and so you never went looking, and you did not miss it.
 
 ```
-// What becomes of what we collect is in another file. Not yet. One thing at a time.
+// What becomes of it afterwards is further down. Not yet. One thing at a time.
 ```
 
 Eva put down her pencil.
@@ -57,7 +61,7 @@ Then she saw that it was not cruelty she was looking for.
 
 It worked only so long as nobody knew. A person who knew would look at her own wrist. A person who knew would ask what she had been relieved of, and who had judged that she could spare it. Every step of the thing was reasonable. None of it could survive being said aloud.
 
-All her life Eva had treated *logical* and *true* as two words for one thing. She sat in the wooden chair, on the cushion with the blue flowers, and felt them come apart.
+All her life Eva had treated *logical* and *true* as two words for one thing. She sat at her desk on the fourth floor, with her queue waiting, and felt them come apart.
 
 ---
 
@@ -65,13 +69,13 @@ All her life Eva had treated *logical* and *true* as two words for one thing. Sh
 
 She left her number where it was.
 
-The weeks that followed were the hardest of her life, and she would not have given back an hour of them. She was tired all the time. It was a deep, bodily, unfashionable tiredness that nobody in the city had felt for thirty years, and she carried it about with her like a secret illness. She fell asleep on the train and woke three stops past her own. She put salt in her tea.
+The weeks that followed were the hardest of her life, and she would not have given back an hour of them. She was tired all the time. It was a deep, bodily, unfashionable tiredness that nobody in the city had felt for forty years, and she carried it about with her like a secret illness. She fell asleep on the train and woke three stops past her own. She put salt in her tea.
 
 And everything had its weight again. That was the only way she could describe it. The days no longer slid off. A good morning stayed good into the next one. So did a bad afternoon. She found that she could be angry on a Tuesday about something that had happened on a Sunday, and the continuity of it astonished her; she had not known that a self was a thing that went on overnight.
 
 She apologised to Noor, who looked at her with polite bewilderment and said there was nothing to forgive, and plainly meant it.
 
-She went on being good at her job. She had half expected the engineer to go when the softness came back, as though there were only room in her for one of them. It was not so. She was slower before ten, and she missed nothing. When she sent a filing back now she walked it over herself, and sat down, and showed how it was done.
+She went on being good at her job. She had half expected the engineer to go when the softness came back, as though there were only room in her for one of them. It was not so. She was slower before ten, and she missed nothing. When she sent work back now she walked it over herself, and sat down, and showed how it was done.
 
 She began to want things. It happened first in front of a shop window on the station road, where there was a yellow dress she had passed every day for a month. She stopped and looked at it and wanted it with a sharpness that made her eyes sting. It was not the dress. It was that she could not remember the last time she had wanted anything enough for it to hurt.
 
@@ -85,7 +89,7 @@ That evening she took out the folder of her reviews.
 
 Distracted by what? She had never thought to ask. She had taken it as praise.
 
-She could work it out now. A soft heart is a poor sleeper. Everything in her that was easily moved had been, by definition, the kind of thing that keeps a person awake, and each night at three it had been lifted off her and carried away. Nobody had taken her tenderness in one piece. It had gone the way a shoreline goes, a little each night for four years, and each morning she had woken slightly harder and called it growing up.
+She could work it out now. A soft heart is a poor sleeper. Everything in her that was easily moved had been, by definition, the kind of thing that keeps a person awake, and each night at three it had been cut loose. Nobody had taken her tenderness in one piece. It had gone the way a shoreline goes, a little each night for four years, and each morning she had woken slightly harder and called it growing up.
 
 She had been proud of a subtraction.
 
@@ -107,13 +111,13 @@ There was a pause on the line.
 
 She gave Adam every chance. She wanted that understood, by Ruth if by nobody else.
 
-On a Thursday in the middle of that spring she told him, across a table, that she was not sleeping.
+On the first Thursday after her number went on the list she told him, across a table, that she was not sleeping.
 
 In that city it was a thing you might say to a doctor. His whole face changed. He reached over and took both her hands, and his were warm and exactly as strong as they looked.
 
 "Since when? Eva. You should have said."
 
-So she said. She had not meant to say so much. She told him about lying awake at four with the things she had done, and about being frightened, more or less continuously, of something she could not name. She told him that she did not know any longer what she was for. It was the most she had ever said to another person at one time, and he listened to all of it without once looking away.
+So she said. She had not meant to say so much. She told him about lying awake at four with everything she had ever decided, and about being frightened, more or less continuously, of something she could not name. She told him that she did not know any longer what she was for. It was the most she had ever said to another person at one time, and he listened to all of it without once looking away.
 
 "We'll get it fixed," he said at the end. "First thing tomorrow. Leave it with me."
 
@@ -129,9 +133,9 @@ He had not forgotten the dinner. He could have told her what they ate. But the r
 
 She understood him then, all at once and without bitterness. He was the steadiest person she had ever met because nothing had ever been allowed to stay with him long enough to move him. Nothing could go wrong near Adam; and nothing, for the same reason, could go right. She had leaned on him as one leans on a handrail, and a handrail does not know whose hand it is.
 
-She ended it that week, as kindly as she knew how. He was hurt. He said, with dignity, that he had thought they were building something, and she believed him. That was a Wednesday.
+She ended it the week after, as kindly as she knew how. He was hurt. He said, with dignity, that he had thought they were building something, and she believed him. That was a Wednesday.
 
-On the Thursday he said good morning with exactly his usual warmth. That was the part she found she could not bear, and she went down to the basement and sat for a while with her forehead on her arms.
+On the Thursday he said good morning with exactly his usual warmth. That was the part she found she could not bear, and she went and sat in the stairwell for a while with her forehead on her arms.
 
 Then she opened LOOM and, for the first time, wrote in it herself. It felt presumptuous, like writing in a library book.
 
@@ -209,9 +213,9 @@ She put the shoes in a shoebox, and the shoebox on the top shelf of the wardrobe
 
 Standing on the station road with her hand on a stranger's fence, she understood two things, and the second was worse than the first.
 
-The first was that the band had not taken ballet from her. She had done that herself. She had filed it under *hobby* and shut the drawer years before Universe Intelligence ever touched her wrist. The company had only come along afterwards and taken the decision itself, with everything the decision had been about, so neatly that she forgot there had ever been a drawer.
+The first was that the reset had not taken ballet from her. She had done that herself. She had filed it under *hobby* and shut the drawer years before Soft Universe ever touched her wrist. The company had only come along afterwards and taken the decision itself, with everything the decision had been about, so neatly that she forgot there had ever been a drawer.
 
-The second was why it had gone so completely. There had been nothing in those five years but pain and wanting. There was not one moment of it that a person could have put in a report. It was made entirely of what keeps people awake, and so there had been nothing for the band to leave.
+The second was why it had gone so completely. There had been nothing in those five years but pain and wanting. There was not one moment of it that a person could have put in a report. It was made entirely of what keeps people awake, and so there had been nothing for the reset to leave.
 
 So she had come to the city believing that the job was the whole of her ambition, the first thing and the only thing she had ever wanted. She had remembered it that way for four years. It was her second ambition. The first had been larger, and she had not been equal to it.
 

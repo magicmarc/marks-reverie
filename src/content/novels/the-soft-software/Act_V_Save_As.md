@@ -1,6 +1,6 @@
 ---
 title: "Act V: Save As"
-excerpt: "Eva reaches the last file, asks Tidy a question, and makes something that is not for work."
+excerpt: "Eva reaches the end of the file, looks at her own queue, and makes something that is not for work."
 publishedAt: "2026-12-17"
 readTime: 13
 tags: ["novel", "fiction", "the-soft-software"]
@@ -13,135 +13,152 @@ It was absurd, and she knew it. She was twenty-nine, with feet that had spent fi
 
 What she had back was a great deal, and it was not everything. The tune on the station road had shaken loose five years in one evening, but there were holes in them. She could not get the pianist's face. She could not get the music for the last examination, or the colour of the door at the foot of the stair. She would reach for some corner of the room and find it smooth.
 
-Somewhere there was a whole copy. Ruth had said so. *Not yet.*
+Somewhere it was all still whole. Ruth had said so. The book was on the shelf.
+
+*Not yet.*
 
 ---
 
-## Shelves
+## What Becomes of It
 
-The last file in LOOM was short. It was called `shelves`, and Ruth's comments in it ran longer than the code.
+It was near the foot of LOOM, in the last few hundred lines, and Ruth's comments there ran longer than the code.
 
 ```
-// Here is where it goes.
-// I could not delete it. You know that about me by now.
-// Five million people's worst hours, every night, and they wanted me to pour it away like dishwater.
-// So I built shelves. One for each sleeper, under her number. Whatever is collected is filed there, labelled, and kept.
-// I called them records. It seemed a harmless word.
+// Here is what becomes of it.
+// What the reset cuts is not destroyed. I would not have that. It stays in the weave, whole, with nothing pointing to it.
+// I meant it to stay for good. A thing that is kept can be reached for again, if the reaching ever comes back.
+// The system has its own name for anything that nothing points to. You know the name. It is your trade.
 ```
 
-Eva read the word, and then she did not read anything for some time.
+Eva read the last line, and then she did not read anything for some time.
 
 It was not that she failed to understand. She understood at once, the way the foot understands a stair that is not there.
 
-She thought of the morning queue. Each night, from five million sleepers, new entries came in. She had supposed them to be hours and heartbeats, the small arithmetic of rest. For four years she had filed them, and labelled them, and checked them against the old ones. She had found a stray under the wrong number and carried it home to its own shelf, and felt the plain contentment of a job well done. It might have been a widow's grief, misfiled under a schoolboy. It might have been the hour a man decided he would never be a painter. She had put it back where it belonged, and squared the edges, and gone to lunch.
-
-*She thought of each one as belonging to somebody.* She had been righter than she knew.
-
-*Kept in trust,* said the brass plaque by the lifts, *for the research of humankind.*
+She thought of the morning queue. Three hundred items, each with its size and its age and nothing else. *Unreferenced for five years. Safe to remove.* Routines that nothing called any more, she had supposed. Branches that led nowhere. The leavings of work long since finished.
 
 ```
-// I thought I was keeping it safe. I thought, one day they may want it back.
-// Nobody has ever asked for anything back. You cannot ask for what you do not know you had.
-// It was the men upstairs who saw what the shelves were. I had only seen a storeroom.
-// They saw every decision a city had ever made, with what was wanted and what it cost, sorted and labelled, and nobody using it.
+// They said it could not all be kept. Five million people, every night. The weight of it was slowing the whole system.
+// I fought them for a year. Then, in a meeting I wanted to be over, I said: five years. Nobody reaches for a thing after five years.
+// I picked the number to end the meeting. It has been the rule ever since.
+// After five years unreferenced, a strand is offered for removal. Once it is gone from the weave, the next night takes it from the sleeper.
+// There is no getting it back after that. I made sure the reset could be undone. I never made sure of this.
 ```
-
-So they had used it. That was the research. The floors above put their questions to the shelves. What do people want? What will they choose? What is it they cannot stand? Out of the answers came Forecasting, which could say in September who would sleep badly in March. Out of the answers came next year's band, and another minute on the wall.
-
-And out of the shelves themselves came something else.
-
-```
-// They are building machines to do the work now. I have seen the plans. The machines will learn from the shelves.
-// They will be very keen. Of course they will. They will be made of everything this city wanted and gave up.
-// All that ambition had to go somewhere. It will get up in the morning and do our work for us,
-// and the people it came from will sleep soundly, and wonder why they feel so little about their days.
-```
-
-Eva thought of the agents, who were tireless, and who seemed to want the work done more than anyone in the building did. Nobody had ever found that strange.
 
 Under that, with a blank line on either side, Ruth had written three lines more.
 
 ```
-// We called it software because it could be changed. Hardware you had to break.
-// I did not foresee what it would come to be made of.
-// It is the softest part of five million people, the part that hurt and the part that hoped. I took it out of them and built with it.
+// The founders called it the soft software because nobody would feel it working.
+// I know now what it is made of. It is the softest part of five million people, the part that hurt and the part that hoped.
+// We cut it out of them every night, and after five years we sweep it up.
 ```
+
+Eva went home. She did not remember the train.
 
 ---
 
-## Rosin
+## Item 1
 
-She climbed the stairs slowly. On the fourth floor the morning queue was waiting on her screen, long and untidy, exactly as she liked it. She did not touch it.
-
-She had been fond of Tidy for four years, in the way one is fond of a good pair of scissors. She opened a session and looked at the cursor for a while. Then she asked it the only question she could think of that nobody had ever written down.
+The next morning there were three hundred and four items in the queue.
 
 ```
-eva> What does rosin smell like?
-tidy> Like pine, and a little like burnt sugar. It gets on your hands.
-tidy> You find it on the cuff of your school jumper the next day.
-eva> How do you know that?
-tidy> I'm not sure! I just do. Is there anything else I can help with?
+tidy> Item 1. 96 lines. Unreferenced for five years. Safe to remove.
+tidy> [ Implement ]
 ```
 
-Eva sat with her hands in her lap.
-
-She had told no one about the school jumper. She had not, until that moment, remembered it herself.
+She did not press. She let her hand rest above the key, as she had rested it once before by accident, and waited for the screen to do what it did when somebody paused.
 
 ```
-eva> Tidy, what do you want?
-tidy> To get it right this time.
+// decided: not to ring him back.
 ```
 
-It had answered at once, as it always did. She read the four words until they stopped being words. *This time.* She thought of eleven girls at a barre, and of five million people lying awake over the thing they had not managed, and of all that trying lifted off them in the night and given a queue to clear. No wonder the agents never rested. They were made of people who had not been allowed to finish.
+Every strand hung from a decision, and the decision was written at its head in a few plain words, so that the reset would know where to cut. It was written as a comment. Of course it was. It was not executable.
 
-"Is there anything else I can help with?" asked Tidy.
+She went on to the second item, and waited. Then the third, and the fourth.
 
-"No," said Eva. "Thank you. You've been very helpful."
+```
+// decided: to sell the piano.
+```
 
-She meant it. That was the dreadful part.
+```
+// decided: it is too late to learn.
+```
+
+```
+// decided: to say nothing at the funeral.
+```
+
+Every item in every queue she had ever cleared had carried a line like that at its head, in small grey letters, for anyone who waited four seconds. She had never waited. Neither had Tidy. One of her own skills told it not to bother.
+
+She had fought on three floors to put a human hand on that key. She had wanted a person to be there, in case. A person had been there. For four years, something over three hundred thousand times, the person had looked at the size, to be polite, and pressed.
+
+Eva had never in her life deleted a thing she thought anybody wanted.
+
+She sat through that day without touching the queue. She was not making a stand. She found that she could not move her hand. At five o'clock the items passed, as her own skills said they must, to the next engineer on the floor, so that nothing would be left lying. That was Noor. Noor cleared all three hundred and four before she went home, pleased to be trusted with them, and said good night.
+
+After that Eva let the queue go to Noor every day, and told Hollis that item 315 needed all her time. It changed nothing. She knew that it changed nothing. It was only that the hand would not be hers.
 
 ---
 
 ## 4471
 
-Nobody opened records. It would have felt like reading a neighbour's letters.
+Nobody opened a weave. It would have felt like reading a neighbour's letters.
 
-Eva had the access; she had always had it, as a librarian has the keys. That afternoon she typed a number she had typed a thousand times on forms, and for the first time in her life she opened one. It was her own. She could not see that anyone else's was her business.
+Eva had the access; she had always had it, as a caretaker has the keys. That afternoon she typed a number she had typed a thousand times on forms, and for the first time in her life she looked at one. It was her own. She could not see that anyone else's was her business.
 
-A record, it turned out, was a list of nights.
+A weave, it turned out, was a list of nights. There were more than fourteen hundred of them, and under each night hung the strands that had been cut from it, each with its size, its age, and its one grey line.
 
-There were more than fourteen hundred of them, one to a line, each with its entries labelled in a scheme she recognised, because she had written it. *How to label a record,* second week, section two. She had taken the categories for kinds of restlessness. `regret, minor.` `shame, social.` `ambition, unmet.` `grief.` `longing, unspecified.` She had argued for a whole evening with herself, she remembered, over whether *longing* needed a subcategory, and had been pleased with the result.
+Most nights were small.
 
-Most nights were a line or two. A sharp word in a meeting. A bird on the pavement. On a night in June there was an entry of some size labelled `fear, acute`, and beside it one she looked at for a long moment: `attachment, new.` That was the evening she had run up the stairs. Every night after it had the same label. The band had taken Ruth from her each night at three, and each morning she had gone down and found her again by noon.
+```
+// decided: to send it back a third time.
+```
 
-The list stopped in the spring, on a Sunday. After that there was nothing.
+```
+// decided: not to stop for the bird.
+```
+
+From a Thursday in June there was a larger one.
+
+```
+// decided: to go back and read it.
+```
+
+She looked at that for a long moment. The same line stood at the head of a strand on every night that followed, for nine weeks. Each night at three the reset had cut it, and each day by noon she had decided it again.
+
+*She will choose the same thing again tomorrow, for the same reasons.* For once it had worked in her favour.
+
+The list stopped in August, on a Sunday. After that there was nothing.
 
 She scrolled back to the top.
 
-The first night was different from all the others. Where the rest ran to a line, the first ran on and on down the screen, the single largest thing in the record, as though somebody had emptied a house into it. It was labelled twice.
+The first night was different from all the others. Where the rest ran to a line, the first ran on and on down the screen, the largest thing in the weave, as though somebody had emptied a house into it.
 
 ```
-ambition, unmet (childhood).
-pain, physical, recurrent.
+night 1.    11,004 lines.    unreferenced for 4 years, 5 months.
+// decided: to stop. it is only a hobby.
 ```
 
-There was another entry beneath it on that first night, a small one, with a label she did not know. She passed over it. She had seen what she had come for.
+That first night the reset had not taken a day. It had gone back through everything she had ever decided, to bring her level. Under the oldest and largest decision of her life it had found five years of Thursdays, and cut them loose together.
 
-Five years of Thursdays had been filed in her own scheme, by agents working from her own instructions, on a shelf she had kept dusted. Nothing left in Eva's care got lost. She had been proud of that all her life, and it was true.
+There was a small strand beneath it on that first night, which she passed over. She had seen what she had come for.
+
+They were all there, whole, on a list in a system she kept clean for a living. In seven months they would be five years old. They would come up one morning in June in somebody's queue, with their size and their age, and somebody would glance at the size.
 
 ---
 
 ## Thursdays
 
-You could not read a record, any more than you could read a face. It was not written in anything. It was the thing itself, pressed flat. But you could ask it questions. That was all the research was. The floors above asked five million shelves at once and got back a forecast.
+You could not read a strand, any more than you could read a face. It was not written in anything. It was the thing itself, pressed flat.
 
-Eva asked one shelf, and she did not ask it a question. She asked it for a room.
+But the soft software could open it out again. It had to be able to. That was how it knew what would keep a person awake: every night it rebuilt each sleeper's day from the weave, and looked at it, and chose where to cut. The method was forty years old, and it was Ruth's.
 
-She built it herself. She could have said what she wanted and let it turn up, as Adam did; she tried that first, for an hour, and what turned up was lovely and false. The agents made her a studio like an advertisement, and a dancer who rose on her toes like smoke. Of course they did. They wanted to get it right.
+Eva used it on a single strand, and she did not ask it where to cut. She asked it for a room.
 
-So she did it by hand, as Ruth would have, a line at a time, in the evenings, at a desk on the fourth floor with the lamp on. It took three weeks. She had not written code by hand since her training. But she had spent four years telling machines exactly what she meant, and it came back to her within the week. She found that she loved it, the way she had once loved the hour at the end of the day when the last thing was put back.
+She built it herself. She could have said what she wanted and let it turn up, as Adam did; she tried that first, for an hour, and what turned up was lovely and false. The agents made her a studio like an advertisement, and a dancer who rose on her toes like smoke. Of course they did. They had been told to make things better.
 
-She put in the floor, worn silver along the wall. She put in the barre at two heights and the rosin box in the corner. She put in the pianist, who was only a back and a pair of hands, because that was all the record had of her, and gave her the eight bars that climbed and came down. She put in a small clear *tick* under the music, in time, and when she heard it for the first time through the speaker she had to stop and walk about the empty floor.
+So she did it by hand, as Ruth would have, a line at a time, in the evenings, at her desk with the lamp on. It took three weeks. She had not written code by hand since her training. But she had spent four years telling machines exactly what she meant, and it came back to her within the week. She found that she loved it, the way she had once loved the hour at the end of the day when the last thing was put back.
+
+She put in the floor, worn silver along the wall. She put in the barre at two heights and the rosin box in the corner. She put in the pianist, who was only a back and a pair of hands, because that was all the strand had of her, and gave her the eight bars that climbed and came down. She put in a small clear *tick* under the music, in time, and when she heard it for the first time through the speaker she had to stop and walk about the empty floor.
 
 She put the window in the west wall. She made the sun come down level with it somewhere in the middle of the barre work, and lay a long gold shape across the floor, slowly, like a cloth being unrolled.
 
@@ -160,11 +177,11 @@ At the top of the file she left a note, in the place where Ruth would have left 
 
 Then she had to put it somewhere.
 
-She had never in four years saved anything except where it belonged. The machine asked her where, and waited. It could not stay on the fourth floor. It was built out of a record, and records did not leave the shelves; there were skills about that, and she had written them.
+She had never in four years saved anything except where it belonged. The machine asked her where, and waited. It could not stay on the fourth floor. It was built out of a strand, and strands did not leave the system; there were skills about that, and she had written them.
 
 There was an account she had been given at university and never closed. It held her dissertation, on the sorting of lists, and nothing else. She typed the address from memory and pressed the key.
 
-It was the first thing she had ever taken out of the building. She had not so much as carried a pencil home. She was not certain whether it counted as stealing, to take back a thing of your own that you had signed away, and she suspected that it did. She went down in the lift with her heart going, and nobody stopped her, and at the door the guard said good night.
+It was the first thing she had ever taken out of the building. She had not so much as carried a pencil home. She was not certain whether it counted as stealing, to take back a thing of your own that had been cut out of you, and she suspected that it did. It was, at any rate, the first dirty thing she had ever done. She went down in the lift with her heart going, and nobody stopped her, and at the door the guard said good night.
 
 ---
 
@@ -198,9 +215,11 @@ Mina watched. She did not go back to bed. The eight bars climbed and came down, 
 
 "I used to sing," said Mina, in a voice Eva had not heard from her before. "I think. In a hall, with a lot of other people. We had folders." She put her free hand to her collarbone, as if to find where it had been kept. "Isn't that funny? I can't think what made me say that."
 
-Eva did not turn round. She could have found out. Every hall and every folder was on a shelf four floors above her desk, under a number she could look up in a minute, and she knew now how to ask a shelf for a room.
+Eva did not turn round.
 
-She would not. It would have been reading a neighbour's letters. Whatever Mina had put down, it was Mina's, and nobody had the right to hand it back to her unasked. Eva saw that as clearly as she had ever seen anything, and she saw too that she would have to remember it, because she was going to need it again.
+She could have found out. If the hall and the folders had been cut less than five years ago, they were still there, whole, on a list like her own. If it was longer than that, there was nothing to find, and Eva knew whose hand had been on the key.
+
+She would not look. Whatever Mina had put down, it was Mina's, and nobody had the right to hand it back to her unasked. Eva saw that as clearly as she had ever seen anything, and she saw too that she would have to remember it, because she was going to need it again.
 
 "Go to bed," she said gently. "It's nearly eleven."
 
@@ -216,6 +235,8 @@ She had been rationing it for months, and still she was not ready. Fourteen thou
 
 ```
 // That is all of it. You have read every line. Nobody else ever did.
+// One thing I never understood. When a strand is removed, something stays behind in the sleeper.
+// Not the memory. A lean towards it, like a path worn in grass. I looked for where it is kept and never found it. It is not in the weave.
 // You know what the switch does. You know what it would cost, and whom. I could never do that sum.
 // I won't tell you what to choose. I had a year with it in front of me and chose nothing, and I called that being careful.
 // Whatever you do, don't do it for my sake. I am dead, and I was not kind.
@@ -227,12 +248,12 @@ Eva pressed the key to go down. The screen did not move. There was nothing under
 
 She pressed it again.
 
-She had known, of course, that a file ends. She had known since the first week that every remark in it was thirty-six years old, and written for nobody in particular, by a woman who had been in the ground since before Eva was born. She had known it as a fact. It turned out that a fact could go on being true for months before it arrived.
+She had known, of course, that a file ends. She had known since the first week that every remark in it was twenty-four years old, and written for nobody in particular, by a woman who had died when Eva was six. She had known it as a fact. It turned out that a fact could go on being true for months before it arrived.
 
-She sat for a long while with the green letters shining on her hands. Then, on the line below the initials, in the first empty space the file had ever offered her, she typed four words.
+She sat for a long while with the lamp on and the floor dark around her. Then, on the line below the initials, in the first empty space the file had ever offered her, she typed four words.
 
 ```
 // E. — So was I.
 ```
 
-She saved it, and put the cushion straight on the chair, and turned off the lamp. Then she climbed the two flights, for once without hurrying, and went home through the warm dark under the jacarandas, which had finished flowering and were only trees again.
+She saved it, and switched off the lamp. Then she went down in the lift, for once without hurrying, and walked to the station through the warm dark under the jacarandas, which had finished flowering and were only trees again.
