@@ -25,9 +25,9 @@ Her mother still spoke of it the way people speak of a drought. Nobody could say
 
 Universe Intelligence had changed it.
 
-The company made one thing, and gave it away. It was a band, finer than a hair, that sat beneath the skin of the left wrist and left a pale line there like an old scar. You wore it, and you slept. That was all anyone needed to know about it, and it was all most people did know. You lay down at eleven and the day slid from you like a coat from the shoulders, and you woke at seven with the light on the ceiling and nothing on your mind.
+The company made one thing, and gave it away. It was a band, finer than a hair, that sat beneath the skin of the left wrist and left a pale line there like an old scar. You wore it, and you slept. The company called what ran on it *the soft software*, because nobody ever felt it working. That was all anyone needed to know about it, and it was all most people did know. You lay down at eleven and the day slid from you like a coat from the shoulders, and you woke at seven with the light on the ceiling and nothing on your mind.
 
-The company's building was the tallest on the harbour, a column of pale glass that caught the morning before anything else in the city did. In the lobby, a wall three floors high showed a single line, renewed each dawn. *Last night the city slept for 8 hours and 6 minutes.* Beneath it, in letters small enough to seem modest, was the only slogan the company had ever used: *A lighter world.*
+The company's building was the tallest on the harbour, a column of pale glass that caught the morning before anything else in the city did. In the lobby, a wall three floors high showed a single line, renewed each dawn. *Last night the city slept for 8 hours and 6 minutes.* Beneath it, in letters small enough to seem modest, was the only message the company had ever put its name to: *The soft software gives you a good night's sleep.*
 
 Every morning Eva stood in front of that wall for a few seconds with her coffee. She did not think of it as a ritual. She thought of it as checking the work.
 
