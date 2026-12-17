@@ -157,6 +157,8 @@ The columns would not add. They were not in the same units. She saw that Ruth ha
 
 And there was a thing she had to admit, because she was honest. It was clean, this way. A city that woke every morning with nothing left over from the day before: she had loved that, and worked for it, and half of her loved it still. She had wanted things clean all her life. She could not call five million people wrong for wanting the same.
 
+And she was so tired. She had not slept a whole night in ninety-four. She had stood on the sea wall in the dark more times than she could count, frightened, wanting only to lie down. There was a part of her, which she did not admire, that had read *tonight at 03:00* that morning and been glad.
+
 There was one other thing Ruth had said, and Ruth had said she was sure of it.
 
 *You have to type it yourself.*
@@ -275,7 +277,7 @@ She came down onto her heels.
 
 She stood for a moment with her hand on the bench, like someone who has walked into a room and cannot think what she came for. On the table a screen was showing a little girl in a gold room, dancing rather badly. It was pretty. It was also three in the morning, and she could not imagine why she was up.
 
-She closed the lid, and rinsed her cup, and put it where it belonged. Then she went to bed and slept until seven, deeply, without a dream.
+She closed the lid, and rinsed her cup, and put it where it belonged. Then she went to bed, and slept. It was the first unbroken sleep she had had in ninety-four nights. She went down into it like a stone into deep water, and did not dream.
 
 ---
 
@@ -285,7 +287,7 @@ By winter she was principal engineer, the youngest the building had ever had. Ho
 
 Her reviews had seen it coming. *Eva has matured remarkably. More decisive. Less distracted.* She kept them in a folder. In the lobby the wall showed its single line, renewed each dawn, and she stood in front of it for a few seconds every morning with her coffee, checking the work. *Last night the city slept for 8 hours and 6 minutes.*
 
-She slept very well. Everyone did.
+She slept very well. Everyone did. She could not have said why that seemed to her, some mornings, such a particular mercy.
 
 She woke each morning with nothing left over from the day before, and she thought it the cleanest way a person could live. A day was done, and put away, and the next one came up bare, like a desk under a lamp. If anyone had asked her, she would have said that it was better so. She had always wanted things clean.
 

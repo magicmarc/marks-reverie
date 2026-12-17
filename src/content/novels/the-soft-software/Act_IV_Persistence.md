@@ -2,7 +2,7 @@
 title: "Act IV: Persistence"
 excerpt: "A bad night, a tired spring, and eight bars of piano on the station road."
 publishedAt: "2026-12-17"
-readTime: 18
+readTime: 20
 tags: ["novel", "fiction", "the-soft-software"]
 slug: "act-iv"
 ---
@@ -15,7 +15,21 @@ It was the junior, first. Her name was Noor. Eva had sent her work back three ti
 
 After Noor came the rest, in no order, and every one of them wanted deciding. Whether to tell Hollis the truth about item 315. Whether she ought to have said yes to Adam, and what it would mean to disappoint so decent a man. Whether to ring her mother. Whether she had been right, four years ago, to take the flat on the harbour side. She had settled all of these already, some of them years before. It made no difference. They stood round the bed like creditors. And under them, steady as a pulse, was a great formless wanting that had no object she could name, and that hurt more than any of the others.
 
-She did not sleep again. She watched the ash turn to grey and the grey to gold. Across the water the towers stood dark from top to bottom, five million people breathing evenly, and in the whole sleeping city there was, as far as she could see, one lit window, and it was hers.
+At a quarter past four she got up, because lying there was worse. She dressed without the lamp, and went down the stairs, and opened the street door.
+
+She had lived in that flat for four years and had never once opened that door between eleven and seven. Nobody had. There was no rule against it. There was simply never anyone awake to do it.
+
+It was not the street she knew. The lamps burned at a quarter of their strength, since there was nobody to light it for. Every window in every building was black. In a city of five million there was not one voice, and she had not known until then that a voice was what silence was missing. Things moved that she had never seen: a low machine going along the gutter with a hiss, a van with nobody in it stopping at each door in turn. The agents did the city's night work, and they did it in the dark, since they had no need of light.
+
+She walked as far as the harbour. The towers stood along the water unlit, with a row of small red lamps at the top of the tallest. The water was black, and went a long way out. Over it there were stars, far more than she had ever been told about, and she found that she did not like them. They were very old, and there were too many to count.
+
+She was frightened. It was a plain animal fear, of the dark and of being the only creature awake in it, and it was older than anything Soft Universe had ever made. Standing on the sea wall she understood that this was the world as it was for half of every day, and that she was seeing it for the first time. For forty years the city had lain down at eleven and been handed the morning.
+
+And she wanted to sleep.
+
+She had not expected that. She wanted it as she had never wanted anything. Her eyes burned and her body was as heavy as wet sand, and she could have lain down on the stones. She thought of her number on the list, and of how little it takes to delete a line. One key. Tomorrow night she could be asleep, and by the morning after, all this would be a fact, cool and smooth, with nothing in it to be afraid of.
+
+She walked home with her arms folded across her chest. She got back into bed and lay there until the ash at the window turned to grey, and the grey to gold.
 
 ---
 
@@ -70,6 +84,8 @@ All her life Eva had treated *logical* and *true* as two words for one thing. Sh
 She left her number where it was.
 
 The weeks that followed were the hardest of her life, and she would not have given back an hour of them. She was tired all the time. It was a deep, bodily, unfashionable tiredness that nobody in the city had felt for forty years, and she carried it about with her like a secret illness. She fell asleep on the train and woke three stops past her own. She put salt in her tea.
+
+She did not get used to it. Some nights she slept three hours, and some none. When the flat became unbearable she went out, and the dark was no friendlier for being familiar. There were nights she stood on the sea wall and cried from tiredness, and wanted nothing in the world except to sleep. Twice she opened item 315 in the morning and put the cursor on her own number. Both times she closed the file again.
 
 And everything had its weight again. That was the only way she could describe it. The days no longer slid off. A good morning stayed good into the next one. So did a bad afternoon. She found that she could be angry on a Tuesday about something that had happened on a Sunday, and the continuity of it astonished her; she had not known that a self was a thing that went on overnight.
 
