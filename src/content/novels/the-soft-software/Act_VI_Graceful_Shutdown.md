@@ -133,7 +133,7 @@ At the lifts she met Adam, who held the door.
 
 ## The Switch
 
-In the afternoon she opened LOOM and scrolled down past the list.
+In the afternoon she opened the file and scrolled down past the list.
 
 It was still there, on a line by itself.
 
@@ -194,7 +194,7 @@ It was a round number. She thought Ruth would have noticed.
 Then she closed the item.
 
 ```
-Item 315, LOOM: review complete. Read in full, by hand.
+Item 315: review complete. Read in full, by hand.
 In use. Not safe to remove. Do not summarise.
 Any future review to be carried out in person, line by line.
 4471

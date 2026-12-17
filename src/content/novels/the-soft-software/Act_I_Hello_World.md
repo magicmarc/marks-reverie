@@ -148,7 +148,7 @@ She did not answer the card that day, or the next. She was not sure that dinner 
 It happened that same Thursday, a little before five, with four items left in the queue.
 
 ```
-tidy> Item 315. LOOM. 14,212 lines. Unreferenced for forty years. Safe to remove.
+tidy> Item 315. 14,212 lines. Unreferenced for forty years. Safe to remove.
 tidy> [ Implement ]
 ```
 
@@ -175,7 +175,7 @@ She pressed the other one, the one she had never used. The file opened.
 It was plain text, top to bottom, with no summary and nothing to press. She had not read code line by line since her training, and she had forgotten what it asked of a person. Her eyes kept sliding ahead in search of a conclusion that was not there. She made herself go back.
 
 ```
-// LOOM. R. Calloway.
+// R. Calloway.
 // You opened it. Nobody opens it. Then you are my kind, and I have been waiting for you.
 // Read me line by line. Do not ask your agent. It has been told to skip everything I have to say.
 // Look at what runs at 3 a.m.

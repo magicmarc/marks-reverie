@@ -7,7 +7,7 @@ tags: ["novel", "fiction", "the-soft-software"]
 slug: "act-iii"
 ---
 
-For nine weeks Eva read LOOM, and she read it slowly on purpose.
+For nine weeks Eva read Ruth's file, and she read it slowly on purpose.
 
 She could have finished in a fortnight. Instead she rationed it, forty lines an evening, sometimes fewer, the way one makes the last chapters of a good book last. Each morning Tidy asked whether to implement item 315, and each morning she said no. Hollis asked once, mildly, what was keeping it. She told him the module was more tangled than expected. This was true of the module. It was not the reason.
 
@@ -31,7 +31,7 @@ Next she noticed that Ruth was funny, in a dry way that did not ask to be laughe
 // The directors call this the "housekeeping layer." They have never kept a house.
 ```
 
-And then, slowly, she began to see the quality in the code itself, which the comments only confirmed. Nothing in LOOM was ever simply thrown away. Where another programmer would have let the machine stop on an error, Ruth had it wait, and try again, and leave a note of what it had tried. Things were set aside, labelled, kept. It was the work of someone who could not leave a room until every object in it had been accounted for.
+And then, slowly, she began to see the quality in the code itself, which the comments only confirmed. Nothing in the file was ever simply thrown away. Where another programmer would have let the machine stop on an error, Ruth had it wait, and try again, and leave a note of what it had tried. Things were set aside, labelled, kept. It was the work of someone who could not leave a room until every object in it had been accounted for.
 
 ```
 // I cannot bring myself to delete what somebody took the trouble to write. It is a weakness in an engineer.
@@ -107,9 +107,9 @@ Her design went the other way. Leave people everything they knew. Take from them
 
 It was simple to describe, and it took her fourteen months to build. While a person slept, the software would go back through her day and find each decision she had made. It would leave the decision standing: the school was still chosen, the letter was still sent. What it cut was the thread that tied the choice to the chooser. She would wake with the thing done, and no memory of the weighing, and nothing to weigh again.
 
-For that, the system had to know each sleeper very well. It kept a working copy of every one of them, which Ruth called a weave, and the program that kept the weaves was LOOM. Each night at three it went through them and cut the day's threads, and the band carried the cut back to the sleeper. Ruth named the job herself. She was not a fanciful woman. She called it `reset`.
+For that, the system had to know each sleeper very well. It kept a working copy of every one of them, which Ruth called a weave, and she wrote the program that kept them. Each night at three it went through them and cut the day's threads, and the band carried the cut back to the sleeper. Ruth named the job herself. She was not a fanciful woman. She called it `reset`.
 
-She tried it first on herself. There was a short list in LOOM of people the reset passed over, for testing, and for fourteen months her own number had been the only one on it. On a Sunday in August she took her number off, and lay down at eleven.
+She tried it first on herself. There was a short list in the program of people the reset passed over, for testing, and for fourteen months her own number had been the only one on it. On a Sunday in August she took her number off, and lay down at eleven.
 
 She slept for nine hours. In the morning she thought of Pryor, to see, and Pryor was a name. She had dismissed him. It had been correct. There was nothing else there.
 
@@ -162,7 +162,7 @@ She went to the lawyers, and asked what she was permitted to say, and to whom. T
 // I am permitted to comment my own code. Nobody thought to forbid it. Nobody reads it.
 ```
 
-So in her last winter she went back to LOOM, which she had written at forty, and wrote in the margins. She knew by then that the agents skipped comments; she had watched the habit begin. She knew that nobody opened a file any more. She wrote for the one person who might: someone who could not let a large, old, odd-numbered thing go past without looking at it.
+So in her last winter she went back to the program she had written at forty, and wrote in the margins. She knew by then that the agents skipped comments; she had watched the habit begin. She knew that nobody opened a file any more. She wrote for the one person who might: someone who could not let a large, old, odd-numbered thing go past without looking at it.
 
 ```
 // Doubt came late, and it came all at once, and by then there was nobody left in the building who could read this.
@@ -227,7 +227,7 @@ Ruth had expected her there.
 // There is a better way than believing. It is just below.
 ```
 
-It was the list. Tidy had called LOOM unreferenced, and in that one thing Tidy was wrong. The job that ran at three still asked this file a single question every night, by a route so old that nothing counted it: who is to be passed over?
+It was the list. Tidy had called the file unreferenced, and in that one thing Tidy was wrong. The job that ran at three still asked this file a single question every night, by a route so old that nothing counted it: who is to be passed over?
 
 It had one name on it. Nobody had thought to take a dead woman's number off.
 

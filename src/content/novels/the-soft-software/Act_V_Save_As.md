@@ -21,7 +21,7 @@ Somewhere it was all still whole. Ruth had said so. The book was on the shelf.
 
 ## What Becomes of It
 
-It was near the foot of LOOM, in the last few hundred lines, and Ruth's comments there ran longer than the code.
+It was near the foot of the file, in the last few hundred lines, and Ruth's comments there ran longer than the code.
 
 ```
 // Here is what becomes of it.
@@ -229,7 +229,7 @@ In the morning Mina said she had slept beautifully.
 
 ## End of File
 
-She reached the last line of LOOM on a Wednesday, a little after seven in the evening.
+She reached the last line of the file on a Wednesday, a little after seven in the evening.
 
 She had been rationing it for months, and still she was not ready. Fourteen thousand, two hundred and twelve lines. The comment sat at the very bottom, under the final bracket, where nobody who was skimming would ever have arrived.
 

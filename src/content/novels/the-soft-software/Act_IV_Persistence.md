@@ -49,7 +49,7 @@ Last night nothing had been lifted. Tonight there would be seventy more.
 
 *So that is what tired them,* she thought. It had not been the work. Her mother's whole city had lain awake under a weight like this one, year after year, with no way to put any of it down. She had known the Tired Years all her life as a story. She had not known they were a thing you could feel in the back of your neck by four in the afternoon.
 
-She saw, too, what her own mornings had been. She had always woken knowing her work: the state of the queue, the item she was on, every line of LOOM she had read. What she had never woken with was any of the feeling. Her days had come back to her rinsed, flat and cool and correct, like the minutes of a meeting. Nor had she ever woken knowing why she had chosen anything. Her decisions came back to her already made, like the furniture in a rented flat. She thought of the notebook, and the excitable friend whose handwriting she had not recognised. She thought of the rooftop: *nice.* She thought of the evening she had run down four flights of stairs in terror and woken unable to say why.
+She saw, too, what her own mornings had been. She had always woken knowing her work: the state of the queue, the item she was on, every line of Ruth's file she had read. What she had never woken with was any of the feeling. Her days had come back to her rinsed, flat and cool and correct, like the minutes of a meeting. Nor had she ever woken knowing why she had chosen anything. Her decisions came back to her already made, like the furniture in a rented flat. She thought of the notebook, and the excitable friend whose handwriting she had not recognised. She thought of the rooftop: *nice.* She thought of the evening she had run down four flights of stairs in terror and woken unable to say why.
 
 Ruth was waiting for her a few lines below the list, as though she had known exactly how long it would take.
 
@@ -153,7 +153,7 @@ She ended it the week after, as kindly as she knew how. He was hurt. He said, wi
 
 On the Thursday he said good morning with exactly his usual warmth. That was the part she found she could not bear, and she went and sat in the stairwell for a while with her forehead on her arms.
 
-Then she opened LOOM and, for the first time, wrote in it herself. It felt presumptuous, like writing in a library book.
+Then she opened the file and, for the first time, wrote in it herself. It felt presumptuous, like writing in a library book.
 
 ```
 // E. — I went, as you said. I tried for nine weeks.
