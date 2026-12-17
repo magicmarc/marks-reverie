@@ -9,7 +9,7 @@ slug: "act-iii"
 
 For seven weeks Eva read LOOM, and she read it slowly on purpose.
 
-She could have finished in a fortnight. Instead she rationed it, forty lines a morning, sometimes fewer, the way a child makes a bar of chocolate last. She told Hollis the module was more tangled than expected. This was true of the module. It was not the reason.
+She could have finished in a fortnight. Instead she rationed it, forty lines a morning, sometimes fewer, the way one makes the last chapters of a good book last. She told Hollis the module was more tangled than expected. This was true of the module. It was not the reason.
 
 The reason was in the notebook, which by now held more of Ruth's sentences than of Eva's own. She had begun copying them out in her best handwriting, with the date at the head of each page, as though she were keeping the minutes of something.
 
@@ -75,7 +75,7 @@ Nor had there been anyone to doubt it with.
 
 Eva read these with a tightening she could not at first name. It was not disappointment. It was recognition, and it was not comfortable.
 
-*More decisive,* said her reviews. *Less distracted.* Only last month she had sent a junior's filing back three times in an afternoon, each time with a precise and courteous note, and the girl had gone home early with her hands unsteady. Eva had been right on all three occasions. She remembered the corrections perfectly. She did not remember feeling anything about the hands.
+*More decisive,* said her reviews. *Less distracted.* Only last month she had sent a junior's filing back three times in an afternoon, each time with a precise and courteous note, and the young woman had gone home early with her hands unsteady. Eva had been right on all three occasions. She remembered the corrections perfectly. She did not remember feeling anything about the hands.
 
 The coat she had found in the cloakroom fitted across the shoulders. She was beginning to see that it had been cut for a harder woman than she had taken herself to be, and that it fitted all the same.
 
@@ -97,7 +97,7 @@ She went on having dinner with Adam. It became a thing that happened on Thursday
 
 He was as he had been on the rooftop. He booked, he ordered, he saw her to the station, and she texted when she was in. He never once made her wait or wonder. In a life built out of small exactitudes, Eva had never known the luxury of someone else being exact on her behalf, and she rested in it gratefully, the way you rest your weight on a bannister on a long stair.
 
-She told Ruth about him, in her head, on the train. *I went. You see? I went.*
+She reported him to Ruth, in her head, on the train, as one reports a result. *I went. It is going well.*
 
 It was on the fourth Thursday that he told her about his grandfather's boat. It was a good story. It had a storm in it, and a dog, and he told it well, with a pause before the end.
 
@@ -183,7 +183,7 @@ She did not look at those two words again that day. She was a methodical woman, 
 
 She did not run even the small one at once. She went home, and cooked something, and did not taste it. She made herself list the reasons against.
 
-She had wanted this job for as long as she had wanted anything. She loved it. It let her spend her days putting things right for strangers, and it paid for the flat and for a life nobody could take from her. She had promised herself long ago that she would never depend on anyone for either. Universe Intelligence had given her all of it. Universe Intelligence had given a whole city back its nights.
+She had wanted this job for as long as she had wanted anything. She loved it. She was better at it than anyone in the building, and in a few years she meant to be running the floor. It let her spend her days putting things right for strangers, and it paid for the flat and for a life nobody could take from her. She had promised herself long ago that she would never depend on anyone for either. Universe Intelligence had given her all of it. Universe Intelligence had given a whole city back its nights.
 
 Against that she had the remarks of a dead woman, who by her own account had been neither kind nor happy, and who admitted that she had never known what to do.
 

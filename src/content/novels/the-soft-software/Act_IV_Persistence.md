@@ -11,7 +11,7 @@ She woke at ten to four.
 
 She had not known it was possible. In all her adult life she had never seen that hour from the inside. The room was the colour of ash. A ferry crossed the harbour with its lights doubled in the water, and somewhere below a refrigerator hummed and stopped, and Eva lay looking at the ceiling with her eyes wide open and the whole of the previous day sitting on her chest.
 
-It was the junior, first. The girl's name was Noor. Eva had sent her filing back three times, with three courteous notes, and Noor had gone home with her hands unsteady. Eva had known this for a month, as a fact. Now, at ten to four, she knew it as a thing she had done to a person, and it was unbearable. She turned on her side. It turned with her.
+It was the junior, first. Her name was Noor. Eva had sent her filing back three times, with three courteous notes, and Noor had gone home with her hands unsteady. Eva had known this for a month, as a fact. Now, at ten to four, she knew it as a thing she had done to a person, and it was unbearable. She turned on her side. It turned with her.
 
 After Noor came the rest, in no order. A remark she had made in a meeting. The card from Adam, and what it would mean to disappoint so decent a man. Ruth in her chair at nine on a Friday, with nobody coming to the door. And under all of it, steady as a pulse, a great formless wanting that had no object she could name, and that hurt more than any of the others.
 
@@ -29,13 +29,14 @@ It took her until the train to put it into a sentence.
 
 *It takes whatever would keep you awake.*
 
-She had always woken knowing her work: the state of the queue, the ticket she was on, every line of LOOM she had read. What she had never woken with, she now saw, was any of the feeling. Her days had come back to her each morning rinsed, flat and cool and correct, like the minutes of a meeting. She thought of the notebook, and the excitable friend whose handwriting she had not recognised. She thought of the rooftop: *nice.* She thought of the evening she had run up two flights of stairs in terror and woken unable to say why.
+She had always woken knowing her work: the state of the queue, the ticket she was on, every line of LOOM she had read. What she had never woken with, she now saw, was any of the feeling. Her days had come back to her each morning rinsed, flat and cool and correct, like the minutes of a meeting. Nor had she ever woken knowing why she had chosen anything. Her decisions came back to her already made, like the furniture in a rented flat. She thought of the notebook, and the excitable friend whose handwriting she had not recognised. She thought of the rooftop: *nice.* She thought of the evening she had run up two flights of stairs in terror and woken unable to say why.
 
 In the Reading Room, Ruth was waiting for her a few lines below the list, as though she had known exactly how long it would take.
 
 ```
 // So now you know what it takes.
-// What keeps a person awake is what hurts her and what she wants. We take both.
+// We built it to take decisions. That was all we were asked for: relieve the strain. Let people put down what they chose yesterday, so that they could fall asleep.
+// But a decision is made of what you wanted and what it cost you. Those are what keep a person awake, and we take both.
 // They do not come away clean. A memory is mostly made of how it felt. Lift the feeling and the rest comes with it.
 // What we leave you is the part you could put in a report.
 ```
@@ -50,7 +51,7 @@ A copy went elsewhere. Ruth did not say where.
 
 Eva put down her pencil.
 
-Her first feeling, and she was ashamed of it afterwards, was admiration. It was so *well made.* Nobody had been robbed. They had been relieved. A man who could not forget what he had seen in a war lay down and slept. A woman who had buried a child lay down and slept. The clerk passed over for promotion, the girl who had failed at the one thing she loved: all of them lay down at eleven, and in the morning the day was light in their hands. It was the kindest machine anyone had ever built. She looked for the cruelty in it for an hour, and could not find any.
+Her first feeling, and she was ashamed of it afterwards, was admiration. It was so *well made.* Nobody had been robbed. They had been relieved. A man who could not forget what he had seen in a war lay down and slept. A woman who had buried a child lay down and slept. The clerk who had taken the wrong post and knew it, the girl who had failed at the one thing she loved: all of them lay down at eleven, and in the morning the day was light in their hands. It was the kindest machine anyone had ever built. She looked for the cruelty in it for an hour, and could not find any.
 
 Then she saw that it was not cruelty she was looking for.
 
@@ -69,6 +70,8 @@ The weeks that followed were the hardest of her life, and she would not have giv
 And everything had its weight again. That was the only way she could describe it. The days no longer slid off. A good morning stayed good into the next one. So did a bad afternoon. She found that she could be angry on a Tuesday about something that had happened on a Sunday, and the continuity of it astonished her; she had not known that a self was a thing that went on overnight.
 
 She apologised to Noor, who looked at her with polite bewilderment and said there was nothing to forgive, and plainly meant it.
+
+She went on being good at her job. She had half expected the engineer to go when the softness came back, as though there were only room in her for one of them. It was not so. She was slower before ten, and she missed nothing. When she sent a filing back now she walked it over herself, and sat down, and showed how it was done.
 
 She began to want things. It happened first in front of a shop window on the station road, where there was a yellow dress she had passed every day for a month. She stopped and looked at it and wanted it with a sharpness that made her eyes sting. It was not the dress. It was that she could not remember the last time she had wanted anything enough for it to hurt.
 
@@ -202,13 +205,15 @@ She was fourteen when the last report came. It did not say *Pass.*
 
 She did not cry. She was past that. She sat at the kitchen table and did her sums, with the terrible clear arithmetic of fourteen. She had given it five years and all the wanting she had, and it had given her back a sentence of five words. A thing you love and are no good at, she decided, is a hobby. And a person cannot live on a hobby.
 
-She put the shoes in a shoebox, and the shoebox on the top shelf of the wardrobe, and she never again in her life set her heart on anything she was not certain of doing well. She began to study in the hours that came free. She was very good at studying. There was relief in it, like setting down something heavy, and she took the relief for happiness, and went on taking it for happiness for fifteen years.
+She put the shoes in a shoebox, and the shoebox on the top shelf of the wardrobe, and she never again in her life set her heart on anything she was not certain of doing well. She began to study in the hours that came free. She was very good at studying. She came top of her year, and then of her degree, and she chose the hardest company in the country to get into, and got in. There was relief in it, like setting down something heavy, and she took the relief for happiness, and went on taking it for happiness for fifteen years.
 
 Standing on the station road with her hand on a stranger's fence, she understood two things, and the second was worse than the first.
 
-The first was that the band had not taken ballet from her. She had done that herself. She had filed it under *hobby* and shut the drawer years before Universe Intelligence ever touched her wrist. The company had only come along afterwards and finished the job, so neatly that she forgot there had been a drawer.
+The first was that the band had not taken ballet from her. She had done that herself. She had filed it under *hobby* and shut the drawer years before Universe Intelligence ever touched her wrist. The company had only come along afterwards and taken the decision itself, with everything the decision had been about, so neatly that she forgot there had ever been a drawer.
 
 The second was why it had gone so completely. There had been nothing in those five years but pain and wanting. There was not one moment of it that a person could have put in a report. It was made entirely of what keeps people awake, and so there had been nothing for the band to leave.
+
+So she had come to the city believing that the job was the whole of her ambition, the first thing and the only thing she had ever wanted. She had remembered it that way for four years. It was her second ambition. The first had been larger, and she had not been equal to it.
 
 It had been the worst thing in her childhood. It had been the best time of her life. She had spent every week of it wishing it were over, and she would have given anything, now, to climb that stair once more and feel her stomach turn over at the smell of bread.
 

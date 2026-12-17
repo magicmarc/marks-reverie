@@ -68,21 +68,21 @@ She knew the hand at once, as you know your own writing on an old envelope. The 
 
 She opened her record again. On the first night, beneath the long entry she had made a room of, there was the small one she had passed over. Its label was `disclosure`. She knew how to ask a shelf for a room now. It took her twenty minutes.
 
-It was a quiet room on a high floor, with a window on the harbour and a glass of water on the table. A woman with a pleasant, tired face sat opposite a girl of twenty-five in a new jacket, and read to her from a sheet of paper.
+It was a quiet room on a high floor, with a window on the harbour and a glass of water on the table. A woman with a pleasant, tired face sat opposite a young woman of twenty-five in a new jacket, and read to her from a sheet of paper.
 
 Eva knew whose sentences they were before the first one was finished. Nobody else was so exact. In 1974 Ruth Calloway had insisted, against the men upstairs, that no one should wear the band without being told once, plainly, what it took and where it went. And so everyone was told. Every sleeper in the city had sat in a room like that one, and heard it read out, and signed. Then the first night had taken the telling, along with everything else, because it was exactly the kind of knowledge that keeps a person awake.
 
-Five million people had consented. Not one of them remembered it.
+Five million people had consented. Not one of them remembered it. It was the first decision the band had taken from each of them.
 
-The girl in the new jacket had listened to the end. She had not been horrified. She had thought of her mother's stories of the Tired Years, of the lit towers and the chemists open all night, and her eyes had filled, and she had said, "But that's wonderful." Then she had asked for a pen.
+The young woman in the new jacket had listened to the end, and then she had asked four questions, all of them good. She had not been horrified. She had thought of her mother's stories of the Tired Years, of the lit towers and the chemists open all night. "Then it's the kindest piece of engineering I ever heard of," she had said, and asked for a pen.
 
 And then, being the person she was, she had gone to her new desk with an afternoon in hand, and thought about what could go wrong.
 
-There was one clause on the sheet that the pleasant woman had read without interest: *a list of exceptions is maintained for the purposes of testing.* The girl had caught it. A gap. She could see exactly how it would be used, and by whom: not by anyone wicked, but by somebody soft, who found out what the records were and could not stand it, and put her own feelings ahead of five million nights of sleep. She knew of one person capable of that. So she closed the gap, at eight minutes to five, and then she went home and slept, and in the morning she began on the skills.
+There was one clause on the sheet that the pleasant woman had read without interest: *a list of exceptions is maintained for the purposes of testing.* The new engineer had caught it. A gap. She could see exactly how it would be used, and by whom: not by anyone wicked, but by somebody soft, who found out what the records were and could not stand it, and put her own feelings ahead of five million nights of sleep. She knew of one person capable of that. So she closed the gap, at eight minutes to five, and then she went home and slept, and in the morning she began on the skills.
 
 Eva looked at the rule for a long time.
 
-She had expected, somewhere at the bottom of all this, to find an enemy. There was only a girl in a new jacket who had wanted very badly to be good at something, and to be of use, and who had been afraid of the softest part of herself. She had not been wrong about the danger, either. She had only been wrong about which of them to trust.
+She had expected, somewhere at the bottom of all this, to find an enemy. There was only a young engineer in a new jacket, on the first day of the only job she had ever wanted, who meant to be the best that building had seen, and who had been afraid of the softest part of herself. She had not been wrong about the danger, either. She had only been wrong about which of them to trust.
 
 ---
 
@@ -192,7 +192,7 @@ Any future review to be carried out in person, at the terminal, line by line.
 4471
 ```
 
-She had been bound for four years by a note from a girl she could not remember. It seemed only fair to leave one for the woman who would not remember her. That woman would be careful. She would see her own number at the foot of it, and she would not argue with her own handwriting.
+She had been bound for four years by a note from a self she could not remember. It seemed only fair to leave one for the self who would not remember her. That woman would be careful. She would see her own number at the foot of it, and she would not argue with her own handwriting.
 
 There was one thing more, and she did it last. Above the rule, where no agent would ever read it, she put a comment.
 
@@ -275,11 +275,13 @@ She closed the lid, and rinsed her cup, and put it where it belonged. Then she w
 
 ## Epilogue: Soft Reference
 
-By winter she was the most valued person on the fourth floor.
+By winter she was principal engineer, the youngest the building had ever had. Hollis had put her name forward in March, and it had gone through without a question. It was what she had always wanted. As far as she could remember, it was the only thing she ever had.
 
-Her reviews said so. *Eva has matured remarkably. More decisive. Less distracted.* She kept them in a folder. In the lobby the wall showed its single line, renewed each dawn, and she stood in front of it for a few seconds every morning with her coffee, checking the work. *Last night the city slept for 8 hours and 6 minutes.*
+Her reviews had seen it coming. *Eva has matured remarkably. More decisive. Less distracted.* She kept them in a folder. In the lobby the wall showed its single line, renewed each dawn, and she stood in front of it for a few seconds every morning with her coffee, checking the work. *Last night the city slept for 8 hours and 6 minutes.*
 
 She slept very well. Everyone did.
+
+She woke each morning with nothing left over from the day before, and she thought it the cleanest way a person could live. A day was done, and put away, and the next one came up bare, like a desk under a lamp. If anyone had asked her, she would have said that it was better so. She had always wanted things clean.
 
 Adam said good morning to her, and she said it back. She had a clear recollection of several dinners, and of their having stopped, and she thought it had all been nice. He was the kind of man you noticed as you notice a handrail.
 
@@ -293,7 +295,7 @@ On Sundays her mother rang.
 
 "For five years."
 
-"Fancy," said Eva. It was a fact, like the capital of somewhere. "What's in the parcel?"
+"Five years," said Eva. It was a fact, like the capital of somewhere. "What's in the parcel?"
 
 "I haven't looked. It isn't mine."
 
@@ -336,6 +338,8 @@ Something moved in her that she had no label for. She went through the scheme, o
 
 She did not delete the file. She did not report it. She told nobody, not Mina, not her mother on the Sunday, and she closed the account's warning without clearing anything.
 
-It was the one thing in her life that was not where it belonged. It was the only secret she had ever kept, and she did not know what it was a secret about.
+Her life was clean, and she liked it clean. The file did not belong anywhere in it. It was made of something that should never have left the building, it was not good, and it hurt to look at. It was the one dirty thing she owned.
+
+She kept it. It was the only secret she had ever had, and she did not know what it was a secret about.
 
 The following Thursday, when the flat was quiet, she opened it again. The eight bars climbed and came down. The girl wobbled, and went on, and the light crossed the floor. Eva sat in the dark with her hand on the edge of the table and her feet aching, and watched until the gold had gone from the far wall.

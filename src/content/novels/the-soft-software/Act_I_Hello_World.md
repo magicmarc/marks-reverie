@@ -2,7 +2,7 @@
 title: "Act I: Hello, World"
 excerpt: "Eva has the job she always wanted. A routine task sends her down to the oldest machine in the building."
 publishedAt: "2026-12-17"
-readTime: 11
+readTime: 12
 tags: ["novel", "fiction", "the-soft-software"]
 slug: "act-i"
 ---
@@ -11,9 +11,9 @@ Eva liked things to be where they belonged.
 
 She liked a drawer that shut properly and a list with every line ticked. She liked the hour at the end of a day when the last thing had been put back and a desk was only a desk again, bare and quiet under the lamp. As a small girl she had arranged her pencils by length, and then, feeling sorry for the shortest one out on the end, had moved it to the middle where it would have company.
 
-She had never grown out of either half of that. She wanted things in order, and she could not bear for anything to be left out. If you had asked her what she hoped to do with her life, she would have said, a little shyly, that she would like to be of use.
+She had never grown out of either half of that. She wanted things in order, and she could not bear for anything to be left out. At twenty-nine she was the engineer other engineers brought their mess to, and she had not got there by being modest about what she could do.
 
-So she had wanted, for as long as she had wanted anything, to work at Universe Intelligence.
+She had one ambition, and it was the job. As far as she could remember, it was the only thing she had ever wanted. She had set her sights on Universe Intelligence at nineteen, in a town four hours inland where nobody knew anyone who worked there. She had arrived at twenty-five, and by now a good part of the building ran on instructions she had written.
 
 ---
 
@@ -21,11 +21,17 @@ So she had wanted, for as long as she had wanted anything, to work at Universe I
 
 There had been a time, before Eva was born, when the city did not sleep.
 
-Her mother still spoke of it the way people speak of a drought. Nobody could say when it had begun. Work had grown until it no longer fitted inside the day, and then it had followed people home, up the stairs and into bed with them, and lain down between husbands and wives. At three in the morning the towers along the harbour were lit from top to bottom, and behind every lit window someone lay rigid on a pillow, drafting tomorrow, regretting yesterday, counting what was owed and what was hoped for. The chemists stayed open all night. People spoke of being tired the way they spoke of the weather, without expecting it to change.
+Her mother still spoke of it the way people speak of a drought. It had begun, she said, with the tools.
+
+Every year there were new ones, and every one of them was going to give people their evenings back. They did make the work quicker, and the time they saved was spent at once on more work. But that was not what kept the city awake. What the tools chiefly brought was information.
+
+Once, a person with something to decide had known three things about it, and had settled the matter by supper. Now she could know three hundred. The three hundred did not agree with one another, and there would be more in the morning. Every choice, at work or at home, arrived with everything that could be known about it, and nobody could finish making up her mind. Nor could she leave a decision alone once it was made. The figures went on coming in afterwards, to show her what the other choice would have been worth.
+
+So people took their decisions to bed with them. At three in the morning the towers along the harbour were lit from top to bottom, and behind every lit window someone lay rigid on a pillow, going back over what she had chosen and forward over what she had still to choose. The chemists stayed open all night. People spoke of being tired the way they spoke of the weather, without expecting it to change.
 
 Universe Intelligence had changed it.
 
-The company made one thing, and gave it away. It was a band, finer than a hair, that sat beneath the skin of the left wrist and left a pale line there like an old scar. You wore it, and you slept. The company called what ran on it *the soft software*, because nobody ever felt it working. That was all anyone needed to know about it, and it was all most people did know. You lay down at eleven and the day slid from you like a coat from the shoulders, and you woke at seven with the light on the ceiling and nothing on your mind.
+The company made one thing, and gave it away. It was a band, finer than a hair, that sat beneath the skin of the left wrist and left a pale line there like an old scar. You wore it, and you slept. The company called what ran on it *the soft software*, because nobody ever felt it working. That was all anyone needed to know about it, and it was all most people did know. You lay down at eleven and the day slid from you like a coat from the shoulders, and you woke at seven with the light on the ceiling and nothing on your mind. Whatever you had decided the day before stayed decided.
 
 The company's building was the tallest on the harbour, a column of pale glass that caught the morning before anything else in the city did. In the lobby, a wall three floors high showed a single line, renewed each dawn. *Last night the city slept for 8 hours and 6 minutes.* Beneath it, in letters small enough to seem modest, was the only message the company had ever put its name to: *The soft software gives you a good night's sleep.*
 
@@ -37,9 +43,9 @@ Every morning Eva stood in front of that wall for a few seconds with her coffee.
 
 Her own part in it was the records.
 
-Everyone who wore the band had one. Each night, from five million sleepers, new entries came in, and each morning they had to be filed, labelled, checked against the old ones and put where they belonged. That was Eva's department. Its name was Records Integrity. The floors above called it housekeeping, and did not mean it kindly.
+Everyone who wore the band had one. Each night, from five million sleepers, new entries came in, and each morning they had to be filed, labelled, checked against the old ones and put where they belonged. That was Eva's department, and she was its senior engineer. Its name was Records Integrity. The floors above called it housekeeping, and did not mean it kindly.
 
-Eva did not mind. She liked housekeeping.
+Eva did not mind. Housekeeping was the one part of the company that would be missed by lunchtime if it stopped, and she liked it.
 
 She liked the morning queue, long and untidy, and the same queue at five o'clock with nothing in it. She liked finding a record that had strayed under the wrong number and carrying it, so to speak, back to its own shelf. She thought of each one as belonging to somebody: a stranger asleep in some room across the water, who had left this in her keeping without knowing her name. She did not need them to know. Nothing left in Eva's care got lost.
 
@@ -57,7 +63,7 @@ There was a second reason she had wanted the job, and it was a rule. She could n
 
 She applied it to most things. Cooking was a hobby. Novels were a hobby. The harbour, the jacarandas along the station road, the question of whether to ring her mother on Sunday: all of it went into a drawer marked *entertainment*, to be opened when the real work was done. The real work was never quite done, and the drawer stayed shut.
 
-The job answered the rule handsomely. It paid well, into her own account, under her own name. But the rule was not why she was happy there. She was happy because every morning there was something to put straight, and by evening it was straight, and somewhere a stranger slept the better for it.
+The job answered the rule handsomely. It paid well, into her own account, under her own name. But the rule was not why she was happy there. She was happy because every morning there was something to put straight, and by evening it was straight, and somewhere a stranger slept the better for it. She meant to go further. **Hollis**, the director, would retire in a few years, and she intended to have his office, and did not think that unreasonable.
 
 Four years of it had changed her, and she was proud of the change. She had been a soft girl, easily moved, the kind who cried at the ends of films and could not walk past a bird on the pavement. She was logical now. She was pragmatic. Her quarterly reviews said so in nearly the same words each time: *Eva has matured remarkably. More decisive. Less distracted.* She kept them in a folder and reread them the way other people look at photographs.
 
@@ -69,7 +75,7 @@ That same morning, before stand-up, she had found a spider in the kitchen sink a
 
 ## Eva's Skills
 
-She was also diligent, and this was the thing the floor knew her for.
+She was the best engineer on the floor, and the most diligent, and the floor knew it.
 
 In her second week at the company she had written the first of what everyone now called *Eva's skills*: the instructions the agents ran on. How to file a record. How to label one. What to check twice, what to report, what to skip. She had kept at it for months, evenings and weekends, until there were four hundred pages of them, each one careful and complete, each one closing the gaps the last had left.
 
@@ -101,7 +107,7 @@ On Thursday there was a card on her keyboard, in square, legible handwriting.
 
 *Dinner next Thursday? I've booked somewhere. — A.*
 
-She read it twice. Nobody had ever arranged anything on her behalf, and she was surprised by how restful it was to be arranged for.
+She read it twice. She arranged things all day, for forty people and several thousand agents. Nobody had ever arranged anything on her behalf, and she was surprised by how restful it was.
 
 "He's very steady," said the woman at the next desk.
 
@@ -113,7 +119,7 @@ She did not answer the card that day, or the next. She was not sure that dinner 
 
 ## The Ticket
 
-**Hollis**, the director, called her in that afternoon. He was a mild man in a grey cardigan who always seemed pleased to see whoever came through his door, and slightly unsure of their name.
+Hollis called her in that afternoon. He was a mild man in a grey cardigan who always seemed pleased to see whoever came through his door, and slightly unsure of their name.
 
 "There's a module called LOOM," he said. "Oldest thing we have. Older than the building. It was the first records system, before any of this. Nobody's opened it in thirty years, and it's costing us a machine in the basement that the fire inspectors hate. I'd like it retired. You're the most careful person I've got."
 
@@ -182,9 +188,11 @@ She went back to the file to finish. Her eye fell on the line beneath the commen
 // Yes, I am dead. Don't let it put you off. Come back tomorrow.
 ```
 
-Eva stood up so quickly that the embroidered cushion slid sideways on the chair.
+Eva was not a nervous woman, and she did the sensible things first. She scrolled up, and down again. The line was there. As far as the machine was concerned, it had always been there.
 
-She climbed both flights without waiting for the lift. On the train home she held her bag in her lap with both hands, and at the flat she checked the lock twice, and for the first time since she had moved in she left the lamp burning by the bed.
+Then she stood, so quickly that the embroidered cushion slid sideways on the chair.
+
+She climbed both flights without waiting for the lift. On the train home she held her bag in her lap with both hands. At the flat she checked the lock twice, which annoyed her, and for the first time since she had moved in she left the lamp burning by the bed, which annoyed her more.
 
 Then she slept, as she always did, for eight hours, deeply and without a dream.
 

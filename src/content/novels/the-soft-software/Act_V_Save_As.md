@@ -43,10 +43,10 @@ She thought of the morning queue. Each night, from five million sleepers, new en
 // I thought I was keeping it safe. I thought, one day they may want it back.
 // Nobody has ever asked for anything back. You cannot ask for what you do not know you had.
 // It was the men upstairs who saw what the shelves were. I had only seen a storeroom.
-// They saw everything a city had ever wanted, and everything it could not bear, sorted and labelled, with nobody using it.
+// They saw every decision a city had ever made, with what was wanted and what it cost, sorted and labelled, and nobody using it.
 ```
 
-So they had used it. That was the research. The floors above put their questions to the shelves. What do people want? What will they do to get it? What is it they cannot stand? Out of the answers came Forecasting, which could say in September who would sleep badly in March. Out of the answers came next year's band, and another minute on the wall.
+So they had used it. That was the research. The floors above put their questions to the shelves. What do people want? What will they choose? What is it they cannot stand? Out of the answers came Forecasting, which could say in September who would sleep badly in March. Out of the answers came next year's band, and another minute on the wall.
 
 And out of the shelves themselves came something else.
 
@@ -139,7 +139,7 @@ Eva asked one shelf, and she did not ask it a question. She asked it for a room.
 
 She built it herself. She could have said what she wanted and let it turn up, as Adam did; she tried that first, for an hour, and what turned up was lovely and false. The agents made her a studio like an advertisement, and a dancer who rose on her toes like smoke. Of course they did. They wanted to get it right.
 
-So she did it by hand, as Ruth would have, a line at a time, in the evenings, at a desk on the fourth floor with the lamp on. It took three weeks. She had not written code since her training. She was slow, and she found that she loved it, the way she had once loved the hour at the end of the day when the last thing was put back.
+So she did it by hand, as Ruth would have, a line at a time, in the evenings, at a desk on the fourth floor with the lamp on. It took three weeks. She had not written code by hand since her training. But she had spent four years telling machines exactly what she meant, and it came back to her within the week. She found that she loved it, the way she had once loved the hour at the end of the day when the last thing was put back.
 
 She put in the floor, worn silver along the wall. She put in the barre at two heights and the rosin box in the corner. She put in the pianist, who was only a back and a pair of hands, because that was all the record had of her, and gave her the eight bars that climbed and came down. She put in a small clear *tick* under the music, in time, and when she heard it for the first time through the speaker she had to stop and walk about the empty floor.
 
@@ -180,7 +180,7 @@ Eva watched with both feet aching under the table.
 
 "What's that?"
 
-Mina was in the doorway in her dressing gown, with a glass of water. She was a cheerful, incurious girl who worked in insurance and had never, in two years, asked Eva a question that needed more than a word.
+Mina was in the doorway in her dressing gown, with a glass of water. She was a cheerful, incurious woman who worked in insurance and had never, in two years, asked Eva a question that needed more than a word.
 
 "Something I made."
 

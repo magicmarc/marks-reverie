@@ -101,9 +101,9 @@ On the Wednesday she found this, a long way down, beside a routine that did noth
 
 It was eleven minutes past seven. Eva looked at the line for a long time. Then she went upstairs, and found him still at his lamp, and said yes.
 
-He took her to a rooftop above the harbour where the tables had candles in glass jars and the ferries went back and forth below like lit toys. He had booked it a week ahead. He had asked for the table out of the wind. He pulled out her chair, and ordered for both of them without opening the menu, and the food was exactly what she would have chosen if she had been the sort of person who knew what she wanted.
+He took her to a rooftop above the harbour where the tables had candles in glass jars and the ferries went back and forth below like lit toys. He had booked it a week ahead. He had asked for the table out of the wind. He pulled out her chair, and ordered for both of them without opening the menu, and the food was exactly what she would have chosen, if she had ever taken the time to choose.
 
-She had braced herself to be nervous, and she was not. It was impossible to be nervous in his company. Nothing could go wrong near Adam; you felt that the waiters knew it too. Being with him was like sitting in the passenger seat of a car that someone else was driving well. She watched his large hands turn the stem of a glass and thought, with a kind of wonder, *I could put something down here.*
+She had expected to be on her guard, and she was not. It was impossible to be on your guard in his company. Nothing could go wrong near Adam; you felt that the waiters knew it too. Being with him was like sitting in the passenger seat of a car that someone else was driving well. She watched his large hands turn the stem of a glass and thought, with a kind of wonder, *I could put something down here.*
 
 He told her about Forecasting, where he had led the model that could say in September who would sleep badly in March.
 
@@ -119,13 +119,17 @@ He smiled. "No idea."
 
 "It's right," he said, kindly, as though she had asked him whether the floor would hold. "You worry a great deal, don't you?"
 
+"I check things," said Eva. "It's what I'm paid for."
+
+He laughed, pleasantly, as though she had made a joke.
+
 She thought of telling him about the basement, and the woman in the margins. She found that she did not want to. It was the first thing in her adult life that she had kept back from anyone, and she turned it over under the tablecloth like a coin in a pocket.
 
 He walked her to the station. At the gate he said, "Text me when you're in," and she did, and he answered within the minute: *Good. Sleep well.*
 
-On the train she tried to count the questions he had asked her in three hours. She was good at counting. There were two. *Are you warm enough?* and *You worry a great deal, don't you?* Neither had needed an answer.
+On the train she tried to count the questions he had asked her in three hours. She was good at counting. There were two. *Are you warm enough?* and *You worry a great deal, don't you?* He had not really wanted the answer to either.
 
-It did not trouble her as much as it might have. There was something to be said, after all, for a man who did not need to know what was holding him up. She had been asked to dinner and she had gone, and she had been looked after from the first minute to the last. She thought Ruth would be pleased.
+It did not trouble her as much as it might have. There was something to be said, after all, for a man who did not need to know what was holding him up. She had been asked to dinner and she had gone, and she had been looked after from the first minute to the last. She thought Ruth would have called it a fair trial.
 
 In the morning she remembered the rooftop very clearly, the candles and the ferries and what they had eaten. She thought it had been nice. She could not have said more than that.
 
