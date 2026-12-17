@@ -2,7 +2,7 @@
 
 import Link from 'next/link'
 import { BlogPost } from '@/lib/blog'
-import styled from 'styled-components'
+import styled, { keyframes } from 'styled-components'
 import ReactMarkdown from 'react-markdown'
 
 const Container = styled.div`
@@ -60,6 +60,11 @@ const Progress = styled.div`
   border-radius: 12px;
 `
 
+const cursorBlink = keyframes`
+  0%, 55% { opacity: 1; }
+  56%, 100% { opacity: 0; }
+`
+
 const Content = styled.div`
   font-size: 1.1rem;
   line-height: 1.8;
@@ -97,6 +102,74 @@ const Content = styled.div`
     margin: 2rem 0;
     font-style: italic;
     color: ${props => props.theme.colors.text.secondary};
+  }
+
+  /* Fenced code blocks are shown as an old green-screen terminal */
+  pre {
+    position: relative;
+    margin: 2.5rem 0;
+    padding: 1.6rem 1.75rem 1.4rem;
+    background: radial-gradient(ellipse at center, #15221b 0%, #0b120e 100%);
+    border: 1px solid #1f2d25;
+    border-radius: 14px;
+    box-shadow: inset 0 0 48px rgba(0, 0, 0, 0.55), 0 8px 24px rgba(0, 0, 0, 0.12);
+    color: #9be7a5;
+    font-family: ${props => props.theme.typography.fontFamily.mono};
+    font-size: 0.95rem;
+    line-height: 1.75;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    overflow: hidden;
+    text-shadow: 0 0 8px rgba(125, 235, 150, 0.35);
+  }
+
+  /* Faint scanlines over the screen */
+  pre::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(
+      to bottom,
+      rgba(255, 255, 255, 0.035) 0,
+      rgba(255, 255, 255, 0.035) 1px,
+      transparent 1px,
+      transparent 3px
+    );
+    pointer-events: none;
+  }
+
+  pre code {
+    background: none;
+    padding: 0;
+    border-radius: 0;
+    font-size: inherit;
+    font-style: normal;
+    color: inherit;
+  }
+
+  /* Block cursor waiting on the line below the text */
+  pre code::after {
+    content: '';
+    display: inline-block;
+    width: 0.6em;
+    height: 1.1em;
+    vertical-align: text-bottom;
+    background: #9be7a5;
+    box-shadow: 0 0 8px rgba(125, 235, 150, 0.5);
+    animation: ${cursorBlink} 1.2s steps(1) infinite;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    pre code::after {
+      animation: none;
+    }
+  }
+
+  @media (max-width: 768px) {
+    pre {
+      padding: 1.2rem 1.1rem 1rem;
+      font-size: 0.85rem;
+    }
   }
 `
 

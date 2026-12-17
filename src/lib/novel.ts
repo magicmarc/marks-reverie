@@ -33,7 +33,7 @@ const novelsDirectory = path.join(process.cwd(), 'src/content/novels')
 export function getAllNovels(): Novel[] {
   const novelDirs = fs.readdirSync(novelsDirectory)
   
-  return novelDirs.map(novelSlug => {
+  const novels: Novel[] = novelDirs.map(novelSlug => {
     const novelPath = path.join(novelsDirectory, novelSlug)
     const metadataPath = path.join(novelPath, 'metadata.md')
     
@@ -79,6 +79,11 @@ export function getAllNovels(): Novel[] {
       acts
     }
   })
+
+  // Newest novel first
+  return novels.sort(
+    (a, b) => new Date(b.metadata.publishedAt).getTime() - new Date(a.metadata.publishedAt).getTime()
+  )
 }
 
 export function getNovelBySlug(slug: string): Novel | null {
