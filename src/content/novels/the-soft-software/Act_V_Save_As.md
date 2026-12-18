@@ -32,7 +32,7 @@ And for six years afterwards something in her had gone on reaching for them. She
 
 The weave knew nothing of the station road. Nothing had been written to it since August, and as far as it could tell she had not reached again.
 
-They were all there, whole, in a memory she had kept clean for a living. In seven months it would be five years. They would come up one morning in June in somebody's queue, with their size and their age, and somebody would glance at the size.
+They were all there, whole, in a memory she had kept clean for a living, and in seven months they would come up in somebody's queue.
 
 It would be Noor, very likely. Noor would be pleased to be trusted with it.
 
@@ -40,7 +40,7 @@ It would be Noor, very likely. Noor would be pleased to be trusted with it.
 
 ## Thursdays
 
-You could not read a strand, any more than you could read a face. It was not written in anything. It was the thing itself, pressed flat.
+You could not read a strand, any more than you could read a face. It was the thing itself, pressed flat.
 
 But the soft software could open it out again. It had to be able to. That was how it made a dream: every night it built each sleeper's day again from the weave, and went through it, and chose where to cut. The method was forty years old, and it was Ruth's.
 
@@ -93,9 +93,9 @@ It was the first thing she had ever taken out of the building. She had not so mu
 
 She ran it that night at the kitchen table, with the lamp off. It was a dream, she supposed, by the software's own method. The difference was that she had made it herself, and that it would still be there in the morning.
 
-The room came up out of the dark: the silver floor, the two rails, the corner with the yellow box. The back of the pianist. Eight bars. The girl took her place at the barre, heels together, one hand resting on the wood with the fingers long and the thumb tucked under, and began.
+The room came up out of the dark: the silver floor, the two rails, the corner with the yellow box. Eight bars. The girl took her place at the barre, heels together, one hand resting on the wood with the fingers long and the thumb tucked under, and began.
 
-She was not good. Her heel crept. Her arm was late. Halfway through she wobbled, and caught herself, and set her jaw, and went on, and the sun came down to the level of the window and laid its gold cloth over the floor, and on the far wall a tall shadow lifted its arm with a grace the girl herself had never once managed.
+She was not good. Her heel crept. Her arm was late. Halfway through she wobbled, and went on, and the sun came down to the level of the window and laid its gold cloth over the floor, and on the far wall a tall shadow lifted its arm with a grace the girl herself had never once managed.
 
 Eva watched with both feet aching under the table.
 

@@ -72,7 +72,7 @@ She was too close to the screen. She sat back.
 // You'll have counted the lines by now. 14,212. It bothers me too that it isn't a round number.
 ```
 
-It did bother her. It had bothered her since the moment the item came up.
+It did bother her.
 
 ```
 // This next part is dull. I wrote it on a Friday and I was cross. Read it anyway. I would know if you skipped.
@@ -80,7 +80,7 @@ It did bother her. It had bothered her since the moment the item came up.
 
 It was the knowing that frightened her. The comments seemed to know which part she would turn to next, and how tired she was, and the precise small things that snagged in her mind. She read in the evenings, after the floor had emptied, and twice she looked up from her desk quite sure there would be someone standing at the end of the row with her arms folded.
 
-There was a reasonable account of it, and by the fourth day she had found it. Ruth had not been watching anyone. Ruth had written for a reader she could describe in advance, because the reader she had in mind was herself. She knew that a certain kind of person would check the staff file, because she would have checked it. She knew that such a person would count the lines and be irritated by the total. She had left a note at every place where her own attention would have caught.
+There was a reasonable account of it, and by the fourth day she had found it. Ruth had not been watching anyone. Ruth had written for a reader she could describe in advance, because the reader she had in mind was herself. She had left a note at every place where her own attention would have caught.
 
 And the notes fitted. That was the thing Eva kept returning to on the train, with her forehead against the cool of the glass. It was like finding a coat left in a cloakroom decades ago and discovering that it sat exactly across her shoulders. Every habit she had in front of that file, some stranger had had before her. She had never met anyone of her own kind. She had not known there was a kind.
 
@@ -101,7 +101,7 @@ It had other words. It said *sleeper*, where the fourth floor said wearer. It sa
 // It is, in the way that a letter is ink. Keep reading.
 ```
 
-She did not put that in the notebook as a hypothesis. She copied it on to a page by itself, and looked at it, and turned the page.
+She copied it on to a page by itself, and looked at it, and turned the page.
 
 ---
 
@@ -134,7 +134,7 @@ It was eleven minutes past seven. Eva looked at the line for a long time. Then s
 
 He took her to a rooftop above the harbour where the tables had candles in glass jars and the ferries went back and forth below like lit toys. He had booked it a week ahead. He had asked for the table out of the wind. He pulled out her chair, and ordered for both of them without opening the menu, and the food was exactly what she would have chosen, if she had ever taken the time to choose.
 
-She had expected to be on her guard, and she was not. It was impossible to be on your guard in his company. Nothing could go wrong near Adam; you felt that the waiters knew it too. Being with him was like sitting in the passenger seat of a car that someone else was driving well. She watched his large hands turn the stem of a glass and thought, with a kind of wonder, *I could put something down here.*
+She had expected to be on her guard, and she was not. Nothing could go wrong near Adam; you felt that the waiters knew it too. Being with him was like sitting in the passenger seat of a car that someone else was driving well. She watched his large hands turn the stem of a glass and thought, with a kind of wonder, *I could put something down here.*
 
 He told her about Forecasting, where he had led the model that could say in September who would sleep badly in March.
 
@@ -152,7 +152,7 @@ He smiled. "Haven't the faintest."
 
 "I check things," said Eva. "It's what I'm paid for."
 
-He laughed, pleasantly, as though she had made a joke.
+He laughed, pleasantly. He thought she had made a joke.
 
 "And the chip?" said Eva. "What do you suppose it does all night?"
 

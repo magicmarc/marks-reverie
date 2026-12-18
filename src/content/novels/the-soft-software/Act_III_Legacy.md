@@ -53,7 +53,7 @@ And then, slowly, she began to see the quality in the code itself, which the com
 
 Eva read that one on a Wednesday, and sat for a long time with her hand flat on the desk.
 
-She knew the word for what was happening to her, and she was too honest to use a smaller one. She was falling for a woman she would never meet, on the strength of some remarks in the margins of a scheduling program. It was ridiculous. It was also the most attentive company she had ever kept. Each morning she came in calm, and each evening she went home with her heart going, and she had stopped wondering at the difference and begun simply to wait for the evenings.
+She knew the word for what was happening to her, and she was too honest to use a smaller one. She was falling for a woman she would never meet, on the strength of some remarks in the margins of a scheduling program. It was ridiculous. It was also the most attentive company she had ever kept. She had begun simply to wait for the evenings.
 
 ---
 
@@ -107,7 +107,7 @@ One of the volunteers, a ferry engineer, had chosen a school for his daughter in
 
 ```
 // It was never the work. A person can do a great deal of work and sleep like a child.
-// It was the deciding. We had given everyone more to know than anyone can carry, about every single thing,
+// We had given everyone more to know than anyone can carry, about every single thing,
 // and no way to put any of it down.
 ```
 
@@ -170,7 +170,7 @@ On the first night she dreamt, and nobody had arranged the dream, and Pryor was 
 
 She went to the directors. The founders were long gone by then. She was thanked for her years of service.
 
-She went to the lawyers, and asked what she was permitted to say, and to whom. They showed her her own signature. She was permitted to say nothing, to no one, in any form, outside the building. She had read it properly at the time, and there was no gap in it. She looked for one for a month.
+She went to the lawyers, and asked what she was permitted to say, and to whom. They showed her her own signature. She had read it properly at the time, and there was no gap in it. She looked for one for a month.
 
 ```
 // I may not speak, write, publish or hint. Not outside this building.
@@ -178,7 +178,7 @@ She went to the lawyers, and asked what she was permitted to say, and to whom. T
 // I am permitted to comment my own code. Nobody thought to forbid it. Nobody reads it.
 ```
 
-So in her last winter she went back to the program she had written at forty-two, and wrote in the margins. She knew by then that the agents skipped comments; she had watched the habit begin. She knew that nobody opened a file any more. She wrote for the one person who might: someone who could not let a large, old, odd-numbered thing go past without looking at it.
+So in her last winter she went back to the program she had written at forty-two, and wrote in the margins. She knew by then that the agents skipped comments; she had watched the habit begin. She knew that nobody opened a file any more, unless it were someone who could not let a large, old, odd-numbered thing go past without looking at it.
 
 ```
 // Doubt came late, and it came all at once, and by then there was nobody left in the building who could read this.
@@ -192,7 +192,7 @@ She died the following spring. The staff file gave no cause, and listed nobody a
 
 ## Recognition
 
-Eva read the end of it on a Sunday, alone on the floor, and did not go home for some time.
+Eva read the end of it on a Sunday, alone on the floor.
 
 It would have been easier if Ruth had been kind. She had not been, and she had not pretended to be. *I was not kind,* she had written, somewhere in the nine hundred lines. *I was correct, which I took for the same thing.*
 
@@ -202,7 +202,7 @@ Eva read that with a tightening she could not at first name. It was not disappoi
 
 The coat she had found in the cloakroom fitted across the shoulders. She was beginning to see that it had been cut for a harder woman than she had taken herself to be, and that it fitted all the same.
 
-It was not a gentle voice. It was the voice of a woman who had been hard all her life, and was trying, late and without practice, to be honest instead. Eva loved it more for that. Tenderness from the tender is easily come by. This had cost something.
+It was the voice of a woman who had been hard all her life, and was trying, late and without practice, to be honest instead. Eva loved it more for that. Tenderness from the tender is easily come by. This had cost something.
 
 ---
 
@@ -210,7 +210,7 @@ It was not a gentle voice. It was the voice of a woman who had been hard all her
 
 She went on having dinner with Adam. It became a thing that happened on Thursdays.
 
-He was as he had been on the rooftop. He booked, he ordered, he saw her to the station, and she texted when she was in. He never once made her wait or wonder. In a life built out of small exactitudes, Eva had never known the luxury of someone else being exact on her behalf, and she rested in it gratefully, the way you rest your weight on a banister on a long stair.
+He was as he had been on the rooftop. He booked, he ordered, he saw her to the station, and she texted when she was in. He never once made her wait or wonder, and she rested in it gratefully.
 
 She reported him to Ruth, in her head, on the train, as one reports a result. *I went. It is going well.*
 
@@ -324,7 +324,7 @@ She did not answer it.
 
 For four years she had been tending something far more intimate than machines.
 
-She had fought on three floors to put a human hand on that key. She had wanted a person to be there, in case. A person had been there. For four years, something over three hundred thousand times, the person had looked at the size, to be polite, and pressed.
+She had fought on three floors to put a human hand on that key. She had wanted a person to be there, in case. A person had been there. Something over three hundred thousand times, the person had looked at the size, to be polite, and pressed.
 
 Eva had never in her life deleted a thing she thought anybody wanted.
 
@@ -336,7 +336,7 @@ Eva had the access to any agent's memory; she had always had it, as a caretaker 
 
 Her agent's memory, the fourth floor would have called it. A weave, it turned out, was a list of nights. There were more than three and a half thousand of them. Each night had its dream, set down as a close and regular pattern that she could not read, like the back of a piece of cloth. Under the dream hung the strands that had been cut in the making of it, each with its size, its age, and its one grey line.
 
-She sat and looked at it. Three and a half thousand dreams she had never known she had, every one of them woven for her. Ten years of days put into a different order while she slept. And she had kept the thing that did it in good repair with her own hands.
+She sat and looked at it. Every one of those dreams had been woven for her, and she had never known she had them. Ten years of days put into a different order while she slept. And she had kept the thing that did it in good repair with her own hands.
 
 Most nights were small.
 
@@ -373,7 +373,7 @@ night 1.    11,004 lines.    unreferenced for 4 years, 2 months.
 
 She read it several times.
 
-To stop what? She had no hobbies. She had never had the patience for one. She went through herself again, more carefully than before, and there was nothing: no gap, no ache, no sense of a room she had left. Eleven thousand lines of it had been cut from her at nineteen, on her first night with the chip, and she could not have said what it was about. There was no reading a strand. It was not written in anything.
+To stop what? She had no hobbies. She had never had the patience for one. She went through herself again, more carefully than before, and there was nothing: no gap, no ache, no sense of a room she had left. Eleven thousand lines of it had been cut from her on her first night with the chip, and she could not have said what it was about. There was no reading a strand. It was not written in anything.
 
 The age puzzled her, and she looked at it more closely. A strand cut ten years ago ought to have been swept up long since. This one had not lain quiet. Something in her had gone on pointing to it, on and off, for years after it was cut, a little more faintly each time, and each time the reset had cut it again. The last time was four years and two months ago. She knew the date. It was the night of her first day at the tower.
 

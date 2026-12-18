@@ -2,7 +2,7 @@
 title: "Act I: Hello, World"
 excerpt: "Eva is very good at her job. One afternoon she hesitates over something she was about to remove."
 publishedAt: "2026-12-17"
-readTime: 19
+readTime: 18
 tags: ["novel", "fiction", "the-soft-software"]
 slug: "act-i"
 ---
@@ -13,7 +13,7 @@ She liked a drawer that shut properly and a list with every line ticked. She lik
 
 At twenty-nine she kept her days the way she had kept the pencils. She was up at seven and at her desk by half past eight. She wrote a list each morning and finished it. She did the dull part of a job first, and did it properly, and checked her own work twice before anyone else had the chance. None of it felt like effort to her. Discipline was simply what held a day together, as a seam holds a sleeve.
 
-She was a senior engineer at Soft Universe, and had been there four years. Other engineers had got into the habit of bringing her their mess. She took it without comment, and gave it back straight, and it did not need doing again.
+She was a senior engineer at Soft Universe, and had been there four years. Other engineers had got into the habit of bringing her their mess. She took it without comment, and gave it back straight.
 
 ---
 
@@ -33,21 +33,13 @@ Eva had set her sights on it at nineteen, in a town four hours inland where nobo
 
 What the company made was sleep. Anyone in the street would have told you so.
 
-There had been a time, before Eva was born, when nobody slept. Her mother still spoke of it the way people speak of a drought. It had begun, she said, when the machines got clever. Nobody had seen it coming. The machines were going to do the work, and people were going to have their evenings back, and for a year or two it had looked as though they would.
+Sleep was something people lost as they grew up. Children had it for nothing, as children always have. Then they went out to work, and within a year or two the nights went wrong. It was not the tiredness of labour. People who had lifted nothing heavier than a cup all day went to bed worn through, and lay there with their eyes open. It had been so since the machines got clever, before Eva was born. Her mother still spoke of those first years the way people speak of a drought: the towers along the harbour lit until morning, and a great many explanations, not one of which had helped anybody sleep.
 
-Then everyone grew tired, and nobody could say why. It was not the tiredness of labour. People who had lifted nothing heavier than a cup all day went to bed worn through, and lay there with their eyes open. The children slept, her mother said, as children always have. It was the grown-ups who could not. At three in the morning the towers along the harbour were lit from top to bottom. The chemists stayed open all night. There were quarrels in queues and on trains, and the markets lurched about from week to week like a man who has not been to bed. People spoke of being tired the way they spoke of the weather, without expecting it to change.
+Then there was the soft chip. It was smaller than a grain of rice, and it went in under the skin of the left wrist with a thing like a rubber stamp: one press, as a passport is stamped at a desk. It left a small pale square there, no bigger than a child's fingernail. Soft Universe gave it away to anyone who asked. You lay down at eleven and the day slid from you like a coat from the shoulders, and you woke at seven with nothing on your mind. It worked. Within three years the towers went dark at eleven, and the world, as her mother's generation said without irony, had calmed down.
 
-There had been a great many explanations at the time, her mother said, and not one of them had helped anybody sleep.
+People mostly had it done when they first went into an office, and found out what the days there were like. Inland, where Eva grew up, a good many did without altogether, her mother among them.
 
-Then there was the chip.
-
-It was smaller than a grain of rice. It went in under the skin of the left wrist with a thing like a rubber stamp: one press, as a passport is stamped at a desk, and it was done. It left a small pale square there, no bigger than a child's fingernail. Soft Universe gave it away, to anyone who asked. You lay down at eleven and the day slid from you like a coat from the shoulders, and you woke at seven with the light on the ceiling and nothing on your mind.
-
-It worked. Within three years there was hardly a wrist in the city without the stamp on it. The towers went dark at eleven. The chemists shut for the night. People stopped shouting in traffic. The markets steadied, and stayed steady. Hospitals closed whole wings. Other cities sent for the chip, and then other countries, and wherever it went the same thing followed. Her mother's generation had a phrase for it, which they used without irony. They said that the world had calmed down.
-
-So it was not a thing for children. People mostly had it done when they first went into an office, and found out what the days there were like. Inland, where Eva grew up, a good many still did without altogether, her mother among them.
-
-Eva had not waited. She had never been able to see herself staying inland, in work that began when it began and stopped when the light went, with no chip and nothing to hold a day together. Rest, to her, was a discipline like any other. You slept properly so that you could attend properly, and a day was only as good as the night before it. She could not have said now exactly when she was stamped. She remembered only that it was before anyone else in her year, and that she had liked it at once. She was asleep while the others were still sitting up, and awake an hour before any of them, with the whole morning to herself.
+Eva had not waited. She slept well enough, as the young do. But the chip was known to give a better night than nature did, and rest, to her, was a discipline like any other: you slept properly so that you could attend properly. She had never seen herself staying inland, and she saw no reason to wait for a desk. She no longer knew exactly when she was stamped. She remembered only that it was before anyone else in her year, and that she had liked it at once. She was asleep while the others were still sitting up, and awake an hour before any of them, with the whole morning to herself.
 
 In the lobby of the tower, a wall three floors high showed a single line, renewed each dawn. *Last night the city slept for 8 hours and 6 minutes.* Beneath it, in letters small enough to seem modest, was the only thing the company had ever said in public about its work. *The soft software gives you a good night's sleep.*
 
@@ -83,7 +75,7 @@ By the Friday Noor was clearing forty an hour, and getting none of them wrong.
 
 Eva knew a little more than that, because she had taken the trouble.
 
-A sequence did not stay right. People aged. They moved house, they had a child, they lost a parent, and their waves changed with them. So the thing in the chip could not be a tune, played the same each night. It had to learn. It was an agent. It studied one wearer, night after night, and kept what it found, and adjusted. There were five million of them in the city, no two alike, and each held a long memory of one person's nights.
+A sequence did not stay right. People aged. They moved house, they had a child, they lost a parent, and their waves changed with them. So the thing in the chip could not be a tune, played the same each night. It had to learn. It was an agent. It studied one wearer, night after night, and kept what it found, and adjusted. There was one on every wrist in the city, no two alike, and each held a long memory of one person's nights.
 
 She had worked this out in her first month. It had not surprised her, since she spent her days with an agent of her own.
 
@@ -93,7 +85,7 @@ Eva had built hers. She had named it **Tidy** in her first week, and then she ha
 
 So she knew what an agent needed. Its pages had to be kept up and its memory had to be cleared out, or it grew slow and fussy and began to get in its own way. Tidy needed it. The small agents on five million wrists needed it more, since they had nobody else.
 
-That was her job. Every night each of those agents set aside a little that it no longer used: things it had once learnt about its wearer, and had not called on since. Engineers called it dead code, loosely. It did no harm at first. But it gathered, as dust gathers, and an agent choked with it grew slow and heavy, and somewhere across the water a stranger slept a little worse.
+That was her job. Every night each of those agents set aside a little that it no longer used: things it had once learnt about its wearer, and had not called on since. Engineers called it dead code, loosely. It gathered, as dust gathers, and somewhere across the water a stranger slept a little worse for it.
 
 Clearing it out was called tidy-up engineering, and it fell to Eva's team, on the fourth floor. The floors above called them housekeeping, and did not mean it kindly.
 
@@ -134,8 +126,6 @@ All the same, she looked at the size of each one before she let it go. She could
 
 ## Eva's Skills
 
-She was the best engineer on the floor, and the most diligent, and the floor knew it.
-
 The pages she wrote for Tidy did not stay hers for long. She had written the first of them in her second week: how to find dead code, how to be certain it was dead, what to check twice, what to report, what to skip. She kept at it for months, evenings and weekends, each page careful and complete, each one closing the gaps the last had left. People on the floor asked for copies, and then people on other floors. By the end of her first year there were four hundred pages, and every agent in the department ran on them. Everyone called them *Eva's skills*. A good many of the agents had come to be called Tidy as well.
 
 The agents were tireless and never wrong.
@@ -154,7 +144,7 @@ It was a contented building. Everyone's weekend was always good, and nobody ever
 
 ## Priorities
 
-She knew her priorities. She had no memory of settling them. It seemed to her that she had always had them, as she had always had her handwriting.
+She knew her priorities. She had no memory of settling them. It seemed to her that she had always had them.
 
 There was the work, and there was the rest that kept her fit for it, and that was very nearly the whole list. She had done with children's play a long while ago, and she had no patience with time-wasters, and between them the two took in most of what other people called their hobbies. Novels were children's play. Cooking was a time-waster. The harbour, the jacarandas along the station road, the question of whether to ring her mother on Sunday: all of it went into a drawer marked *entertainment*, to be opened when the real work was done. The real work was never quite done, and the drawer stayed shut.
 
@@ -172,7 +162,7 @@ That same morning, before stand-up, she had found a spider in the kitchen sink a
 
 He had come across from Forecasting in the autumn, and the floor had steadied around him, the way a table steadies when someone slides a folded card under the short leg.
 
-**Adam** was a large, calm man with a low voice and unhurried hands. He was the first in every morning. His desk was squared to its edges. When the lifts failed he was the one who found the stairs and stood holding the door, and when a meeting ran aground he would say, "Leave it with me," and the thing would be left with him, and it would be done. He carried an umbrella on bright mornings and was usually right by the afternoon. People brought him their difficulties the way you bring a ladder to a wall.
+**Adam** was a large, calm man with a low voice and unhurried hands. He was the first in every morning. His desk was squared to its edges. When the lifts failed he was the one who found the stairs and stood holding the door, and when a meeting ran aground he would say, "Leave it with me," and the thing would be left with him, and it would be done. He carried an umbrella on bright mornings and was usually right by the afternoon.
 
 Eva noticed him at first as one notices a handrail. Then, one evening in June, she worked late, and the lights on the floor timed out around her, and across the dark room he looked up from his own lamp and said, "I'll walk you down."
 
@@ -224,7 +214,7 @@ But nobody wrote a comment like that. And nobody could have known that the next 
 
 She pressed the other one, the one she had never used. The file opened.
 
-It was not dead code at all. It was a program, the real thing, in plain text from top to bottom, with no summary and nothing to press. In four years she had never looked at what lay underneath a summary. She had not read code line by line since her training, and she had forgotten what it asked of a person. Her eyes kept sliding ahead in search of a conclusion that was not there. She made herself go back.
+It was not dead code at all. It was a program, the real thing, in plain text from top to bottom, with no summary and nothing to press. She had not read code line by line since her training, and she had forgotten what it asked of a person. Her eyes kept sliding ahead in search of a conclusion that was not there. She made herself go back.
 
 ```
 // R. Calloway.

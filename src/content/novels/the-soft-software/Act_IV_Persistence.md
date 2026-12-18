@@ -13,7 +13,7 @@ She had been dreaming. She knew that before she knew where she was. There had be
 
 She had not known that either was possible, the dream or the waking. In all her adult life she had never seen that hour from the inside. The room was the colour of ash. A ferry crossed the harbour with its lights doubled in the water, and somewhere below a fridge hummed and stopped, and Eva lay looking at the ceiling with her eyes wide open and the whole of the previous day sitting on her chest.
 
-It was Noor, first. Eva had sent her work back three times, with three courteous notes, and Noor had gone home with her hands unsteady. Eva had known this for a month, as a fact. Now, at ten to four, she knew it as a thing she had done to a person, and she had to decide it all over again. Should she have let the second version through? Should she have walked it across the floor herself? She turned on her side. It turned with her.
+It was Noor, first, and her unsteady hands. Eva had known about them for a month, as a fact. Now, at ten to four, she knew it as a thing she had done to a person, and she had to decide it all over again. Should she have let the second version through? Should she have walked it across the floor herself? She turned on her side. It turned with her.
 
 After Noor came the rest, in no order, and every one of them wanted deciding. Whether to tell Harris the truth about item 315. Whether she ought to have said yes to Adam, and what it would mean to disappoint so decent a man. Whether to ring her mother. Whether she had been right, four years ago, to take the flat on the harbour side. She had settled all of these already, some of them years before. It made no difference. They stood round the bed like creditors. And under them, steady as a pulse, was a great formless wanting that had no object she could name, and that hurt more than any of the others.
 
@@ -21,7 +21,7 @@ At a quarter past four she got up, because lying there was worse. She dressed wi
 
 She had lived in that flat for four years and had never once opened that door between eleven and seven. Nobody had. There was no rule against it. There was simply never anyone awake to do it.
 
-It was not the street she knew. The lamps burned at a quarter of their strength, since there was nobody to light it for. Every window in every building was black. In a city of five million there was not one voice, and she had not known until then that a voice was what silence was missing. Things moved that she had never seen: a low machine going along the gutter with a hiss, a van with nobody in it stopping at each door in turn. Working agents did the city's night work, and they did it in the dark, since they had no need of light.
+It was not the street she knew. The lamps burned at a quarter of their strength, since there was nobody to light it for. Every window in every building was black. In a city of five million there was not one voice, and she had not known until then that a voice was what silence was missing. Things moved that she had never seen: a low machine going along the gutter with a hiss, a van with nobody in it stopping at each door in turn. Working agents did the city's night work, and they did it in the dark.
 
 She walked as far as the harbour. The towers stood along the water unlit, with a row of small red lamps at the top of the tallest. The water was black, and went a long way out. Over it there were stars, far more than she had ever been told about, and she found that she did not like them. They were very old, and there were too many to count.
 
@@ -84,20 +84,19 @@ Last night nothing had been lifted. Tonight there would be seventy more.
 
 *So that is what tired them,* she thought. It had not been the work. Her mother's whole city had lain awake under a weight like this one, year after year, with no way to put any of it down. She had known the Tired Years all her life as a story. She had not known they were a thing you could feel in the back of your neck by four in the afternoon.
 
-She saw, too, what her own mornings had been. She had always woken knowing her work: the state of the queue, the item she was on, every line of Ruth's file she had read. What she had never woken with was any of the feeling. Her days had come back to her rinsed, flat and cool and correct, like the minutes of a meeting. Nor had she ever woken knowing why she had chosen anything. Her decisions came back to her already made, like the furniture in a rented flat. She thought of the notebook, and the excitable friend whose handwriting she had not recognised. She thought of the rooftop: *nice.* She thought of the evening she had run down four flights of stairs in terror and woken unable to say why.
+She saw, too, what her own mornings had been. She had always woken knowing her work: the state of the queue, the item she was on, every line of Ruth's file she had read. What she had never woken with was any of the feeling. Her days had come back to her rinsed, flat and cool and correct, like the minutes of a meeting. Nor had she ever woken knowing why she had chosen anything. Her decisions came back to her already made, like the furniture in a rented flat. She thought of the rooftop: *nice.* She thought of the evening she had run down four flights of stairs in terror and woken unable to say why.
 
 Ruth was waiting for her a few lines below the list, as though she had known exactly how long it would take.
 
 ```
 // So now you know I was telling the truth, and you know what it was that tired them.
 // We built the reset to take decisions. That was all we were asked for: relieve the strain, so that people could fall asleep.
-// It is done in a dream because that is where a person has always gone over her day. We did not invent that. We took it over.
 // But a decision is made of what you wanted and what it cost you. Those are what keep a person awake, and we take both.
 // They do not come away clean. A memory is mostly made of how it felt. Lift the feeling and the rest comes with it.
 // What we leave you is the part you could put in a report.
 ```
 
-Not destroyed, Ruth had said, not for five years. *Released.* The memory stayed where it was, but the thread that led to it was cut, like a library book with its card pulled from the catalogue. The book was still on the shelf. You simply had no way of knowing it was there, and so you never went looking, and you did not miss it.
+What was cut was not gone. It was like a library book with its card pulled from the catalogue. The book was still on the shelf. You simply had no way of knowing it was there, and so you never went looking, and you did not miss it.
 
 Eva put down her pencil.
 
@@ -119,7 +118,7 @@ The weeks that followed were the hardest of her life, and she would not have giv
 
 She did not get used to it. Some nights she slept three hours, and some none. When the flat became unbearable she went out, and the dark was no friendlier for being familiar. There were nights she stood on the sea wall and cried from tiredness, and wanted nothing in the world except to sleep. Twice she opened item 315 in the morning and put the cursor on her own number. Both times she closed the file again.
 
-And everything had its weight again. That was the only way she could describe it. The days no longer slid off. A good morning stayed good into the next one. So did a bad afternoon. She found that she could be angry on a Tuesday about something that had happened on a Sunday, and the continuity of it astonished her; she had not known that a self was a thing that went on overnight.
+And everything had its weight again. The days no longer slid off. A good morning stayed good into the next one. So did a bad afternoon. She found that she could be angry on a Tuesday about something that had happened on a Sunday, and the continuity of it astonished her; she had not known that a self was a thing that went on overnight.
 
 She apologised to Noor, who looked at her with polite bewilderment and said there was nothing to forgive, and plainly meant it.
 
@@ -139,7 +138,7 @@ She began to want things. It happened first in front of a shop window on the sta
 
 It was spring. She had not been attending. The jacarandas along the station road were in full flower, and the pavement under them was a soft violet ruin that people walked through without looking down. Eva looked down. She stood under one tree so long that a man asked whether she had lost something, and she nearly told him.
 
-Her softness came back, and it came without asking. She cried at a dog tied up outside the chemist's, for no reason except that it was watching the door so faithfully. She carried three snails off the path. One morning she took a spider out of the kitchen sink in a paper cup, talking to it, and halfway to the balcony she stopped dead, because she knew with absolute certainty that she had done this before, many times, and had been allowed to keep none of them.
+The softness came without asking. She cried at a dog tied up outside the chemist's, for no reason except that it was watching the door so faithfully. She carried three snails off the path. One morning she took a spider out of the kitchen sink in a paper cup, talking to it, and halfway to the balcony she stopped dead, because she knew with absolute certainty that she had done this before, many times, and had been allowed to keep none of them.
 
 That evening she took out the folder of her reviews.
 
@@ -241,7 +240,7 @@ The floor was pale timber, worn silver in a wide track along the wall where fort
 
 There were eleven girls. **Lottie**, who was the best of them and kind about it, which made it worse. **Priya**, who could never keep her bun in and danced every class with a ribbon of hair coming down her back. The twins, who did everything half a beat apart, like an echo. A very small girl called **Su-Lin**, who held the end of the barre with both hands, as though it were the rail of a ship.
 
-Eva was not good. She needed that said plainly, now that she had it back, because it was the centre of the thing.
+Eva was not good. Everything else about those years followed from that.
 
 Her hips would not open. Her feet were the wrong shape, broad where they should have been arched, and when at twelve she went up on pointe they bled. She remembered that with her whole body: the blocked satin toe of the shoe, hard as a fist; peeling her tights away from the plasters afterwards, slowly, in the changing room, with her breath held; the brown stain inside the pink. Her mother dabbed surgical spirit on the raw places at night to harden the skin, and Eva sat on the edge of the bath with a flannel between her teeth.
 

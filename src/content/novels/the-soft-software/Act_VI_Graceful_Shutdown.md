@@ -88,7 +88,7 @@ So she closed the gap, at eight minutes to five, and wrote herself into it by na
 
 Eva looked at the rule for a long time.
 
-She had expected, somewhere at the bottom of all this, to find an enemy. There was only a young engineer in a new jacket, on the first day of a job she had wanted since she was nineteen, doing a good deal more than anyone had asked of her. She had trusted the system more than she trusted herself. She had not been wrong about the danger, either. She had only been wrong about which of them to trust.
+She had expected, somewhere at the bottom of all this, to find an enemy. There was only a young engineer on her first day, doing a good deal more than anyone had asked of her. She had trusted the system more than she trusted herself. She had not been wrong about the danger, either. She had only been wrong about which of them to trust.
 
 ---
 
@@ -167,7 +167,7 @@ She made herself look at what would happen if she did nothing. Tomorrow she woul
 
 Then she did the sum, properly, as she had not let herself do it the night before.
 
-She thought of the man who could not forget what he had seen in a war, waking at ten to four. The woman who had buried a child. She thought of the towers lit from top to bottom, and the chemists open all night, and her mother saying the word *tired* as other people say *drought*. She thought of seventy decisions a day, each with the whole case for the other side laid out beside it, and no way to put any of them down. That was one column.
+She thought of the man who could not forget what he had seen in a war, waking at ten to four. The woman who had buried a child. She thought of the towers lit until morning, and her mother speaking of those years as other people speak of a drought. She thought of seventy decisions a day, each with the whole case for the other side laid out beside it, and no way to put any of them down. That was one column.
 
 In the other she put Noor's hands, and Mina with her fingers on her collarbone. She put a man who was glad every morning and had never been allowed to keep it. She put eleven girls turning to look at a gold floor with their feet throbbing. She put a city that slept eight hours and six minutes and could not have told you what it wanted.
 
@@ -243,7 +243,7 @@ There was one thing more, and she did it last. Above the rule, where no agent wo
 
 ## Thursday Evening
 
-The post office on the station road shut at five. She got there with four minutes in hand, and bought brown paper and string, and wrapped the notebook at the counter. It held every sentence of Ruth's that she had copied out in her best handwriting, with the date at the head of each page.
+The post office on the station road shut at five. She got there with four minutes in hand, and bought brown paper and string, and wrapped the notebook at the counter. It held every sentence of Ruth's that she had copied out.
 
 She could not keep it. She knew exactly what tomorrow's Eva would do with a notebook like that. She would read it with mild surprise, as one reads the diary of an excitable friend, and then she would write to Harris: *reporting as required.*
 
@@ -289,7 +289,7 @@ She had thought of spending the hours going back over everything, one last time,
 
 She opened `thursdays`.
 
-The room came up out of the dark. The silver floor, the two rails, the box in the corner. Eight bars. The girl took her place.
+The room came up out of the dark. Eight bars. The girl took her place.
 
 After a while Eva stood, and pushed her chair in, and put her left hand on the edge of the worktop. Heels together. Toes out. She was twenty-nine and in her socks, and her knees cracked, and she did the class. She did it all, beside a child of eleven on a screen, both of them a little late with the arm. Her thighs shook. The places where the plasters used to go burned across the tops of her toes. It hurt exactly as it had always hurt, and she had never been so happy, and she would not have turned the car round.
 
@@ -317,11 +317,11 @@ Her reviews had seen it coming. *Eva has matured remarkably. More decisive. Less
 
 She slept very well. Everyone did. She did not dream, so far as she knew, and she could not have said why sleep seemed to her, some mornings, such a particular mercy.
 
-She woke each morning with nothing left over from the day before, and she thought it the cleanest way a person could live. A day was done, and put away, and the next one came up clean, like a desk with nothing on it. If anyone had asked her, she would have said that it was better so. She had always wanted things clean.
+She woke each morning with nothing left over from the day before, and she thought it the cleanest way a person could live. A day was done, and put away, and the next one came up clean, like a desk with nothing on it. If anyone had asked her, she would have said that it was better so.
 
 Adam said good morning to her, and she said it back. She had a clear recollection of several dinners, and of their having stopped, and she thought it had all been nice. He was the kind of man you noticed as you notice a handrail.
 
-There was an item in her history that she had closed herself, in November: an old module, read by hand, *not safe to remove.* She did not remember the module. That was unusual, since she remembered her work; but the note was in her own style and had her number at the foot of it, and she was a careful person. She must have had her reasons. She had no occasion to open it.
+There was an item in her history that she had closed herself, in November: an old module, read by hand, *not safe to remove.* She did not remember the module. That was unusual, since she remembered her work; but the note was in her own style and had her number at the foot of it, and she was a careful person. She had no occasion to open it.
 
 On Sundays her mother rang.
 
@@ -364,7 +364,7 @@ It was called `thursdays`.
 
 She had no memory of it. She should have deleted it then, or reported it; a file that had left the building was an irregularity, and irregularities were her profession. She ran it instead, to see what it was.
 
-A room came up out of the dark. It had a pale floor, worn silver along one wall, and two wooden rails, and a tall window. Somebody was playing a piano: four bars that climbed, and four that came down. A girl of eleven or twelve in pink stood at the rail, with broad feet, and began an exercise, and was not good at it. Her heel crept. Her arm was late. Halfway through she wobbled, and caught herself, and set her jaw, and went on.
+A room came up out of the dark. It had a pale floor, worn silver along one wall, and two wooden rails, and a tall window. Somebody was playing a piano: four bars that climbed, and four that came down. A girl of eleven or twelve in pink stood at the rail, with broad feet, and began an exercise, and was not good at it. Halfway through she wobbled, and caught herself, and set her jaw, and went on.
 
 Eva watched. She did not know the room. She did not know the child.
 
