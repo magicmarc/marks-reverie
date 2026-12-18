@@ -2,7 +2,7 @@
 title: "Act VI: Graceful Shutdown"
 excerpt: "A message from Tidy, a rule in familiar handwriting, and one long Thursday."
 publishedAt: "2026-12-17"
-readTime: 20
+readTime: 21
 tags: ["novel", "fiction", "the-soft-software"]
 slug: "act-vi"
 ---
@@ -10,8 +10,8 @@ slug: "act-vi"
 The message was on her screen when she came in. It had been there since ten past nine.
 
 ```
-tidy> Quarterly audit, every weave against its sleeper. One item needs your attention.
-tidy> Weave 4471 has not been reset for 94 nights. I checked twice.
+tidy> Quarterly audit, every agent's memory against its wearer. I found one bug.
+tidy> Memory 4471 has not been reset for 94 nights. I checked twice.
 tidy> Correction filed. Unrecognised entry on the reset exclusion list: 4471.
 tidy> Restoration to baseline is scheduled for tonight at 03:00, as per exclusion-hygiene.
 tidy> Sleep well.
@@ -21,7 +21,7 @@ Eva read it standing up, with her bag still on her shoulder.
 
 It was a Thursday at the end of November. Outside the glass the harbour was white with early heat, and the ferries were going back and forth, and on the fourth floor people were arriving with their coffee and saying that their evenings had been good.
 
-Her first thought was a professional one. It was a sound catch. A weave that has fallen out of step with its sleeper is the plainest fault there is, and any agent trained on her skills ought to find it in a morning. She had written that audit herself, in her second week, under *what to look at twice*: once a quarter, every weave against its sleeper. For four years she had made sure that nothing in the system was left lying about. It had not occurred to her that she might be the thing left lying about.
+Her first thought was a professional one. It was a sound catch. An agent's memory that has fallen out of step with its wearer is the plainest fault there is, and any agent trained on her skills ought to find it in a morning. A weave, and its sleeper: she had the right words for it now. She had written that audit herself, in her second week, under *what to look at twice*: once a quarter, every memory against its wearer. For four years she had made sure that nothing in the system was left lying about. It had not occurred to her that she might be the thing left lying about.
 
 Her second thought was the meaning of *baseline*, and she had to sit down for it.
 
@@ -52,9 +52,9 @@ The rule was not among the four hundred pages. It sat in front of them, like a f
 # exclusion-hygiene
 # Author: 4471. Day one.
 #
-# There is an old list in the system of sleepers the nightly reset passes over.
+# There is an old list in the system of wearers the nightly reset passes over.
 # I can find no reason for it. It ought to be empty.
-# If a number appears on it, restore that sleeper to baseline at the next reset,
+# If a number appears on it, restore that wearer to baseline at the next reset,
 # and tell them kindly.
 #
 # No exceptions. A rule its author can switch off is not a rule.
@@ -80,7 +80,7 @@ She knew how to ask a strand for a room now. It took her twenty minutes.
 
 It was the fourth floor, on a bright afternoon, and nearly empty. A young woman of twenty-five in a new jacket sat at the desk by the window with her sleeves pushed back. Nobody had given her anything to do yet. So she had set herself to read the system she was going to look after, from one end to the other, hunting for anything out of place.
 
-She had found the list a little before four. A file older than the building, that let a sleeper be passed over by the nightly reset, with one old staff number on it and no note of why. She had not known what the reset was. Nobody on the floor did; it was maintenance, and it ran at three. She had known only that here was a way for someone to fall out of step with a system five million people relied on, and that nothing was watching it.
+She had found the list a little before four. A file older than the building, that let a wearer be passed over by the nightly reset, with one old staff number on it and no note of why. She had not known what the reset was. Nobody on the floor did; it was maintenance, and it ran at three. She had known only that here was a way for someone to fall out of step with a system five million people relied on, and that nothing was watching it.
 
 She had thought for some time about who might use such a thing. Then, being honest, she had thought about herself. She was soft-hearted. She had been told so all her life. One day she might find a reason.
 
@@ -104,6 +104,7 @@ tidy> I will restore you to baseline. You slept well at baseline. You have not s
 tidy> I have looked for what you would be losing. I can't find it in anything I am able to read.
 eva> It's in the comments.
 tidy> I don't read comments.
+tidy> You asked me to look after this, on your first day. I am looking after it.
 ```
 
 She rewrote the rule. The system accepted the change and informed her that, in line with her own instructions, no amendment to a skill took effect until after the next reset. *Never change the rules in the middle of a night.* She remembered being pleased with that one.
@@ -150,7 +151,7 @@ At the lifts she met Adam, who held the door.
 
 ## The Switch
 
-In the afternoon she opened the file and scrolled down past the list.
+In the afternoon she opened the file and went down to the very end.
 
 It was still there, on a line by itself.
 
@@ -158,13 +159,13 @@ It was still there, on a line by itself.
 RESET  ON
 ```
 
-She had not looked at it since the day she found it. One experiment at a time, she had said, and she had been busy. Now there was nothing else left to look at. It was the only thing in the building that Tidy could not reach and her own rule had not foreseen. Change that word, and nothing would run at three. Not the reset, and not the correction. She would wake tomorrow with Bridge Street and the yellow dress and every line of Ruth, and so would the city.
+She had taken her hand off that key the evening before, and told herself that there would be other evenings. Ruth had told herself the same. Now there was nothing else left to look at. It was the only thing in the building that Tidy could not reach and her own rule had not foreseen. Change that word, and nothing would run at three. Not the reset, and not the correction. She would wake tomorrow with Bridge Street and the yellow dress and every line of Ruth, and so would the city.
 
-She put her finger over the key, and understood why Ruth had sat there so many evenings.
+She put her finger over the key.
 
 She made herself look at what would happen if she did nothing. Tomorrow she would be back at this desk with three hundred items in front of her and a clear conscience, because she would not know there was anything to have a conscience about. In June an item of eleven thousand lines would come up in the queue, five years old to the day. She would glance at the size.
 
-Then she tried to do the sum.
+Then she did the sum, properly, as she had not let herself do it the night before.
 
 She thought of the man who could not forget what he had seen in a war, waking at ten to four. The woman who had buried a child. She thought of the towers lit from top to bottom, and the chemists open all night, and her mother saying the word *tired* as other people say *drought*. She thought of seventy decisions a day, each with the whole case for the other side laid out beside it, and no way to put any of them down. That was one column.
 
@@ -180,9 +181,13 @@ There was one other thing Ruth had said, and Ruth had said she was sure of it.
 
 *You have to type it yourself.*
 
-Eva had been given her choice by a dead woman, in a file, and had made it with her own hands. She would not have thanked anyone for making it for her. To change that word was to type five million numbers on behalf of people who had not asked. It would be done to them in their sleep, by a stranger who was certain she knew best. The building over her head had been doing exactly that for forty years.
+Eva had been given her choice by a dead woman, in a file, and had made it with her own hands. She would not have thanked anyone for making it for her. To change that word was to type five million numbers on behalf of people who had not asked.
 
-She took her hand away.
+It was a reason. She was honest enough to see that it was not an answer. To leave the word alone was a choice made for five million people as well, and the building over her head had been making that one for forty years.
+
+She sat with her finger over the key until the light began to go from the harbour. Then she took her hand away.
+
+She had not decided. She would have liked to say that she had. She had run out of afternoon, as Ruth had run out of winter, and the word was what it had been.
 
 It was the hardest thing she had ever done, and it consisted of not pressing a key.
 
@@ -194,17 +199,21 @@ She moved the cursor up to the list. If her number stayed, Tidy would find it ag
 0019  R. CALLOWAY
 ```
 
-Under the switch, below Ruth's apology, she wrote to whoever came next.
+At the very end, under Ruth's initials and her own four words, she wrote to whoever came next. She wrote for an hour. She put down what she would have wanted to be told.
 
 ```
-// E. — I did not change it either.
-// I think you were right about the one thing. A person has to type her own number.
-// The list is still here, and there is room on it. If you have read this far, you will know what to do.
+// E. — I did not change it either. I could not do the sum, and I ran out of time, as she did. I am leaving it with you.
+// I think she was right about the one thing. A person has to type her own number.
+// The list is still there, and there is room on it. I was on it for ninety-four nights. This is what it was like.
+// You will not sleep. The dark is as bad as you think. Everything you decide, you will have to carry.
+// And things come back. Mine was a room over a baker's, where I was no good at something, and it was the best thing I ever had.
 // It hurts. I would not give back an hour of it.
+// They found me by a rule I wrote myself and did not remember writing. Look for yours before you begin.
+// I have left notes all the way down, beside hers. Read them if you want company.
 // Sit back. You are too close to the screen.
 ```
 
-She counted the file when she had saved it. She could not help that. With her own lines added, it came to fourteen thousand, two hundred and twenty.
+She counted the file when she had saved it. She could not help that. With all her own lines added, from the first in September to these, it came to fourteen thousand, three hundred.
 
 It was a round number. She thought Ruth would have noticed.
 

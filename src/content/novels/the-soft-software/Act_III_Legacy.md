@@ -1,8 +1,8 @@
 ---
 title: "Act III: Legacy"
-excerpt: "Eva reads slowly, learns who wrote the margins, and types her own number into a very short list."
+excerpt: "Eva reads slowly, learns who wrote the margins, and has until eleven o'clock to do something about it."
 publishedAt: "2026-12-17"
-readTime: 16
+readTime: 22
 tags: ["novel", "fiction", "the-soft-software"]
 slug: "act-iii"
 ---
@@ -141,6 +141,8 @@ The method was the most valuable thing the company would ever own, and they wrap
 
 The company decided on nine words. *The soft software gives you a good night's sleep.* They were true. Ruth signed. She had no objection at the time. She was not a talker, and she had nobody to tell.
 
+For its own engineers the company decided on a little more: ten minutes on waves and sequences, to be given to every newcomer in the first week. That was true as well, as far as it went. The band did listen. Ruth wrote the first version of the talk herself, and thought it rather good.
+
 The public had an agreement of its own. It ran to forty pages. People's assistants read it for them, and accepted. That was what assistants were for.
 
 ---
@@ -196,7 +198,7 @@ It would have been easier if Ruth had been kind. She had not been, and she had n
 
 Eva read that with a tightening she could not at first name. It was not disappointment. It was recognition, and it was not comfortable.
 
-*More decisive,* said her reviews. *Less distracted.* Only last month she had sent a junior's work back three times in an afternoon, each time with a precise and courteous note, and the young woman had gone home early with her hands unsteady. Eva had been right on all three occasions. She remembered the corrections perfectly. She did not remember feeling anything about the hands.
+*More decisive,* said her reviews. *Less distracted.* Only last month she had sent Noor's work back three times in an afternoon, each time with a precise and courteous note, and the girl had gone home early with her hands unsteady. Eva had been right on all three occasions. She remembered the corrections perfectly. She did not remember feeling anything about the hands.
 
 The coat she had found in the cloakroom fitted across the shoulders. She was beginning to see that it had been cut for a harder woman than she had taken herself to be, and that it fitted all the same.
 
@@ -224,11 +226,11 @@ She went on feeling safe with him. It was only that the safety had begun to remi
 
 ---
 
-## The List
+## Your Trade
 
 She did not believe it. That needed saying plainly, and she said it in the notebook.
 
-She believed that Ruth had believed it. That was a different thing, and Eva knew the difference. The claim was that the company she had wanted all her life gave five million people their sleep by going into their dreams each night and rearranging what they remembered. The claim was that the small agents she kept clean were not watching over sleepers at all. It rested on some remarks in a file by a woman who admitted she had been neither kind nor happy.
+She believed that Ruth had believed it. That was a different thing, and Eva knew the difference. The claim was that the company she had wanted all her life gave five million people their sleep by going into their dreams each night and rearranging what they remembered. It rested on some remarks in a file by a woman who admitted she had been neither kind nor happy. Against it stood four years of Eva's own work, and a room on the second floor with a jug of water on the table.
 
 And she felt perfectly well. She went through herself like a woman checking her handbag at a station: name, address, the state of that morning's queue, the nine lines of Ruth's sorting routine. All present. She could remember choosing the flat.
 
@@ -238,52 +240,184 @@ Ruth had expected her there.
 
 ```
 // You don't believe me. Good. I wouldn't.
-// There is a better way than believing. It is just below.
+// You need not take my word. You have been handling the evidence every working day. It is just below.
 ```
 
-It was the list. Tidy had called the file unreferenced, and in that one thing Tidy was wrong. The job that ran at three still asked this file a single question every night, by a route so old that nothing counted it: who is to be passed over?
+It was on the Monday evening that she read on, with the floor empty and her lamp the only one.
 
-It had one name on it. Nobody had thought to take a dead woman's number off.
+```
+// What the reset cuts is not destroyed. I would not have that. It stays in the weave, whole, with nothing pointing to it.
+// I called each piece a strand. I meant them to stay for good. A thing that is kept can be reached for again, if the reaching ever comes back.
+// The floors have their own names for all this now. I have heard them. They call the weave the agent's memory, as though it belonged to the agent.
+// And they have a name for a strand that nothing points to. You know that name. It is your trade.
+```
+
+Eva read the last line, and then she did not read anything for some time.
+
+It was not that she failed to understand. She understood at once, the way the foot understands a stair that is not there.
+
+She thought of the morning queue. Three hundred items, each with its size and its age and nothing else. *Unreferenced for five years. Safe to remove.* Things an agent had once learnt about its wearer, she had supposed, and no longer used. Five million small memories to be kept in order, and herself with a broom.
+
+```
+// For fifteen years they did stay. Then, after my number went back on the list, they came to me about the weight.
+// It could not all be kept, they said. Five million people, every night. It was slowing the whole system.
+// I fought them for a year. Then, in a meeting I wanted to be over, I said: five years. Nobody reaches for a thing after five years.
+// I picked the number to end the meeting. It is the rule now, and it will outlast me.
+// After five years unreferenced, a strand is offered for removal. Once it is gone from the weave, the next night takes it from the sleeper.
+// There is no getting it back after that. I made sure the reset could be undone. I never made sure of this.
+```
+
+Under that, with a blank line on either side, Ruth had written three lines more.
+
+```
+// The founders called it the soft software because nobody would feel it working.
+// I know now what it is made of. It is the softest part of five million people, the part that hurt and the part that hoped.
+// We cut it out of them every night, and after five years we sweep it up.
+```
+
+---
+
+## Four Seconds
+
+She did not take Ruth's word for it. She had never taken anybody's word when there was a way to look.
+
+```
+eva> Show me tomorrow's queue.
+tidy> It is not due until nine. 304 items come of age tonight. Shall I bring the first?
+eva> Yes.
+tidy> Item 1. 96 lines. Unreferenced for five years, less fourteen hours. Not yet safe to remove.
+```
+
+She let her hand rest above the key, as she had rested it once before by accident, and waited for the screen to do what it did when somebody paused.
+
+```
+// decided: not to ring him back.
+```
+
+She went on to the second item, and waited. Then the third, and the fourth.
+
+```
+// decided: to sell the piano.
+```
+
+```
+// decided: it is too late to learn.
+```
+
+```
+// decided: to say nothing at the funeral.
+```
+
+Every strand hung from a decision, and the decision was written at its head in a few plain words, so that the reset would know where to cut. It was written as a comment. Of course it was. It was not executable.
+
+Every item in every queue she had ever cleared had carried a line like that at its head, in small grey letters, for anyone who waited four seconds. She had never waited. Neither had Tidy.
+
+```
+eva> Do you ever look at the first line?
+tidy> No. It is a comment. Not looking saves four seconds an item.
+eva> It says what somebody decided.
+tidy> Then it has been decided. It doesn't need deciding again.
+tidy> Shall I bring the fifth?
+```
+
+She did not answer it.
+
+She had believed she was keeping agents in order. It had never been machinery. For four years she had been tending something far more intimate than machines, and she had not once looked at it.
+
+She had fought on three floors to put a human hand on that key. She had wanted a person to be there, in case. A person had been there. For four years, something over three hundred thousand times, the person had looked at the size, to be polite, and pressed.
+
+Eva had never in her life deleted a thing she thought anybody wanted.
+
+---
+
+## 4471
+
+Nobody opened an agent's memory. There was nothing in one for a person to read, and it would have felt, for no reason anyone could have given, like going through a neighbour's letters.
+
+Eva had the access; she had always had it, as a caretaker has the keys. That evening she typed a number she had typed a thousand times on forms, and for the first time in her life she looked at one. It was her own. She could not see that anyone else's was her business.
+
+Her agent's memory, the fourth floor would have called it. A weave, it turned out, was a list of nights. There were more than fifteen hundred of them. Each night had its dream, set down as a close and regular pattern that she could not read, like the back of a piece of cloth. Under the dream hung the strands that had been cut in the making of it, each with its size, its age, and its one grey line.
+
+She sat and looked at it. Fifteen hundred dreams she had never known she had, every one of them woven for her. Fifteen hundred days put into a different order while she slept. And she had kept the thing that did it in good repair with her own hands.
+
+Most nights were small.
+
+```
+// decided: to send it back a third time.
+```
+
+```
+// decided: not to stop for the bird.
+```
+
+From a Thursday in June there was a larger one.
+
+```
+// decided: to go back and read it.
+```
+
+She looked at that for a long moment. The same line stood at the head of a strand on every night that followed, for nine weeks. Each night at three the reset had cut it, and each day by noon she had decided it again.
+
+So that was the notebook, and the excitable friend. That was why her evenings never reached her mornings.
+
+*She will choose the same thing again tomorrow, for the same reasons.* For once it had worked in her favour.
+
+She scrolled back to the top.
+
+The first night was different from all the others. Where the rest ran to a line, the first ran on and on down the screen, the largest thing in the weave, as though somebody had emptied a house into it.
+
+```
+night 1.    11,004 lines.    unreferenced for 4 years, 2 months.
+// decided: to stop. it is only a hobby.
+```
+
+She read it several times.
+
+To stop what? She had no hobbies. She had a rule about hobbies. She went through herself again, more carefully than before, and there was nothing: no gap, no ache, no sense of a room she had left. Eleven thousand lines of it had been cut from her on her first night with the band, and she could not have said what it was about. There was no reading a strand. It was not written in anything.
+
+There was a small strand beneath it on that first night, which she passed over.
+
+She did the arithmetic, because it was there to be done. In ten months those eleven thousand lines would be five years old. They would come up one morning in June in somebody's queue, with their size and their age, and somebody would glance at the size.
+
+---
+
+## Until Eleven
+
+She knew what would happen next. That was the worst of it, and she had nine weeks of her own handwriting to prove it.
+
+She would go home. She would lie down at eleven, and at three all this would be put away. In the morning she would come in perfectly calm, and read tonight's page with mild surprise, and at nine Tidy would bring her three hundred and four items, the dull ones first. She would look at the size of each, to be polite.
+
+Whatever she meant to do, she had until eleven.
+
+Ruth had known that too.
+
+```
+// You are frightened now, and by the morning you will not be. That is how it holds.
+// So do it tonight. This is a list of the people the reset passes over. It has had one name on it for a long time.
+```
 
 ```
 0019  R. CALLOWAY
 ```
 
 ```
-// Put your number here and you will not be reset tonight.
-// In the morning, see what you still have.
+// Put your number here and you will not be reset tonight. In the morning you will still know what you know.
 // I can't put you on this list. I don't know your number, and it would not be right if I did.
 // You have to type it yourself. That is the only part of all this I am sure about.
+// There is one thing more in this file, at the very end. Don't go looking for it yet. I was never ready for it either.
 ```
 
-There was one thing more. Below the list, on a line by itself, stood two words.
+Tidy had called the file unreferenced, and in that one thing Tidy was wrong. The job that ran at three still asked this file a single question every night, by a route so old that nothing counted it: who is to be passed over? Nobody had thought to take a dead woman's number off.
 
-```
-RESET  ON
-```
-
-```
-// And that is the other matter. Change that word and it stops. Tonight, for everyone.
-// I have sat here with my finger over the key more evenings than I will admit to. I could not decide. Now I am out of time.
-// Whoever reads this far is as careful as I am. So I am leaving it with you.
-// I am sorry. You were the only person I trusted.
-```
-
-Eva took her hands off the keyboard and put them in her lap.
-
-She did not look at those two words again that day. She was a methodical woman, and a decision about a city could not be taken before she knew whether there was a decision at all. One experiment at a time.
-
-She did not run even the small one at once. She went home, and cooked something, and did not taste it. She made herself list the reasons against.
+It was ten past nine. She made herself list the reasons against, because she was a methodical woman, and because she had fifty minutes before the last train that would get her home by eleven.
 
 She had wanted this job for as long as she had wanted anything. She loved it. She was better at it than anyone in the building. It paid for the flat and for a life nobody could take from her. She had promised herself long ago that she would never depend on anyone for either. Soft Universe had given her all of it. Soft Universe had given a whole city back its nights.
 
-Against that she had a dead woman's deposition.
+Against that she had four grey lines belonging to strangers, and eleven thousand of her own that she could not read.
 
-It should not have been close. She noticed that it was not close, and that it ran the other way. Everything familiar had told her there was nothing to ask. Only the stranger had asked her to look, and the stranger was the only person who had ever described her accurately.
+It should not have been close, and it was not.
 
-And it was, in the end, an experiment. One line in, one night, one result. Eva had never in her life been able to leave one of those unrun.
-
-On Monday morning, before anyone else was in, she opened item 315. Her hands were cold. She moved the cursor to the line under Ruth's name and typed, one key at a time, the way she had learnt to read there.
+She moved the cursor to the line under Ruth's name. Her hands were cold. She typed, one key at a time, the way she had learnt to read there.
 
 ```
 4471  EVA
@@ -291,4 +425,4 @@ On Monday morning, before anyone else was in, she opened item 315. Her hands wer
 
 She saved it.
 
-That night she lay down at eleven, as she always did, with her left wrist turned up on the sheet, and waited to see what three o'clock would feel like.
+Then she went home, and lay down at eleven, as she always did, with her left wrist turned up on the sheet, and waited to see what three o'clock would feel like.

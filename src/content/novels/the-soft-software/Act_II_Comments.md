@@ -1,8 +1,8 @@
 ---
 title: "Act II: Comments"
-excerpt: "A dinner on a rooftop, a list of explanations, and a note that tells Eva to go home."
+excerpt: "A list of explanations, a dinner on a rooftop, and a note that tells Eva to go home."
 publishedAt: "2026-12-17"
-readTime: 9
+readTime: 10
 tags: ["novel", "fiction", "the-soft-software"]
 slug: "act-ii"
 ---
@@ -88,6 +88,23 @@ It was not a haunting. It was the experience of being known in advance, which sh
 
 ---
 
+## What the Code Said
+
+The code troubled her in a different way, and it took her longer to notice.
+
+She had expected to find the waves in it. This was the oldest program in the building, older than the building, and somewhere in fourteen thousand lines there ought to have been a brain, and a sequence, and a pattern given back a little slower than it came. She looked for them for three evenings. They were not there. The words did not occur.
+
+It had other words. It said *sleeper*, where the fourth floor said wearer. It said *thread*, and *strand*, and *cut*, and *join*. There was a great deal about *the day*, as though a day were a thing that could be laid out on a table and gone through. The code was clean, and it was very sure of itself, and it was not about helping anybody to relax.
+
+```
+// You are looking for the waves. They told you it was waves.
+// It is, in the way that a letter is ink. Keep reading.
+```
+
+She did not put that in the notebook as a hypothesis. She copied it on to a page by itself, and looked at it, and turned the page.
+
+---
+
 ## The Notebook
 
 Something else puzzled her that week, though she did not write it down as a hypothesis, because she did not know what it was a hypothesis of.
@@ -136,6 +153,12 @@ He smiled. "Haven't the faintest."
 "I check things," said Eva. "It's what I'm paid for."
 
 He laughed, pleasantly, as though she had made a joke.
+
+"And the band?" said Eva. "What do you suppose it does all night?"
+
+"Plays you your sequence." He looked amused. "They tell you in the first week. You were there."
+
+"I was," said Eva.
 
 She thought of telling him about item 315, and the woman in the margins. She found that she did not want to. It was the first thing in her adult life that she had kept back from anyone, and she turned it over under the tablecloth like a coin in a pocket.
 

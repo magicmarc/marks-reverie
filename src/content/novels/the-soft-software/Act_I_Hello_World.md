@@ -2,7 +2,7 @@
 title: "Act I: Hello, World"
 excerpt: "Eva is very good at her job. One afternoon she hesitates over something she was about to remove."
 publishedAt: "2026-12-17"
-readTime: 17
+readTime: 18
 tags: ["novel", "fiction", "the-soft-software"]
 slug: "act-i"
 ---
@@ -19,41 +19,83 @@ She was a senior engineer at Soft Universe, and had been there four years. Other
 
 ---
 
-## The Soft Software
+## The Tallest Tower
 
-Soft Universe made one thing, and nearly everyone Eva knew was wearing it.
+It was the place everybody wanted.
 
-It was a band, finer than a hair, that sat beneath the skin of the left wrist and left a pale line there like an old scar. Eva's had been put in on the morning she joined. Inland, where she grew up, a good many people still did without. In the city nobody did. Once it was in, it did not come out again, and nobody had ever been known to want it out.
+People in the city did not say that they hoped to work at Soft Universe. They said they dreamed of it. It was nearly the only use the word still had. The company took eleven new engineers a year, and four thousand had applied the year Eva did.
 
-In the band ran the soft software. It was an agent, a small and quiet one, one to each wearer, and its whole business was to see that person through the night.
+Its tower was the tallest on the harbour: a column of pale glass that caught the morning before anything else in the city did. When her mother was a girl the tall buildings on the water had belonged to the banks, and a clever child who meant to get on was pointed at them as a matter of course. Money had been the serious business of the world. It was not now. Health was. The banks were still there. They were the shorter towers, and every spring their brightest people applied to Soft Universe like everybody else.
 
-It gave you a good night's sleep. You lay down at eleven and the day slid from you like a coat from the shoulders, and you woke at seven with the light on the ceiling and nothing on your mind. You never felt it working. That was why it was called soft. What the agent did there all night, nobody outside the building could have told you, and very few inside. People said they no longer dreamt. They said it the way they said they no longer smoked.
-
-There were five million bands in this city alone, and the first of them had been running for forty years.
+Eva had set her sights on it at nineteen, in a town four hours inland where nobody knew anyone who worked there. Her teachers had talked about the banks. She had looked at the question as she looked at every question, and concluded that one ought to go where the most important work was being done, and that there was no longer any doubt about where that was. She arrived at twenty-five, and by now a good part of the building ran on instructions she had written.
 
 ---
 
-## Housekeeping
+## A Good Night's Sleep
 
-Eva's job was to keep the agents running.
+What the company made was sleep. Anyone in the street would have told you so, and would have thought it an odd thing to be asked.
 
-Anything that runs for forty years leaves things behind. Every night each of the five million shed a little, and what they shed came back to the building: routines that nothing called any more, branches that led nowhere, the leavings of work long since finished. Engineers called it dead code. It did no harm at first. But it gathered, as dust gathers, and the whole system grew slow and heavy under it, and somewhere across the water a stranger slept a little worse.
+There had been a time, before Eva was born, when nobody slept. Her mother still spoke of it the way people speak of a drought. It had begun, she said, when the machines got clever. Nobody had seen it coming. The machines were going to do the work, and people were going to have their evenings back, and for a year or two it had looked as though they would.
 
-Clearing it out fell to Eva's team, on the fourth floor. The floors above called them housekeeping, and did not mean it kindly.
+Then everyone grew tired, and nobody could say why. It was not the tiredness of labour. People who had lifted nothing heavier than a cup all day went to bed worn through, and lay there with their eyes open. At three in the morning the towers along the harbour were lit from top to bottom. The chemists stayed open all night. Tempers went. There were quarrels in queues and on trains, and the markets lurched about from week to week like a man who has not been to bed. People spoke of being tired the way they spoke of the weather, without expecting it to change.
 
-Eva did not mind. Housekeeping was the one part of the company that would be missed by lunchtime if it stopped, and she liked it. It was maintenance, plain and useful: five million small machines to be kept clean. She had never supposed it was anything else.
+There had been a great many explanations at the time, her mother said, and not one of them had helped anybody sleep.
+
+Then there was the band.
+
+It was finer than a hair. It went in beneath the skin of the left wrist in less time than it takes to have a tooth looked at, and left a pale line there like an old scar. Soft Universe gave it away, to anyone who asked. You lay down at eleven and the day slid from you like a coat from the shoulders, and you woke at seven with the light on the ceiling and nothing on your mind.
+
+It worked. That was all anybody outside the tower knew about it, and all they wanted to know. Within three years there was hardly a wrist in the city without the pale line on it. The towers went dark at eleven. The chemists shut for the night. People stopped shouting in traffic. The markets steadied, and stayed steady. Hospitals closed whole wings. Other cities sent for the band, and then other countries, and wherever it went the same thing followed. Her mother's generation had a phrase for it, which they used without irony. They said that the world had calmed down.
+
+Nobody asked how. Her mother's generation had been too grateful to ask, and Eva's had never known anything else. You might as well have asked how the water got into the tap. People said they no longer dreamt. They said it the way they said they no longer smoked.
+
+Inland, where Eva grew up, a good many people still did without, her mother among them. Eva's had gone in on her first morning in the city. It did not come out again. Nobody had ever been known to want it out.
+
+In the lobby of the tower, a wall three floors high showed a single line, renewed each dawn. *Last night the city slept for 8 hours and 6 minutes.* Beneath it, in letters small enough to seem modest, was the only thing the company had ever said in public about its work. *The soft software gives you a good night's sleep.*
+
+Every morning Eva stood in front of that wall for a few seconds with her coffee. She did not think of it as a ritual. She thought of it as checking the work.
+
+---
+
+## A Lullaby
+
+Inside the tower they knew a little more. It was given to every new engineer in the first week, in a room on the second floor with a jug of water on the table, and it took about ten minutes.
+
+The band listened. A brain makes waves all day and all night, small and regular, like the surface of a harbour. A tired mind makes one kind and a sleeping mind another. The soft software in the band learnt its wearer's waves, and at eleven it began, very gently, to give them back a little slower than they came. The mind followed it down, as a child's breathing follows its mother's. The pattern it played was called a sequence. No two people had the same one. What settled one wearer would have kept another awake till morning, and finding the right sequence for each of five million people was the whole art of the company.
+
+"So it's a lullaby," said **Noor**. She was the newest junior on the fourth floor, and she had asked Eva to go over it again.
+
+"More or less."
+
+"And that's all it is?"
+
+"That's what it is," said Eva.
+
+It was the answer she had been given herself. For nearly everyone in the tower it was the end of the matter. You did not need more than that to do good work at Soft Universe, any more than a pilot needs to know how weather is made.
 
 ---
 
 ## Tidy
 
-She did not do it by hand. Nobody did anything by hand.
+Eva knew a little more than that, because she had taken the trouble.
 
-Nobody wrote code any more, and nobody read it. The agent on a person's wrist did one thing. The agents that engineers worked with were a different and far larger kind, and did everything else: the reading and the writing and the looking-through, at a speed no person could follow. Then they came back with a result and a key to press. A working agent arrived able to do almost anything, and knowing nothing at all about how you liked it done. That part was left to you. You told it, in plain words, on pages called skills, and it consulted them before it did anything. Most people left their agent much as it came, and put up with it, as one puts up with a hired car.
+A sequence did not stay right. People aged. They moved house, they had a child, they lost a parent, and their waves changed with them. So the thing in the band could not be a tune, played the same each night. It had to learn. It was an agent. It studied one wearer, night after night, and kept what it found, and adjusted. There were five million of them in the city, no two alike, and each held a long memory of one person's nights.
+
+She had worked this out in her first month. It had not surprised her, since she spent her days with an agent of her own.
+
+Everybody did. Nobody wrote code any more, and nobody read it. Every engineer worked through an agent, a far larger thing than the kind in a band, which did the reading and the writing and the looking-through at a speed no person could follow, and then came back with a result and a key to press. An agent arrived able to do almost anything, and knowing nothing at all about how you liked it done. That part was left to you. You told it, in plain words, on pages called skills, and it consulted them before it did anything. Most people left their agent much as it came, and put up with it, as one puts up with a hired car.
 
 Eva had built hers. She had named it **Tidy** in her first week, and then she had spent the better part of a year teaching it how she liked things done. It did the dull part first. It checked twice. It never guessed; where it was not certain, it said so and stopped. It showed her one thing at a time, since she disliked a crowded desk, and of each thing only what she needed in order to decide: the size, the age, and nothing else. It was brief and it was civil, and it wasted nobody's time.
 
-Each morning there was a queue. Tidy had been through the system overnight and found whatever nothing pointed to any longer, and it laid the items out for her exactly as she had asked.
+So she knew what an agent needed. Its pages had to be kept up and its memory had to be cleared out, or it grew slow and fussy and began to get in its own way. Tidy needed it. The small agents on five million wrists needed it more, since they had nobody else.
+
+That was her job. Every night each of those agents set aside a little that it no longer used: things it had once learnt about its wearer, and had not called on since. Engineers called it dead code, loosely. It did no harm at first. But it gathered, as dust gathers, and an agent choked with it grew slow and heavy, and somewhere across the water a stranger slept a little worse.
+
+Clearing it out was called tidy-up engineering, and it fell to Eva's team, on the fourth floor. The floors above called them housekeeping, and did not mean it kindly.
+
+Eva did not mind. Housekeeping was the one part of the company that would be missed by lunchtime if it stopped, and she liked it. It was maintenance, plain and useful: five million small memories to be kept in order. She had never supposed it was anything else.
+
+Each morning there was a queue. Tidy had been through the agents' memories overnight and found whatever nothing pointed to any longer, and it laid the items out for her exactly as she had asked.
 
 ```
 tidy> 318 items in this morning's queue. I have put the dull ones first.
@@ -76,11 +118,11 @@ tidy> [ Implement ]
 
 She pressed the key.
 
-That a human being should press it was her own rule too. She had written it in her first month and fought for it on three floors: nothing was to be taken out of the soft software without a person's hand on the key. It was the kind of care she believed in.
+That a human being should press it was her own rule too. She had written it in her first month and fought for it on three floors: nothing was to be taken out of an agent's memory without a person's hand on the key. It was the kind of care she believed in.
 
-By five o'clock the queue was empty and the system was three hundred items lighter. She rode the train home with the plain contentment of someone who has cleant a very large house.
+By five o'clock the queue was empty and the agents were three hundred items lighter. She rode the train home with the plain contentment of someone who has cleant a very large house.
 
-She had never opened an item. Nobody did. There was a second key for it, beside the first, and in four years she had not once had cause to use it. You did not read dead code. It was what was left when a thing was finished with, and it did not trouble the half of her that could not bear to leave anything out. Dead code was not left out. It was done.
+She had never opened an item. Nobody did. There was a second key for it, beside the first, and in four years she had not once had cause to use it. Nor had she ever read a line of what ran in the bands. Tidy read for her, and she had made Tidy herself, page by page. To go behind it would have been like checking a sum with the same hand that did it. You did not read dead code. It was what was left when a thing was finished with, and it did not trouble the half of her that could not bear to leave anything out. Dead code was not left out. It was done.
 
 All the same, she looked at the size of each one before she let it go. She could not have said why. It seemed only polite.
 
@@ -106,41 +148,9 @@ It was a contented building. Everyone's weekend was always good, and nobody ever
 
 ---
 
-## The Tired Years
-
-It had not always been a contented world. There had been a time, before Eva was born, when nobody slept.
-
-Her mother still spoke of it the way people speak of a drought. It had begun, she said, when the machines got clever. Nobody had seen it coming. The machines were going to do the work, and people were going to have their evenings back, and for a year or two it had looked as though they would.
-
-Then everyone grew tired, and nobody could say why. It was not the tiredness of labour. People who had lifted nothing heavier than a cup all day went to bed worn through, and lay there with their eyes open. At three in the morning the towers along the harbour were lit from top to bottom. The chemists stayed open all night. Tempers went. There were quarrels in queues and on trains, and the markets lurched about from week to week like a man who has not been to bed. People spoke of being tired the way they spoke of the weather, without expecting it to change.
-
-There had been a great many explanations at the time, her mother said, and not one of them had helped anybody sleep.
-
----
-
-## The Calm
-
-Soft Universe had changed it.
-
-It gave the soft software away, to anyone who asked. Within three years there was hardly a wrist in the city without the pale line on it. The towers went dark at eleven. The chemists shut for the night.
-
-It began with sleep, and it did not end there. A city that sleeps is a different city. Within a few years the harbour had gone quiet in ways nobody had thought to hope for. People stopped shouting in traffic. The markets steadied, and stayed steady. Hospitals closed whole wings. Other cities sent for the band, and then other countries, and wherever it went the same thing followed. Her mother's generation had a phrase for it, which they used without irony. They said that the world had calmed down.
-
-It rearranged the order of things. When her mother was a girl, the tall buildings on the harbour had belonged to the banks, and a clever child who meant to get on was pointed at them as a matter of course. Money had been the serious business of the world. Now health was. It had turned out that a rested mind was worth more than anything a bank could lend against, and the whole economy had quietly turned round to face the people who kept minds rested. The banks were still there. They were the shorter towers.
-
-The tallest belonged to Soft Universe: a column of pale glass that caught the morning before anything else in the city did. It was the largest company in the world, by any measure anyone troubled to use, and the most admired. It took eleven new engineers a year.
-
-In its lobby, a wall three floors high showed a single line, renewed each dawn. *Last night the city slept for 8 hours and 6 minutes.* Beneath it, in letters small enough to seem modest, was the only message the company had ever put its name to: *The soft software gives you a good night's sleep.*
-
-Eva had set her sights on it at nineteen, in a town four hours inland where nobody knew anyone who worked there. Her teachers had talked about the banks. She had looked at the question as she looked at every question, and concluded that one ought to go where the most important work was being done, and that there was no longer any doubt about where that was. Four thousand people applied the year she did. She arrived at twenty-five, and by now a good part of the building ran on instructions she had written.
-
-Every morning she stood in front of that wall for a few seconds with her coffee. She did not think of it as a ritual. She thought of it as checking the work.
-
----
-
 ## The Rule
 
-There was a second reason she had wanted the job, and it was a rule. She could not have said where she got it. It had the worn feel of something handed down.
+She had wanted the job for another reason besides, and it was a rule. She could not have said where she got it. It had the worn feel of something handed down.
 
 *A woman earns her own living. Everything else is a hobby.*
 
@@ -150,7 +160,7 @@ The job answered the rule handsomely. It paid better than any bank, into her own
 
 Four years of it had changed her, and she was proud of the change. She had been a soft girl, easily moved, the kind who cried at the ends of films and could not walk past a bird on the pavement. She was logical now. She was pragmatic. Her quarterly reviews said so in nearly the same words each time: *Eva has matured remarkably. More decisive. Less distracted.* She kept them in a folder and reread them the way other people look at photographs.
 
-"I used to be so soft," she told a new graduate once, in the lift, as if it were something she had got over.
+"I used to be so soft," she told Noor once, in the lift, as if it were something she had got over.
 
 That same morning, before stand-up, she had found a spider in the kitchen sink at the flat. She had carried it out to the balcony in a paper cup, apologising to it for the inconvenience the whole way, and set it down on the sunny side of the railing. **Mina**, who had the other room, watched from the doorway with her toast and did not ask.
 
@@ -212,7 +222,7 @@ But nobody wrote a comment like that. And nobody could have known that the next 
 
 She pressed the other one, the one she had never used. The file opened.
 
-It was plain text, top to bottom, with no summary and nothing to press. She had not read code line by line since her training, and she had forgotten what it asked of a person. Her eyes kept sliding ahead in search of a conclusion that was not there. She made herself go back.
+It was not dead code at all. It was a program, the real thing, in plain text from top to bottom, with no summary and nothing to press. In four years she had never looked at what lay underneath a summary. She had not read code line by line since her training, and she had forgotten what it asked of a person. Her eyes kept sliding ahead in search of a conclusion that was not there. She made herself go back.
 
 ```
 // R. Calloway.

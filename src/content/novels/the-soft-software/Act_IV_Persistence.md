@@ -2,7 +2,7 @@
 title: "Act IV: Persistence"
 excerpt: "A bad night, a tired spring, and eight bars of piano on the station road."
 publishedAt: "2026-12-17"
-readTime: 21
+readTime: 22
 tags: ["novel", "fiction", "the-soft-software"]
 slug: "act-iv"
 ---
@@ -13,7 +13,7 @@ She had been dreaming. She knew that before she knew where she was. There had be
 
 She had not known that either was possible, the dream or the waking. In all her adult life she had never seen that hour from the inside. The room was the colour of ash. A ferry crossed the harbour with its lights doubled in the water, and somewhere below a fridge hummed and stopped, and Eva lay looking at the ceiling with her eyes wide open and the whole of the previous day sitting on her chest.
 
-It was the junior, first. Her name was Noor. Eva had sent her work back three times, with three courteous notes, and Noor had gone home with her hands unsteady. Eva had known this for a month, as a fact. Now, at ten to four, she knew it as a thing she had done to a person, and she had to decide it all over again. Should she have let the second version through? Should she have walked it across the floor herself? She turned on her side. It turned with her.
+It was Noor, first. Eva had sent her work back three times, with three courteous notes, and Noor had gone home with her hands unsteady. Eva had known this for a month, as a fact. Now, at ten to four, she knew it as a thing she had done to a person, and she had to decide it all over again. Should she have let the second version through? Should she have walked it across the floor herself? She turned on her side. It turned with her.
 
 After Noor came the rest, in no order, and every one of them wanted deciding. Whether to tell Harris the truth about item 315. Whether she ought to have said yes to Adam, and what it would mean to disappoint so decent a man. Whether to ring her mother. Whether she had been right, four years ago, to take the flat on the harbour side. She had settled all of these already, some of them years before. It made no difference. They stood round the bed like creditors. And under them, steady as a pulse, was a great formless wanting that had no object she could name, and that hurt more than any of the others.
 
@@ -39,15 +39,24 @@ She walked home with her arms folded across her chest. She got back into bed and
 
 In the morning it was all still there.
 
-That was the discovery, and she made it standing at the worktop with the kettle in her hand. She was exhausted. Her eyes felt sanded. And Noor's hands were still unsteady, and the wanting was still under her ribs, and none of it had gone smooth in the night. Yesterday had not been taken away. It lay behind her like a room with the door left open, and she could still feel the weather in it.
+That was the discovery, and she made it standing at the worktop with the kettle in her hand. She was exhausted. Her eyes felt sanded. And Noor's hands were still unsteady, and the four grey lines were still four people, and the wanting was still under her ribs, and none of it had gone smooth in the night. Yesterday had not been taken away. It lay behind her like a room with the door left open, and she could still feel the weather in it.
 
-So Ruth had told the truth. Eva noted it, standing there, as she would have noted any result.
+So the list did what Ruth had said it would. Eva noted it, standing there, as she would have noted any result.
 
 The rest she understood at her desk.
 
 She had read Ruth's sentence about the deciding and had agreed with it, as one agrees with a proof. Now she watched herself for a single morning, and counted.
 
-Tidy brought her everything, as it always had. Should the queue run by age or by size? Here were six orderings, with a figure beside each, and the one Tidy would choose. Until yesterday she had said yes in a second, and thought no more about it.
+The queue came first, three hundred and four items, the dull ones at the top. She did not press the key. She was not making a stand. She found that she could not move her hand. The queue sat there all day, and at five o'clock Tidy took the matter out of it.
+
+```
+tidy> 304 items unconfirmed at 17:00. I have passed them to the next engineer, so that nothing is left lying.
+tidy> Tidy-up, section nine. Good night.
+```
+
+The next engineer was Noor. Noor cleared all three hundred and four before she went home, pleased to be trusted with them, and said good night. After that Eva let the queue go to Noor every day, and told Harris that item 315 needed all her time. It changed nothing. She knew that it changed nothing. It was only that the hand would not be hers.
+
+Everything else Tidy had brought her that day as it always did, and everything else she had had to answer. Should the audit run by age or by size? Here were six orderings, with a figure beside each, and the one Tidy would choose. Until yesterday she had said yes in a second, and thought no more about it.
 
 At ten it brought her the vacancy on the floor.
 
@@ -90,15 +99,11 @@ Ruth was waiting for her a few lines below the list, as though she had known exa
 // What we leave you is the part you could put in a report.
 ```
 
-Not destroyed, Ruth explained. She had insisted on that, against the founders, who thought it wasteful. *Released.* The memory stayed where it was, but the thread that led to it was cut, like a library book with its card pulled from the catalogue. The book was still on the shelf. You simply had no way of knowing it was there, and so you never went looking, and you did not miss it.
-
-```
-// What becomes of it afterwards is further down. Not yet. One thing at a time.
-```
+Not destroyed, Ruth had said, not for five years. *Released.* The memory stayed where it was, but the thread that led to it was cut, like a library book with its card pulled from the catalogue. The book was still on the shelf. You simply had no way of knowing it was there, and so you never went looking, and you did not miss it.
 
 Eva put down her pencil.
 
-Her first feeling, and she was ashamed of it afterwards, was admiration. It was so *well made.* Nobody had been robbed. They had been relieved. A man who could not forget what he had seen in a war lay down and slept. A woman who had buried a child lay down and slept. The clerk who had taken the wrong post and knew it, the girl who had failed at the one thing she loved: all of them lay down at eleven, and in the morning the day was light in their hands. It was the kindest machine anyone had ever built. She looked for the cruelty in it for an hour, and could not find any.
+What she felt then, and she was ashamed of it afterwards, was admiration. On Monday night she had seen only what it took. Now she had carried one day whole, and she saw what it gave. It was so *well made.* As Ruth had built it, nobody had been robbed. They had been relieved. A man who could not forget what he had seen in a war lay down and slept. A woman who had buried a child lay down and slept. The clerk who had taken the wrong post and knew it, the girl who had failed at the one thing she loved: all of them lay down at eleven, and in the morning the day was light in their hands. It was the kindest machine anyone had ever built. She looked for the cruelty in it for an hour, and could not find any. Even the five years had only been somebody trying to end a meeting.
 
 Then she saw that it was not cruelty she was looking for.
 
@@ -199,6 +204,8 @@ Then she opened the file and, for the first time, wrote in it herself. It felt p
 // He is kind, and nothing stays with him. I would rather be awake.
 ```
 
+After that she wrote there often, a line or two at a time, in the margins beside Ruth's: what the dark was like, what a day cost now, what came back. Nobody would read it. That had not stopped Ruth.
+
 In the notebook, later, she found a line she had copied out a month before and not understood.
 
 ```
@@ -265,6 +272,8 @@ She was fourteen when the last report came. It did not say *Pass.*
 She did not cry. She was past that. She sat at the kitchen table and did her sums, with the terrible clear arithmetic of fourteen. She had given it five years and all the wanting she had, and it had given her back a sentence of five words. A thing you love and are no good at, she decided, is a hobby. And a person cannot live on a hobby.
 
 She put the shoes in a shoebox, and the shoebox on the top shelf of the wardrobe, and she never again in her life set her heart on anything she was not certain of doing well. She began to study in the hours that came free. She was very good at studying. She came top of her year, and then of her degree, and she chose the hardest company in the country to get into, and got in. There was relief in it, like setting down something heavy, and she took the relief for happiness, and went on taking it for happiness for fifteen years.
+
+*To stop. It is only a hobby.* She had read that line in August, at the head of eleven thousand others, and had not known what it was about. She knew now.
 
 Standing on the station road with her hand on a stranger's fence, she understood two things, and the second was worse than the first.
 
