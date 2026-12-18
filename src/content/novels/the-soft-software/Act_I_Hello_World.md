@@ -21,11 +21,11 @@ She was a senior engineer at Soft Universe, and had been there four years. Other
 
 ## Tidy
 
-Her work was the dead code.
+Eva's job was to clean up after the soft software.
 
-Anything that runs for long enough leaves things behind. The soft software, which was the one thing the company made, had been running for forty years, for five million people in this city alone, and every night it shed a little: routines that nothing called any more, branches that led nowhere, the leavings of work long since finished. Engineers called it dead code. It did no harm at first. But it gathered, as dust gathers, and a system choked with it grew slow and heavy, and somewhere across the water a stranger slept a little worse.
+It was the one thing the company made, and it had been running for forty years, for five million people in this city alone. Anything that runs for that long leaves things behind. Every night it shed a little: routines that nothing called any more, branches that led nowhere, the leavings of work long since finished. Engineers called it dead code. It did no harm at first. But it gathered, as dust gathers, and a system choked with it grew slow and heavy, and somewhere across the water a stranger slept a little worse.
 
-Clearing it was the work of her department. Its name was Code Health. The floors above called it housekeeping, and did not mean it kindly.
+Clearing it out fell to Eva's team, on the fourth floor. The floors above called them housekeeping, and did not mean it kindly.
 
 Eva did not mind. Housekeeping was the one part of the company that would be missed by lunchtime if it stopped, and she liked it.
 
@@ -33,9 +33,11 @@ She did not do it by hand. Nobody did anything by hand.
 
 Nobody wrote code any more, and nobody read it. Every engineer had an agent, which did the reading and the writing and the looking-through at a speed no person could follow, and then came back with a result and a key to press. An agent arrived able to do almost anything, and knowing nothing at all about how you liked it done. That part was left to you. You told it, in plain words, on pages called skills, and it consulted them before it did anything. Most people left their agent much as it came, and put up with it, as one puts up with a hired car.
 
-Eva had built hers. She had named it **Tidy** in her first week, and then she had spent the better part of a year teaching it to work the way she worked. It did the dull part first. It checked twice. It never guessed; where it was not certain, it said so and stopped. It showed her one thing at a time, since she disliked a crowded desk, and of each thing it showed her only what she needed in order to decide: the size, the age, and nothing else. She had given it its manners as well. It was to be brief, and it was to be kind.
+Eva had built hers. She had named it **Tidy** in her first week, and then she had spent the better part of a year teaching it to work the way she worked. It did the dull part first. It checked twice. It never guessed; where it was not certain, it said so and stopped. It showed her one thing at a time, since she disliked a crowded desk, and of each thing only what she needed in order to decide: the size, the age, and nothing else. It was brief and it was civil, and it wasted nobody's time.
 
-The result fitted her like a glove cut to her own hand. By now she could not always have said where her own habits ended and Tidy's began.
+What she had made, without quite intending to, was her own working self set down in plain words: the clean, reasonable, practical part of her, and nothing besides. Tidy never dithered over a decision, and it never looked back at one. She admired that. If anyone had asked, she would have said it was herself on a good day.
+
+By now she could not always have told where her own habits ended and Tidy's began.
 
 Each morning there was a queue. Tidy had been through the system overnight and found whatever nothing pointed to any longer, and it laid the items out for her exactly as she had asked.
 
@@ -226,7 +228,7 @@ A message came up in the corner of the screen.
 tidy> Item 315 is still open. Shall I implement?
 ```
 
-"No," said Eva aloud. It was the first time she had ever said it to Tidy. "Hold it."
+"No," said Eva aloud. It was the first time she had ever said it to Tidy, and it felt oddly like contradicting herself. "Hold it."
 
 Then she stood, so quickly that her chair rolled back and struck the desk behind.
 

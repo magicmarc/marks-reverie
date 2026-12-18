@@ -87,7 +87,14 @@ She went on to the second item, and waited. Then the third, and the fourth.
 // decided: to say nothing at the funeral.
 ```
 
-Every item in every queue she had ever cleared had carried a line like that at its head, in small grey letters, for anyone who waited four seconds. She had never waited. Neither had Tidy. One of her own skills told it not to bother.
+Every item in every queue she had ever cleared had carried a line like that at its head, in small grey letters, for anyone who waited four seconds. She had never waited. Neither had Tidy.
+
+```
+eva> Do you ever look at the first line?
+tidy> No. It is a comment. You told me not to. It saves four seconds an item.
+```
+
+It was a good answer. It was her own.
 
 She had fought on three floors to put a human hand on that key. She had wanted a person to be there, in case. A person had been there. For four years, something over three hundred thousand times, the person had looked at the size, to be polite, and pressed.
 

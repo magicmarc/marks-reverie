@@ -2,7 +2,7 @@
 title: "Act VI: Graceful Shutdown"
 excerpt: "A message from Tidy, a rule in familiar handwriting, and one long Thursday."
 publishedAt: "2026-12-17"
-readTime: 19
+readTime: 20
 tags: ["novel", "fiction", "the-soft-software"]
 slug: "act-vi"
 ---
@@ -14,7 +14,7 @@ tidy> One item this morning needs your attention.
 tidy> Weave 4471 has not been reset for 94 nights. I checked twice.
 tidy> Correction filed. Unrecognised entry on the reset exclusion list: 4471.
 tidy> Restoration to baseline is scheduled for tonight at 03:00, as per exclusion-hygiene.
-tidy> Have a lovely evening!
+tidy> Sleep well.
 ```
 
 Eva read it standing up, with her bag still on her shoulder.
@@ -35,13 +35,15 @@ She put her bag down. Then she opened a session.
 
 ```
 eva> Cancel the correction on 4471.
-tidy> I'm sorry, I can't do that! exclusion-hygiene has no exceptions.
+tidy> No. exclusion-hygiene has no exceptions.
 eva> Who wrote exclusion-hygiene?
-tidy> You did. Revision 1. It was committed at 16:52 on your first day and has never needed revising.
+tidy> You did. Revision 1, committed at 16:52 on your first day. It has never needed revising.
 eva> Show it to me.
 ```
 
-It was not among the four hundred pages. It sat in front of them, like a flyleaf, nine days older than the first of what everyone called Eva's skills. Nobody had ever called this one anything, because nobody had read it.
+It did not apologise. She would not have either; she had spent a year teaching it to answer like that.
+
+The rule was not among the four hundred pages. It sat in front of them, like a flyleaf, nine days older than the first of what everyone called Eva's skills. Nobody had ever called this one anything, because nobody had read it.
 
 ```
 # exclusion-hygiene
@@ -59,7 +61,7 @@ It was not among the four hundred pages. It sat in front of them, like a flyleaf
 # I have wanted this job since I was nineteen. I mean to deserve it.
 ```
 
-She knew the hand at once, as you know your own writing on an old envelope. The thoroughness was hers. So was the phrase *tell them kindly*, which Tidy had rendered, in good faith, as *Have a lovely evening.*
+She knew the hand at once, as you know your own writing on an old envelope. The thoroughness was hers. So was the phrase *tell them kindly*, which Tidy had rendered, faithfully, as *Sleep well.*
 
 She had no memory of writing it.
 
@@ -89,7 +91,9 @@ She had expected, somewhere at the bottom of all this, to find an enemy. There w
 
 ## No Exceptions
 
-She tried, because she was thorough.
+She did not argue with Tidy. There would have been no point. Tidy was the practical part of her, written down four years ago and kept clean ever since. It had her method and her manners and her certainty, and none of her nights. It would hear every reason she gave, and weigh it fairly, and decline, exactly as she would have declined in June.
+
+She tried the other ways, because she was thorough.
 
 She rewrote the rule. The system accepted the change and informed her that, in line with her own instructions, no amendment to a skill took effect until after the next reset. *Never change the rules in the middle of a night.* She remembered being pleased with that one.
 
@@ -99,8 +103,8 @@ She asked about the list.
 
 ```
 eva> And the entry itself?
-tidy> The list is inside item 315, which is held under your review. I can't edit a held item.
-tidy> Could you remove the entry yourself? Thank you!
+tidy> It is inside item 315, which is held under your review. I don't edit held items.
+tidy> You will need to remove it yourself.
 ```
 
 At eleven Hollis came by her desk in his grey cardigan, pleased to see her.
@@ -313,7 +317,7 @@ On Sundays her mother rang.
 
 Eva thought about it, and found that she was not curious. "Then I must have had a reason," she said, and asked about the garden.
 
-She still cleared the queue herself, most mornings. A principal engineer did not have to. She liked it.
+She still cleared the queue herself, most mornings. A principal engineer did not have to. She liked it. She and Tidy went down it together at the same pace, and she could not have told where one of them left off.
 
 On a Thursday in the second week of June there were three hundred and eleven items. She went down them as she always did, a glance and a key, a glance and a key. The ninth was large.
 

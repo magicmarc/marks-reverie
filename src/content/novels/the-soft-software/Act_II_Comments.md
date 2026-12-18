@@ -30,11 +30,13 @@ Overwork went second. Eva copied the comments into the notebook, letter by lette
 
 Tidy took a single question.
 
-"I don't read comments," Tidy told her pleasantly. "They aren't executable. That's in the skills."
+"I don't read comments," said Tidy. "They aren't executable. That's in the skills."
 
 "Which skill?"
 
 "*Tidy-up*, section four. You wrote it."
+
+It was what she would have said herself a week ago, and in much the same voice.
 
 That left the fourth, and the fourth she could not get rid of.
 
@@ -42,7 +44,7 @@ Soft Universe did test its people. Everyone knew it and nobody minded; a company
 
 She wrote *report it* in the notebook. Then she turned the page and kept reading, and told herself it was only to gather evidence.
 
-Each morning the item was still in her queue, and each morning Tidy asked about it.
+Each morning the item was still in her queue, and each morning Tidy asked about it. It did not nag. It asked once a day, at the same minute, as she would have.
 
 ```
 tidy> Item 315 has been held for 3 days. Shall I implement?
