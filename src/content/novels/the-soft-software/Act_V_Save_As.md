@@ -34,7 +34,7 @@ Eva read the last line, and then she did not read anything for some time.
 
 It was not that she failed to understand. She understood at once, the way the foot understands a stair that is not there.
 
-She thought of the morning queue. Three hundred items, each with its size and its age and nothing else. *Unreferenced for five years. Safe to remove.* Routines that nothing called any more, she had supposed. Branches that led nowhere. The leavings of work long since finished.
+She thought of the morning queue. Three hundred items, each with its size and its age and nothing else. *Unreferenced for five years. Safe to remove.* Routines that nothing called any more, she had supposed. Branches that led nowhere. The leavings of work long since finished. Five million small machines, shedding a little every night, and herself with a broom.
 
 ```
 // For fifteen years it did stay. Then, after my number went back on the list, they came to me about the weight.
@@ -52,6 +52,8 @@ Under that, with a blank line on either side, Ruth had written three lines more.
 // I know now what it is made of. It is the softest part of five million people, the part that hurt and the part that hoped.
 // We cut it out of them every night, and after five years we sweep it up.
 ```
+
+She had believed she was keeping agents running. It had never been machinery. For four years she had been tending something far more intimate than machines, and she had not once looked at it.
 
 Eva went home. She did not remember the train.
 
@@ -123,7 +125,9 @@ Nobody opened a weave. It would have felt like reading a neighbour's letters.
 
 Eva had the access; she had always had it, as a caretaker has the keys. That afternoon she typed a number she had typed a thousand times on forms, and for the first time in her life she looked at one. It was her own. She could not see that anyone else's was her business.
 
-A weave, it turned out, was a list of nights. There were more than fourteen hundred of them, and under each night hung the strands that had been cut from it, each with its size, its age, and its one grey line.
+A weave, it turned out, was a list of nights. There were more than fifteen hundred of them. Each night had its dream, set down as a close and regular pattern that she could not read, like the back of a piece of cloth. Under the dream hung the strands that had been cut in the making of it, each with its size, its age, and its one grey line.
+
+She sat and looked at it. Fifteen hundred dreams she had never known she had, every one of them woven for her. Fifteen hundred days put into a different order while she slept. And she had kept the thing that did it in good repair with her own hands.
 
 Most nights were small.
 
@@ -170,7 +174,7 @@ They were all there, whole, on a list in a system she kept clean for a living. I
 
 You could not read a strand, any more than you could read a face. It was not written in anything. It was the thing itself, pressed flat.
 
-But the soft software could open it out again. It had to be able to. That was how it knew what would keep a person awake: every night it rebuilt each sleeper's day from the weave, and looked at it, and chose where to cut. The method was forty years old, and it was Ruth's.
+But the soft software could open it out again. It had to be able to. That was how it made a dream: every night it built each sleeper's day again from the weave, and went through it, and chose where to cut. The method was forty years old, and it was Ruth's.
 
 Eva used it on a single strand, and she did not ask it where to cut. She asked it for a room.
 
@@ -219,7 +223,7 @@ It was the first thing she had ever taken out of the building. She had not so mu
 
 ## The Kitchen
 
-She ran it that night at the kitchen table, with the lamp off.
+She ran it that night at the kitchen table, with the lamp off. It was a dream, she supposed, by the software's own method. The difference was that she had made it herself, and that it would still be there in the morning.
 
 The room came up out of the dark: the silver floor, the two rails, the corner with the yellow box. The back of the pianist. Eight bars. The girl took her place at the barre, heels together, one hand resting on the wood with the fingers long and the thumb tucked under, and began.
 

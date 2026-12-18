@@ -25,7 +25,7 @@ Her first thought was a professional one. It was a sound catch. A weave that has
 
 Her second thought was the meaning of *baseline*, and she had to sit down for it.
 
-Tonight the reset would do what it had done on her first night in the city. It would not take a day. It would go back through everything she had decided in ninety-four of them, and everything older that had come loose in that time, and cut her level. She went through what she had, as she had once gone through herself like a handbag at a station, and found that there was nothing else in it. Noor's hands. The yellow dress. Her mother saying *good.* The stair that smelt of bread. A lamp on an empty floor, and the plain grey lines of a file, and the voice in them. There was not one hour of the last ninety-four days that she could have put in a report.
+Tonight the reset would do what it had done on her first night in the city. It would not take a day. It would weave her one long dream, and in it go back through everything she had decided in ninety-four of them, and everything older that had come loose in that time, and cut her level. She went through what she had, as she had once gone through herself like a handbag at a station, and found that there was nothing else in it. Noor's hands. The yellow dress. Her mother saying *good.* The stair that smelt of bread. A lamp on an empty floor, and the plain grey lines of a file, and the voice in them. There was not one hour of the last ninety-four days that she could have put in a report.
 
 ---
 
@@ -292,9 +292,11 @@ She rose onto the half-point, and wobbled, and held it.
 
 She came down onto her heels.
 
+Something like sleep went through her where she stood, as the shadow of a cloud goes over a field. There was a dream in it, and in the dream somebody was putting a great many things away.
+
 She stood for a moment with her hand on the worktop, like someone who has walked into a room and cannot think what she came for. On the table a screen was showing a little girl in a gold room, dancing rather badly. It was pretty. It was also three in the morning, and she could not imagine why she was up.
 
-She closed the lid, and rinsed her cup, and put it where it belonged. Then she went to bed, and slept. It was the first unbroken sleep she had had in ninety-four nights. She went down into it like a stone into deep water, and did not dream.
+She closed the lid, and rinsed her cup, and put it where it belonged. Then she went to bed, and slept. It was the first unbroken sleep she had had in ninety-four nights. She went down into it like a stone into deep water. There was a long dream waiting for her there, and she kept none of it.
 
 ---
 
@@ -304,7 +306,7 @@ By winter she was principal engineer, the youngest the building had ever had. Ha
 
 Her reviews had seen it coming. *Eva has matured remarkably. More decisive. Less distracted.* She kept them in a folder. In the lobby the wall showed its single line, renewed each dawn, and she stood in front of it for a few seconds every morning with her coffee, checking the work. *Last night the city slept for 8 hours and 6 minutes.*
 
-She slept very well. Everyone did. She could not have said why that seemed to her, some mornings, such a particular mercy.
+She slept very well. Everyone did. She did not dream, so far as she knew, and she could not have said why sleep seemed to her, some mornings, such a particular mercy.
 
 She woke each morning with nothing left over from the day before, and she thought it the cleanest way a person could live. A day was done, and put away, and the next one came up bare, like a desk under a lamp. If anyone had asked her, she would have said that it was better so. She had always wanted things clean.
 
@@ -363,7 +365,7 @@ She noticed it only because her feet had begun to ache. It was a hot, exact ache
 
 On the screen the sun came down level with the window and unrolled itself across the floor. On the far wall a tall shadow lifted its arm.
 
-Something moved in her that she had no name for. It was not regret, and it was not grief. It was like standing in a doorway with a word on the tip of the tongue. It was like a path worn in grass, in a field she had never walked. It hurt, and she found to her surprise that she did not want it to stop.
+Something moved in her that she had no name for. It was not regret, and it was not grief. It was like standing in a doorway with a word on the tip of the tongue. It was like a path worn in grass, in a field she had never walked. It was like a dream that somebody had forgotten to take away. It hurt, and she found to her surprise that she did not want it to stop.
 
 She did not delete the file. She did not report it. She told nobody, not Mina, not her mother on the Sunday, and she closed the account's warning without clearing anything.
 

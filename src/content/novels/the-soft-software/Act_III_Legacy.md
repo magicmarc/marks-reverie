@@ -119,9 +119,9 @@ The founders wanted to give people less to know. Ruth told them it was a waste o
 
 Her design went the other way. Leave people everything they knew. Take from them, each night, the having decided.
 
-It was simple to describe, and it took her fourteen months to build. While a person slept, the software would build her day again from end to end, as one retraces one's steps through a house, and find each decision she had made. It would leave the decision standing: the school was still chosen, the letter was still sent. What it cut was the thread that tied the choice to the chooser. She would wake with the thing done, and no memory of the weighing, and nothing to weigh again.
+It was simple to describe, and it took her fourteen months to build. She did it through dreams. A sleeper has always gone back over her day in the night and put it into some sort of order. Ruth's software took over the ordering. Each night it wove the sleeper a dream out of her own day, from end to end, as one retraces one's steps through a house, and in the dream it found each decision she had made. It left the decision standing: the school was still chosen, the letter was still sent. What it cut was the thread that tied the choice to the chooser. Then it wove the rest together again, so that no gap showed. She would wake with the thing done, and no memory of the weighing, and no memory of the dream.
 
-For that, the system had to know each sleeper very well. It kept a working copy of every one of them, which Ruth called a weave, and she wrote the program that kept them. Each night at three it went through them and cut the day's threads, and the band carried the cut back to the sleeper. Ruth named the job herself. She was not a fanciful woman. She called it `reset`.
+The weaving was done at the wrist, by a small agent in the band, one to each sleeper. For that, it had to know its sleeper very well. A working copy of every one of them was kept in the building, thread for thread, and Ruth wrote the program that kept them. She called a copy a weave. Each night at three the agents wove, and the weaves were brought into step with them. Ruth named the job herself. She was not a fanciful woman. She called it `reset`.
 
 She tried it first on herself. There was a short list in the program of people the reset passed over, for testing, and for fourteen months her own number had been the only one on it. On a Sunday in August she took her number off, and lay down at eleven.
 
@@ -153,7 +153,7 @@ She was fifty-seven when she put her own number back on the list.
 
 She could not afterwards say why. It was a routine check. She thought she had meant to take it off again the same week. She did not take it off.
 
-On the first night Pryor came back. He had three children. He had stood in front of her desk with his hands at his sides and had not argued, and she had gone on typing while he stood there. Arthur came back, on the stairs, with his coat over his arm, asking a third time. Fifteen years of decisions came back, each with what it had cost, and she lay awake as she had in the Tired Years, and understood something she had not understood then.
+On the first night she dreamt, and nobody had arranged the dream, and Pryor was in it. He had three children. He had stood in front of her desk with his hands at his sides and had not argued, and she had gone on typing while he stood there. Arthur came back, on the stairs, with his coat over his arm, asking a third time. Fifteen years of decisions came back, each with what it had cost, and she lay awake as she had in the Tired Years, and understood something she had not understood then.
 
 ```
 // I had thought a decision was a weight. It is. It is also the only record a person keeps of what she wanted.
@@ -228,7 +228,7 @@ She went on feeling safe with him. It was only that the safety had begun to remi
 
 She did not believe it. That needed saying plainly, and she said it in the notebook.
 
-She believed that Ruth had believed it. That was a different thing, and Eva knew the difference. The claim was that the company she had wanted all her life gave five million people their sleep by making them forget what they had chosen. It rested on some remarks in a file by a woman who admitted she had been neither kind nor happy.
+She believed that Ruth had believed it. That was a different thing, and Eva knew the difference. The claim was that the company she had wanted all her life gave five million people their sleep by going into their dreams each night and rearranging what they remembered. The claim was that the small agents she kept clean were not watching over sleepers at all. It rested on some remarks in a file by a woman who admitted she had been neither kind nor happy.
 
 And she felt perfectly well. She went through herself like a woman checking her handbag at a station: name, address, the state of that morning's queue, the nine lines of Ruth's sorting routine. All present. She could remember choosing the flat.
 

@@ -21,17 +21,17 @@ She was a senior engineer at Soft Universe, and had been there four years. Other
 
 ## Tidy
 
-Eva's job was to clean up after the soft software.
+Eva's job was to keep the agents running.
 
-It was the one thing the company made, and it had been running for forty years, for five million people in this city alone. Anything that runs for that long leaves things behind. Every night it shed a little: routines that nothing called any more, branches that led nowhere, the leavings of work long since finished. Engineers called it dead code. It did no harm at first. But it gathered, as dust gathers, and a system choked with it grew slow and heavy, and somewhere across the water a stranger slept a little worse.
+That was what the soft software came to, so far as anyone on her floor had cause to know: an agent, a small and quiet one, which ran on a band worn at the wrist and saw its wearer through the night. It was the one thing the company made. There were five million of them in this city alone, one to a sleeper, and the first had been running for forty years. Anything that runs for that long leaves things behind. Every night each of them shed a little: routines that nothing called any more, branches that led nowhere, the leavings of work long since finished. Engineers called it dead code. It did no harm at first. But it gathered, as dust gathers, and an agent choked with it grew slow and heavy, and somewhere across the water a stranger slept a little worse.
 
 Clearing it out fell to Eva's team, on the fourth floor. The floors above called them housekeeping, and did not mean it kindly.
 
-Eva did not mind. Housekeeping was the one part of the company that would be missed by lunchtime if it stopped, and she liked it.
+Eva did not mind. Housekeeping was the one part of the company that would be missed by lunchtime if it stopped, and she liked it. It was maintenance, plain and useful: five million small machines to be kept clean. She had never supposed it was anything else.
 
 She did not do it by hand. Nobody did anything by hand.
 
-Nobody wrote code any more, and nobody read it. Every engineer had an agent, which did the reading and the writing and the looking-through at a speed no person could follow, and then came back with a result and a key to press. An agent arrived able to do almost anything, and knowing nothing at all about how you liked it done. That part was left to you. You told it, in plain words, on pages called skills, and it consulted them before it did anything. Most people left their agent much as it came, and put up with it, as one puts up with a hired car.
+Nobody wrote code any more, and nobody read it. Every engineer had an agent of her own, a working one, a good deal larger than the kind people wore, which did the reading and the writing and the looking-through at a speed no person could follow, and then came back with a result and a key to press. An agent arrived able to do almost anything, and knowing nothing at all about how you liked it done. That part was left to you. You told it, in plain words, on pages called skills, and it consulted them before it did anything. Most people left their agent much as it came, and put up with it, as one puts up with a hired car.
 
 Eva had built hers. She had named it **Tidy** in her first week, and then she had spent the better part of a year teaching it how she liked things done. It did the dull part first. It checked twice. It never guessed; where it was not certain, it said so and stopped. It showed her one thing at a time, since she disliked a crowded desk, and of each thing only what she needed in order to decide: the size, the age, and nothing else. It was brief and it was civil, and it wasted nobody's time.
 
@@ -104,7 +104,7 @@ There had been a great many explanations at the time, her mother said, and not o
 
 Soft Universe had changed it.
 
-It gave the soft software away, to anyone who asked. Nobody outside the building could have told you how it worked, and very few inside. It had something to do with a band, finer than a hair, that sat beneath the skin of the left wrist and left a pale line there like an old scar. You never felt it working. That was why it was called soft. You lay down at eleven and the day slid from you like a coat from the shoulders, and you woke at seven with the light on the ceiling and nothing on your mind.
+It gave the soft software away, to anyone who asked. You wore it in a band, finer than a hair, that sat beneath the skin of the left wrist and left a pale line there like an old scar. What the agent in the band did there all night, nobody outside the building could have told you, and very few inside. You never felt it working. That was why it was called soft. You lay down at eleven and the day slid from you like a coat from the shoulders, and you woke at seven with the light on the ceiling and nothing on your mind. People said they no longer dreamt. They said it the way they said they no longer smoked.
 
 It began with sleep, and it did not end there. A city that sleeps is a different city. Within a few years the harbour had gone quiet in ways nobody had thought to hope for. People stopped shouting in traffic. The markets steadied, and stayed steady. Hospitals closed whole wings. Other cities sent for the band, and then other countries, and wherever it went the same thing followed. Her mother's generation had a phrase for it, which they used without irony. They said that the world had calmed down.
 
@@ -251,6 +251,6 @@ Then she stood, so quickly that her chair rolled back and struck the desk behind
 
 She took the stairs without waiting for the lift. On the train home she held her bag in her lap with both hands. At the flat she checked the lock twice, which annoyed her, and for the first time since she had moved in she left the lamp burning by the bed, which annoyed her more.
 
-Then she slept, as she always did, for eight hours, deeply and without a dream.
+Then she slept, as she always did, for eight hours, deeply. If she dreamt, she knew nothing of it.
 
 In the morning she remembered the comment exactly, word for word, the way she remembered everything to do with her work. What she could not recover was why she had run. She stood at the worktop with her tea, turning the evening over, and found it as smooth and cool as a stone from a river. There seemed to have been nothing in it to be afraid of.

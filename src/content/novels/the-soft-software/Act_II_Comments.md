@@ -127,7 +127,7 @@ He smiled. "Haven't the faintest."
 
 "You built it."
 
-"I led it. Nobody builds anything. You say what you want and it turns up. It asks the system, I suppose. Your lot keep it light and my lot get the answers." He refilled her glass. "I've never read a line of it. I don't think anyone has. It works. That's the beauty."
+"I led it. Nobody builds anything. You say what you want and it turns up. It asks the agents, I suppose. Your lot keep them light and my lot get the answers." He refilled her glass. "I've never read a line of it. I don't think anyone has. It works. That's the beauty."
 
 "Doesn't it bother you? Not knowing why it's right?"
 

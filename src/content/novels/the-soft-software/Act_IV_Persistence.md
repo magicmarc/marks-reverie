@@ -9,7 +9,9 @@ slug: "act-iv"
 
 She woke at ten to four.
 
-She had not known it was possible. In all her adult life she had never seen that hour from the inside. The room was the colour of ash. A ferry crossed the harbour with its lights doubled in the water, and somewhere below a fridge hummed and stopped, and Eva lay looking at the ceiling with her eyes wide open and the whole of the previous day sitting on her chest.
+She had been dreaming. She knew that before she knew where she was. There had been a stair in it, and a smell she could not place, and her stomach turning over. It went as she reached for it.
+
+She had not known that either was possible, the dream or the waking. In all her adult life she had never seen that hour from the inside. The room was the colour of ash. A ferry crossed the harbour with its lights doubled in the water, and somewhere below a fridge hummed and stopped, and Eva lay looking at the ceiling with her eyes wide open and the whole of the previous day sitting on her chest.
 
 It was the junior, first. Her name was Noor. Eva had sent her work back three times, with three courteous notes, and Noor had gone home with her hands unsteady. Eva had known this for a month, as a fact. Now, at ten to four, she knew it as a thing she had done to a person, and she had to decide it all over again. Should she have let the second version through? Should she have walked it across the floor herself? She turned on her side. It turned with her.
 
@@ -75,11 +77,14 @@ Last night nothing had been lifted. Tonight there would be seventy more.
 
 She saw, too, what her own mornings had been. She had always woken knowing her work: the state of the queue, the item she was on, every line of Ruth's file she had read. What she had never woken with was any of the feeling. Her days had come back to her rinsed, flat and cool and correct, like the minutes of a meeting. Nor had she ever woken knowing why she had chosen anything. Her decisions came back to her already made, like the furniture in a rented flat. She thought of the notebook, and the excitable friend whose handwriting she had not recognised. She thought of the rooftop: *nice.* She thought of the evening she had run down four flights of stairs in terror and woken unable to say why.
 
+And she had dreamt. She had supposed, with everyone else, that dreaming was a thing people had grown out of. It was not so. She had dreamt every night of her life. The dreams had been made for her, that was all, and taken away again before seven.
+
 Ruth was waiting for her a few lines below the list, as though she had known exactly how long it would take.
 
 ```
 // So now you know I was telling the truth, and you know what it was that tired them.
 // We built the reset to take decisions. That was all we were asked for: relieve the strain, so that people could fall asleep.
+// It is done in a dream because that is where a person has always gone over her day. We did not invent that. We took it over.
 // But a decision is made of what you wanted and what it cost you. Those are what keep a person awake, and we take both.
 // They do not come away clean. A memory is mostly made of how it felt. Lift the feeling and the rest comes with it.
 // What we leave you is the part you could put in a report.
