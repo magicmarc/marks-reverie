@@ -178,7 +178,7 @@ So she said. She had not meant to say so much. She told him about lying awake at
 
 "We'll get it seen to," he said at the end. "First thing tomorrow. Leave it with me."
 
-He walked her to the station, closer than usual. At the barrier he held her for a long moment against the front of his coat, and she stood with her face in the wool and thought: *here it is, then. This is what Ruth meant.*
+He walked her to the station, closer than usual. At the barrier he held her for a long moment against the front of his coat, and she stood with her face in the wool and thought: *here it is, then. This is what she never went to find out.*
 
 In the morning he was at his desk before her, squared to its edges.
 
@@ -197,7 +197,7 @@ On the Thursday he said good morning with exactly his usual warmth. That was the
 Then she opened the file and, for the first time, wrote in it herself. It felt presumptuous, like writing in a library book.
 
 ```
-// E. — I went, as you said. I tried for nine weeks.
+// E. — I went. You never did. I tried for nine weeks.
 // He is kind, and nothing stays with him. I would rather be awake.
 ```
 
@@ -206,8 +206,8 @@ After that she wrote there often, a line or two at a time, in the margins beside
 In the notebook, later, she found a line she had copied out a month before and not understood.
 
 ```
-// If you went, and it was no good, then you know something I never troubled to find out.
-// I envy you even that.
+// I never troubled to find out whether it would have been any good.
+// I envy the ones who went and were disappointed. They know something I don't.
 ```
 
 ---

@@ -62,11 +62,11 @@ She knew the word for what was happening to her, and she was too honest to use a
 A third of the way down, the code stopped for a while, and the comments went on alone.
 
 ```
-// This part is not about the code. Skip it if you like. You won't.
-// You will want to know who is asking you to do what I am going to ask. So would I.
+// This part is not about the code. Nobody is obliged to read it.
+// I want it set down once, in order, by somebody who was there. There is nobody else left who was.
 ```
 
-It ran to nine hundred lines. Ruth had no patience for stories and she had not written one. She had set it down as she set down everything, in order, with dates, like the report of a fault. It took Eva eleven evenings. She copied out every line, and on the train she put the lines together, until she could see it.
+It ran to nine hundred lines. Ruth had no patience for stories and she had not written one. She had set it down as she set down everything, in order, with dates, like the report of a fault. The filings had given Eva the dates and the titles. This was what had gone on underneath them. It took her eleven evenings. She copied out every line, and on the train she put the lines together, until she could see it.
 
 ---
 
@@ -178,7 +178,7 @@ She went to the lawyers, and asked what she was permitted to say, and to whom. T
 // I am permitted to comment my own code. Nobody thought to forbid it. Nobody reads it.
 ```
 
-So in her last winter she went back to the program she had written at forty-two, and wrote in the margins. She knew by then that the agents skipped comments; she had watched the habit begin. She knew that nobody opened a file any more, unless it were someone who could not let a large, old, odd-numbered thing go past without looking at it.
+So in her last winter she went back to the program she had written at forty-two, and wrote in the margins. It was the one place left where she could think aloud. She knew by then that the agents skipped comments; she had watched the habit begin. She knew that nobody opened a file any more, unless it were someone who could not let a large, old, odd-numbered thing go past without looking at it.
 
 ```
 // Doubt came late, and it came all at once, and by then there was nobody left in the building who could read this.
@@ -210,7 +210,7 @@ It was the voice of a woman who had been hard all her life, and was trying, late
 
 She went on having dinner with Adam. It became a thing that happened on Thursdays.
 
-He was as he had been on the rooftop. He booked, he ordered, he saw her to the station, and she texted when she was in. He never once made her wait or wonder, and she rested in it gratefully.
+He was as he had been on the rooftop. He booked, he ordered, he saw her to the station, and she texted when she was in. He never once made her wait or wonder, and she rested in it gratefully. He would have had her other evenings too, and said so, without pressing. She kept those for the file.
 
 She reported him to Ruth, in her head, on the train, as one reports a result. *I went. It is going well.*
 
@@ -236,7 +236,7 @@ And she felt perfectly well. She went through herself like a woman checking her 
 
 She stopped at that. She remembered that she had chosen the flat. It was a good flat. Beyond that she found nothing, and she could not tell whether there had ever been anything more.
 
-Ruth had expected her there.
+Ruth had expected her there. Somewhere in the nine hundred lines she had stopped talking to herself.
 
 ```
 // You don't believe me. Good. I wouldn't.
