@@ -143,7 +143,7 @@ The company decided on nine words. *The soft software gives you a good night's s
 
 For its own engineers the company decided on a little more: ten minutes on waves and sequences, to be given to every newcomer in the first week. That was true as well, as far as it went. The band did listen. Ruth wrote the first version of the talk herself, and thought it rather good.
 
-The public had an agreement of its own. It ran to forty pages. People's assistants read it for them, and accepted. That was what assistants were for.
+The public had an agreement of its own. It ran to forty pages. People's assistants read it for them, and accepted.
 
 ---
 
@@ -322,7 +322,7 @@ tidy> Shall I bring the fifth?
 
 She did not answer it.
 
-She had believed she was keeping agents in order. It had never been machinery. For four years she had been tending something far more intimate than machines, and she had not once looked at it.
+For four years she had been tending something far more intimate than machines.
 
 She had fought on three floors to put a human hand on that key. She had wanted a person to be there, in case. A person had been there. For four years, something over three hundred thousand times, the person had looked at the size, to be polite, and pressed.
 
@@ -332,9 +332,7 @@ Eva had never in her life deleted a thing she thought anybody wanted.
 
 ## 4471
 
-Nobody opened an agent's memory. There was nothing in one for a person to read, and it would have felt, for no reason anyone could have given, like going through a neighbour's letters.
-
-Eva had the access; she had always had it, as a caretaker has the keys. That evening she typed a number she had typed a thousand times on forms, and for the first time in her life she looked at one. It was her own. She could not see that anyone else's was her business.
+Eva had the access to any agent's memory; she had always had it, as a caretaker has the keys. That evening she typed a number she had typed a thousand times on forms, and for the first time in her life she looked at one. It was her own. She could not see that anyone else's was her business.
 
 Her agent's memory, the fourth floor would have called it. A weave, it turned out, was a list of nights. There were more than fifteen hundred of them. Each night had its dream, set down as a close and regular pattern that she could not read, like the back of a piece of cloth. Under the dream hung the strands that had been cut in the making of it, each with its size, its age, and its one grey line.
 
@@ -358,7 +356,7 @@ From a Thursday in June there was a larger one.
 
 She looked at that for a long moment. The same line stood at the head of a strand on every night that followed, for nine weeks. Each night at three the reset had cut it, and each day by noon she had decided it again.
 
-So that was the notebook, and the excitable friend. That was why her evenings never reached her mornings.
+So that was the notebook, and the excitable friend.
 
 *She will choose the same thing again tomorrow, for the same reasons.* For once it had worked in her favour.
 

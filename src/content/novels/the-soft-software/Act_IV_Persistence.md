@@ -86,8 +86,6 @@ Last night nothing had been lifted. Tonight there would be seventy more.
 
 She saw, too, what her own mornings had been. She had always woken knowing her work: the state of the queue, the item she was on, every line of Ruth's file she had read. What she had never woken with was any of the feeling. Her days had come back to her rinsed, flat and cool and correct, like the minutes of a meeting. Nor had she ever woken knowing why she had chosen anything. Her decisions came back to her already made, like the furniture in a rented flat. She thought of the notebook, and the excitable friend whose handwriting she had not recognised. She thought of the rooftop: *nice.* She thought of the evening she had run down four flights of stairs in terror and woken unable to say why.
 
-And she had dreamt. She had supposed, with everyone else, that dreaming was a thing people had grown out of. It was not so. She had dreamt every night of her life. The dreams had been made for her, that was all, and taken away again before seven.
-
 Ruth was waiting for her a few lines below the list, as though she had known exactly how long it would take.
 
 ```
@@ -107,7 +105,7 @@ What she felt then, and she was ashamed of it afterwards, was admiration. On Mon
 
 Then she saw that it was not cruelty she was looking for.
 
-It worked only so long as nobody knew. A person who knew would look at her own wrist. A person who knew would ask what she had been relieved of, and who had judged that she could spare it. Every step of the thing was reasonable. None of it could survive being said aloud.
+A person who knew would look at her own wrist. A person who knew would ask what she had been relieved of, and who had judged that she could spare it. Every step of the thing was reasonable. None of it could survive being said aloud.
 
 All her life Eva had treated *logical* and *true* as two words for one thing. She sat at her desk on the fourth floor, with her queue waiting, and felt them come apart.
 

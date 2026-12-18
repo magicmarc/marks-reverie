@@ -33,7 +33,7 @@ Eva had set her sights on it at nineteen, in a town four hours inland where nobo
 
 ## A Good Night's Sleep
 
-What the company made was sleep. Anyone in the street would have told you so, and would have thought it an odd thing to be asked.
+What the company made was sleep. Anyone in the street would have told you so.
 
 There had been a time, before Eva was born, when nobody slept. Her mother still spoke of it the way people speak of a drought. It had begun, she said, when the machines got clever. Nobody had seen it coming. The machines were going to do the work, and people were going to have their evenings back, and for a year or two it had looked as though they would.
 
@@ -43,13 +43,11 @@ There had been a great many explanations at the time, her mother said, and not o
 
 Then there was the band.
 
-It was finer than a hair. It went in beneath the skin of the left wrist in less time than it takes to have a tooth looked at, and left a pale line there like an old scar. Soft Universe gave it away, to anyone who asked. You lay down at eleven and the day slid from you like a coat from the shoulders, and you woke at seven with the light on the ceiling and nothing on your mind.
+It was finer than a hair. It went in beneath the skin of the left wrist in less time than it takes to have a tooth looked at, and left a pale line there like an old scar. Soft Universe gave it away, to anyone who asked. You lay down at eleven and the day slid from you like a coat from the shoulders, and you woke at seven with the light on the ceiling and nothing on your mind. People said they no longer dreamt. They said it the way they said they no longer smoked.
 
-It worked. That was all anybody outside the tower knew about it, and all they wanted to know. Within three years there was hardly a wrist in the city without the pale line on it. The towers went dark at eleven. The chemists shut for the night. People stopped shouting in traffic. The markets steadied, and stayed steady. Hospitals closed whole wings. Other cities sent for the band, and then other countries, and wherever it went the same thing followed. Her mother's generation had a phrase for it, which they used without irony. They said that the world had calmed down.
+It worked. Within three years there was hardly a wrist in the city without the pale line on it. The towers went dark at eleven. The chemists shut for the night. People stopped shouting in traffic. The markets steadied, and stayed steady. Hospitals closed whole wings. Other cities sent for the band, and then other countries, and wherever it went the same thing followed. Her mother's generation had a phrase for it, which they used without irony. They said that the world had calmed down.
 
-Nobody asked how. Her mother's generation had been too grateful to ask, and Eva's had never known anything else. You might as well have asked how the water got into the tap. People said they no longer dreamt. They said it the way they said they no longer smoked.
-
-Inland, where Eva grew up, a good many people still did without, her mother among them. Eva's had gone in on her first morning in the city. It did not come out again. Nobody had ever been known to want it out.
+Eva had done without one until she was twenty-five. Inland, where she grew up, a good many people still did, her mother among them. She had hers put in on the morning she started at the tower, as every newcomer did. The work was known to be hard. You wanted your rest for it, and a clear head at half past eight. Once in, the band stayed.
 
 In the lobby of the tower, a wall three floors high showed a single line, renewed each dawn. *Last night the city slept for 8 hours and 6 minutes.* Beneath it, in letters small enough to seem modest, was the only thing the company had ever said in public about its work. *The soft software gives you a good night's sleep.*
 
@@ -71,7 +69,7 @@ The band listened. A brain makes waves all day and all night, small and regular,
 
 "That's what it is," said Eva.
 
-It was the answer she had been given herself. For nearly everyone in the tower it was the end of the matter. You did not need more than that to do good work at Soft Universe, any more than a pilot needs to know how weather is made.
+It was the answer she had been given herself, in the same room, four years before.
 
 ---
 
@@ -93,7 +91,7 @@ That was her job. Every night each of those agents set aside a little that it no
 
 Clearing it out was called tidy-up engineering, and it fell to Eva's team, on the fourth floor. The floors above called them housekeeping, and did not mean it kindly.
 
-Eva did not mind. Housekeeping was the one part of the company that would be missed by lunchtime if it stopped, and she liked it. It was maintenance, plain and useful: five million small memories to be kept in order. She had never supposed it was anything else.
+Eva did not mind. Housekeeping was the one part of the company that would be missed by lunchtime if it stopped, and she liked it. It was maintenance, plain and useful: five million small memories to be kept in order.
 
 Each morning there was a queue. Tidy had been through the agents' memories overnight and found whatever nothing pointed to any longer, and it laid the items out for her exactly as she had asked.
 
@@ -134,7 +132,7 @@ She was the best engineer on the floor, and the most diligent, and the floor kne
 
 The pages she wrote for Tidy did not stay hers for long. She had written the first of them in her second week: how to find dead code, how to be certain it was dead, what to check twice, what to report, what to skip. She kept at it for months, evenings and weekends, each page careful and complete, each one closing the gaps the last had left. People on the floor asked for copies, and then people on other floors. By the end of her first year there were four hundred pages, and every agent in the department ran on them. Everyone called them *Eva's skills*. A good many of the agents had come to be called Tidy as well.
 
-The agents were tireless and never wrong. There was no reason to look.
+The agents were tireless and never wrong.
 
 That was four years ago, and she could not have recited the skills now. But when she opened one she recognised the thoroughness as her own, the way you recognise your handwriting on an old envelope.
 
@@ -162,7 +160,7 @@ Four years of it had changed her, and she was proud of the change. She had been 
 
 "I used to be so soft," she told Noor once, in the lift, as if it were something she had got over.
 
-That same morning, before stand-up, she had found a spider in the kitchen sink at the flat. She had carried it out to the balcony in a paper cup, apologising to it for the inconvenience the whole way, and set it down on the sunny side of the railing. **Mina**, who had the other room, watched from the doorway with her toast and did not ask.
+That same morning, before stand-up, she had found a spider in the kitchen sink at the flat. She had carried it out to the balcony in a paper cup, apologising to it for the inconvenience the whole way, and set it down on the sunny side of the railing. **Mina**, who had the other room, watched from the doorway with her toast.
 
 ---
 

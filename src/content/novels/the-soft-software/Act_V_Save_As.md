@@ -99,7 +99,7 @@ Eva watched with both feet aching under the table.
 
 "What's that?"
 
-Mina was in the doorway in her dressing gown, with a glass of water. She was a cheerful, incurious woman who worked in insurance, and in two years she had never asked Eva a question that needed more than a word.
+Mina was in the doorway in her dressing gown, with a glass of water. She worked in insurance, and was usually asleep by ten.
 
 "Something I made."
 

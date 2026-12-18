@@ -144,11 +144,11 @@ He smiled. "Haven't the faintest."
 
 "You built it."
 
-"I led it. Nobody builds anything. You say what you want and it turns up. It asks the agents, I suppose. Your lot keep them light and my lot get the answers." He refilled her glass. "I've never read a line of it. I don't think anyone has. It works. That's the beauty."
+"I led it. Nobody builds anything. You say what you want and it turns up. It asks the agents, I suppose. Your lot keep them light and my lot get the answers." He refilled her glass. "It's been right five years running."
 
-"Doesn't it bother you? Not knowing why it's right?"
+"And if it weren't?"
 
-"It's right," he said, kindly, as though she had asked him whether the floor would hold. "You worry a great deal, don't you?"
+"It is," he said, kindly, as though she had asked him whether the floor would hold. "You worry a great deal, don't you?"
 
 "I check things," said Eva. "It's what I'm paid for."
 
@@ -166,7 +166,7 @@ He walked her to the station. At the barrier he said, "Text me when you're in," 
 
 On the train she tried to count the questions he had asked her in three hours. She was good at counting. There were two. *Are you warm enough?* and *You worry a great deal, don't you?* He had not really wanted the answer to either.
 
-It did not trouble her as much as it might have. There was something to be said, after all, for a man who did not need to know what was holding him up. She had been asked to dinner and she had gone, and she had been looked after from the first minute to the last. She thought Ruth would have called it a fair trial.
+It did not trouble her as much as it might have. She had been asked to dinner and she had gone, and she had been looked after from the first minute to the last. She thought Ruth would have called it a fair trial.
 
 In the morning she remembered the rooftop very clearly, the candles and the ferries and what they had eaten. She thought it had been nice. She could not have said more than that.
 

@@ -46,7 +46,7 @@ tidy> You were clear when you wrote it. I would rather follow you when you were 
 eva> Show it to me.
 ```
 
-The rule was not among the four hundred pages. It sat in front of them, like a flyleaf, nine days older than the first of what everyone called Eva's skills. Nobody had ever called this one anything, because nobody had read it.
+The rule was not among the four hundred pages. It sat in front of them, like a flyleaf, nine days older than the first of what everyone called Eva's skills. Nobody had ever called this one anything.
 
 ```
 # exclusion-hygiene
@@ -80,7 +80,7 @@ She knew how to ask a strand for a room now. It took her twenty minutes.
 
 It was the fourth floor, on a bright afternoon, and nearly empty. A young woman of twenty-five in a new jacket sat at the desk by the window with her sleeves pushed back. Nobody had given her anything to do yet. So she had set herself to read the system she was going to look after, from one end to the other, hunting for anything out of place.
 
-She had found the list a little before four. A file older than the building, that let a wearer be passed over by the nightly reset, with one old staff number on it and no note of why. She had not known what the reset was. Nobody on the floor did; it was maintenance, and it ran at three. She had known only that here was a way for someone to fall out of step with a system five million people relied on, and that nothing was watching it.
+She had found the list a little before four. A file older than the building, that let a wearer be passed over by the nightly reset, with one old staff number on it and no note of why. She had not known what the reset was. It was maintenance, and it ran at three. She had known only that here was a way for someone to fall out of step with a system five million people relied on, and that nothing was watching it.
 
 She had thought for some time about who might use such a thing. Then, being honest, she had thought about herself. She was soft-hearted. She had been told so all her life. One day she might find a reason.
 
@@ -109,7 +109,7 @@ tidy> You asked me to look after this, on your first day. I am looking after it.
 
 She rewrote the rule. The system accepted the change and informed her that, in line with her own instructions, no amendment to a skill took effect until after the next reset. *Never change the rules in the middle of a night.* She remembered being pleased with that one.
 
-She looked at her wrist. The band could not be taken out. Everybody knew that.
+She looked at her wrist. The band did not come out.
 
 She asked about the list.
 
