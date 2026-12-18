@@ -2,7 +2,7 @@
 title: "Act I: Hello, World"
 excerpt: "Eva is very good at her job. One afternoon she hesitates over something she was about to remove."
 publishedAt: "2026-12-17"
-readTime: 14
+readTime: 15
 tags: ["novel", "fiction", "the-soft-software"]
 slug: "act-i"
 ---
@@ -19,7 +19,7 @@ She was a senior engineer at Soft Universe, and had been there four years. Other
 
 ---
 
-## Dead Code
+## Tidy
 
 Her work was the dead code.
 
@@ -29,7 +29,15 @@ Clearing it was the work of her department. Its name was Code Health. The floors
 
 Eva did not mind. Housekeeping was the one part of the company that would be missed by lunchtime if it stopped, and she liked it.
 
-Each morning there was a queue. **Tidy**, her agent, had been through the system overnight and found whatever nothing pointed to any longer. It laid these out for her one at a time, each with its size and its age and nothing else.
+She did not do it by hand. Nobody did anything by hand.
+
+Nobody wrote code any more, and nobody read it. Every engineer had an agent, which did the reading and the writing and the looking-through at a speed no person could follow, and then came back with a result and a key to press. An agent arrived able to do almost anything, and knowing nothing at all about how you liked it done. That part was left to you. You told it, in plain words, on pages called skills, and it consulted them before it did anything. Most people left their agent much as it came, and put up with it, as one puts up with a hired car.
+
+Eva had built hers. She had named it **Tidy** in her first week, and then she had spent the better part of a year teaching it to work the way she worked. It did the dull part first. It checked twice. It never guessed; where it was not certain, it said so and stopped. It showed her one thing at a time, since she disliked a crowded desk, and of each thing it showed her only what she needed in order to decide: the size, the age, and nothing else. She had given it its manners as well. It was to be brief, and it was to be kind.
+
+The result fitted her like a glove cut to her own hand. By now she could not always have said where her own habits ended and Tidy's began.
+
+Each morning there was a queue. Tidy had been through the system overnight and found whatever nothing pointed to any longer, and it laid the items out for her exactly as she had asked.
 
 ```
 tidy> 318 items in this morning's queue.
@@ -39,7 +47,7 @@ tidy> [ Implement ]
 
 She pressed the key, and the item was gone, and the next came up.
 
-That a human being should press it was Eva's own rule. She had written it in her first month and fought for it on three floors: nothing was to be taken out of the soft software without a person's hand on the key. It was the kind of care she believed in.
+That a human being should press it was her own rule too. She had written it in her first month and fought for it on three floors: nothing was to be taken out of the soft software without a person's hand on the key. It was the kind of care she believed in.
 
 By five o'clock the queue was empty and the system was three hundred items lighter. She rode the train home with the plain contentment of someone who has cleaned a very large house.
 
@@ -53,9 +61,9 @@ All the same, she looked at the size of each one before she let it go. She could
 
 She was the best engineer on the floor, and the most diligent, and the floor knew it.
 
-In her second week at the company she had written the first of what everyone now called *Eva's skills*: the instructions the agents ran on. How to find dead code. How to be certain it was dead. What to check twice, what to report, what to skip. She had kept at it for months, evenings and weekends, until there were four hundred pages of them, each one careful and complete, each one closing the gaps the last had left.
+The pages she wrote for Tidy did not stay hers for long. She had written the first of them in her second week: how to find dead code, how to be certain it was dead, what to check twice, what to report, what to skip. She kept at it for months, evenings and weekends, each page careful and complete, each one closing the gaps the last had left. People on the floor asked for copies, and then people on other floors. By the end of her first year there were four hundred pages, and every agent in the department ran on them. Everyone called them *Eva's skills*. A good many of the agents had come to be called Tidy as well.
 
-Nobody wrote code by hand any more, and nobody read it. You told your agent what you wanted, and the agent consulted Eva's skills and did it, and then it showed you a key to press. The agents were tireless and never wrong. There was no reason to look.
+The agents were tireless and never wrong. There was no reason to look.
 
 That was four years ago, and she could not have recited the skills now. But when she opened one she recognised the thoroughness as her own, the way you recognise your handwriting on an old envelope.
 
