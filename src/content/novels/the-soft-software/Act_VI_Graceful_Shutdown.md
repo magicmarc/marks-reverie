@@ -29,7 +29,7 @@ Tonight the reset would do what it had done on her first night with the chip. It
 
 ---
 
-## The Rule
+## Day One
 
 She put her bag down. Then she opened a session.
 

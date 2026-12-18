@@ -2,7 +2,7 @@
 title: "Act III: Legacy"
 excerpt: "Eva reads slowly, learns who wrote the margins, and has until eleven o'clock to do something about it."
 publishedAt: "2026-12-17"
-readTime: 23
+readTime: 22
 tags: ["novel", "fiction", "the-soft-software"]
 slug: "act-iii"
 ---
@@ -113,7 +113,7 @@ One of the volunteers, a ferry engineer, had chosen a school for his daughter in
 
 ---
 
-## The Reset
+## The Design
 
 The founders wanted to give people less to know. Ruth told them it was a waste of time. Nobody would hand it back.
 
@@ -206,7 +206,7 @@ It was not a gentle voice. It was the voice of a woman who had been hard all her
 
 ---
 
-## Thursdays
+## A Good Story
 
 She went on having dinner with Adam. It became a thing that happened on Thursdays.
 
@@ -373,7 +373,7 @@ night 1.    11,004 lines.    unreferenced for 4 years, 2 months.
 
 She read it several times.
 
-To stop what? She had no hobbies. She had a rule about hobbies. She went through herself again, more carefully than before, and there was nothing: no gap, no ache, no sense of a room she had left. Eleven thousand lines of it had been cut from her at nineteen, on her first night with the chip, and she could not have said what it was about. There was no reading a strand. It was not written in anything.
+To stop what? She had no hobbies. She had never had the patience for one. She went through herself again, more carefully than before, and there was nothing: no gap, no ache, no sense of a room she had left. Eleven thousand lines of it had been cut from her at nineteen, on her first night with the chip, and she could not have said what it was about. There was no reading a strand. It was not written in anything.
 
 The age puzzled her, and she looked at it more closely. A strand cut ten years ago ought to have been swept up long since. This one had not lain quiet. Something in her had gone on pointing to it, on and off, for years after it was cut, a little more faintly each time, and each time the reset had cut it again. The last time was four years and two months ago. She knew the date. It was the night of her first day at the tower.
 
@@ -413,7 +413,7 @@ Tidy had called the file unreferenced, and in that one thing Tidy was wrong. The
 
 It was ten past nine. She made herself list the reasons against, because she was a methodical woman, and because she had fifty minutes before the last train that would get her home by eleven.
 
-She had wanted this job for as long as she had wanted anything. She loved it. She was better at it than anyone in the building. It paid for the flat and for a life nobody could take from her. She had promised herself long ago that she would never depend on anyone for either. Soft Universe had given her all of it. Soft Universe had given a whole city back its nights.
+She had wanted this job for as long as she had wanted anything. She loved it. She was better at it than anyone in the building. It paid for the flat and for a life nobody could take from her. Soft Universe had given her all of it. Soft Universe had given a whole city back its nights.
 
 Against that she had four grey lines belonging to strangers, and eleven thousand of her own that she could not read.
 

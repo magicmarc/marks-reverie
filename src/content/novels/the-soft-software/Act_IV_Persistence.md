@@ -151,7 +151,7 @@ She could work it out now. A soft heart is a poor sleeper. Everything in her tha
 
 She had been proud of a subtraction.
 
-She was still proud of some of it. That was the difficult part. She did not want to give back the logic, or the nerve, or the wage that came into her own account under her own name. She had earned those. But she saw that she had been taught they could only be had in exchange for the other, and that no one had ever shown her the sum.
+She was still proud of some of it. That was the difficult part. She did not want to give back the logic, or the nerve, or the place she had made for herself in the tower. She had earned those. But she saw that she had been taught they could only be had in exchange for the other, and that no one had ever shown her the sum.
 
 On Sunday her mother rang, from the town four hours inland where Eva had grown up. Her mother had never had the chip. She said she had always slept, and that Eva's father used to say she would sleep through the Last Judgment.
 
@@ -261,7 +261,7 @@ Miss Sylvia stopped the class for it every time. "Look at that," she would say, 
 
 ---
 
-## A Hobby
+## The Six O'Clock
 
 She was fourteen when the last report came. It did not say *Pass.*
 
@@ -275,7 +275,7 @@ She was nineteen, and she had an interview. Soft Universe took six students each
 
 They did not see latecomers. A young man at the desk told her so, quite kindly, under a wall three floors high.
 
-She did her sums on the train home, with the terrible clear arithmetic of nineteen. She had given it ten years and all the wanting she had. It had given her back a sentence of five words, and now it had cost her the one thing she was good enough for. A thing you love and are no good at, she decided, is a hobby. And a person cannot live on a hobby.
+She did her sums on the train home, with the terrible clear arithmetic of nineteen. She had given it ten years and all the wanting she had. It had given her back a sentence of five words, and now it had cost her the one thing she was good enough for. A thing you love and are no good at, she decided, is a hobby. It was children's play, and she was not a child, and she had no more time to waste on it.
 
 She put the shoes in a shoebox, and the shoebox on the top shelf of the wardrobe, and she never again in her life set her heart on anything she was not certain of doing well. She studied in the hours that came free, while the rest of her year were out. She was very good at studying. She came top of her year, and then of her degree, and six years later she applied to the tower again, and got in. There was relief in it, like setting down something heavy, and she took the relief for happiness, and went on taking it for happiness for ten years.
 
