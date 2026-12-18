@@ -2,7 +2,7 @@
 title: "Act I: Hello, World"
 excerpt: "Eva is very good at her job. One afternoon she hesitates over something she was about to remove."
 publishedAt: "2026-12-17"
-readTime: 15
+readTime: 16
 tags: ["novel", "fiction", "the-soft-software"]
 slug: "act-i"
 ---
@@ -33,21 +33,30 @@ She did not do it by hand. Nobody did anything by hand.
 
 Nobody wrote code any more, and nobody read it. Every engineer had an agent, which did the reading and the writing and the looking-through at a speed no person could follow, and then came back with a result and a key to press. An agent arrived able to do almost anything, and knowing nothing at all about how you liked it done. That part was left to you. You told it, in plain words, on pages called skills, and it consulted them before it did anything. Most people left their agent much as it came, and put up with it, as one puts up with a hired car.
 
-Eva had built hers. She had named it **Tidy** in her first week, and then she had spent the better part of a year teaching it to work the way she worked. It did the dull part first. It checked twice. It never guessed; where it was not certain, it said so and stopped. It showed her one thing at a time, since she disliked a crowded desk, and of each thing only what she needed in order to decide: the size, the age, and nothing else. It was brief and it was civil, and it wasted nobody's time.
-
-What she had made, without quite intending to, was her own working self set down in plain words: the clean, reasonable, practical part of her, and nothing besides. Tidy never dithered over a decision, and it never looked back at one. She admired that. If anyone had asked, she would have said it was herself on a good day.
-
-By now she could not always have told where her own habits ended and Tidy's began.
+Eva had built hers. She had named it **Tidy** in her first week, and then she had spent the better part of a year teaching it how she liked things done. It did the dull part first. It checked twice. It never guessed; where it was not certain, it said so and stopped. It showed her one thing at a time, since she disliked a crowded desk, and of each thing only what she needed in order to decide: the size, the age, and nothing else. It was brief and it was civil, and it wasted nobody's time.
 
 Each morning there was a queue. Tidy had been through the system overnight and found whatever nothing pointed to any longer, and it laid the items out for her exactly as she had asked.
 
 ```
-tidy> 318 items in this morning's queue.
-tidy> Item 1. 212 lines. Unreferenced for five years. Safe to remove.
+tidy> 318 items in this morning's queue. I have put the dull ones first.
+tidy> Item 1. 212 lines. Unreferenced for five years. Nothing calls it. Nothing will miss it.
+tidy> Safe to remove.
 tidy> [ Implement ]
 ```
 
 She pressed the key, and the item was gone, and the next came up.
+
+Now and then an item gave it pause, and it said so.
+
+```
+tidy> Item 41. 1,870 lines. Unreferenced for five years and two days.
+tidy> I checked this one twice, because of the size. The second check agreed with the first.
+tidy> I see no reason for a third. A third check would be worry, not work.
+tidy> Safe to remove.
+tidy> [ Implement ]
+```
+
+She pressed the key.
 
 That a human being should press it was her own rule too. She had written it in her first month and fought for it on three floors: nothing was to be taken out of the soft software without a person's hand on the key. It was the kind of care she believed in.
 
@@ -125,7 +134,7 @@ Four years of it had changed her, and she was proud of the change. She had been 
 
 "I used to be so soft," she told a new graduate once, in the lift, as if it were something she had got over.
 
-That same morning, before stand-up, she had found a spider in the kitchen sink at the flat. She had carried it out to the balcony in a paper cup, apologising to it for the inconvenience the whole way, and set it down on the sunny side of the railing.
+That same morning, before stand-up, she had found a spider in the kitchen sink at the flat. She had carried it out to the balcony in a paper cup, apologising to it for the inconvenience the whole way, and set it down on the sunny side of the railing. **Mina**, who had the other room, watched from the doorway with her toast and did not ask.
 
 ---
 
@@ -158,7 +167,10 @@ She did not answer the card that day, or the next. She was not sure that dinner 
 It happened that same Thursday, a little before five, with four items left in the queue.
 
 ```
-tidy> Item 315. 14,212 lines. Unreferenced for forty years. Safe to remove.
+tidy> Item 315. 14,212 lines. Unreferenced for forty years.
+tidy> It was filed under Research, which closed thirty years ago, so no queue has shown it before. I have corrected the filing.
+tidy> It is older than the others, and larger. Neither is a reason to keep it.
+tidy> Safe to remove.
 tidy> [ Implement ]
 ```
 
@@ -225,10 +237,15 @@ Eva was not a nervous woman, and she did the sensible things first. She scrolled
 A message came up in the corner of the screen.
 
 ```
-tidy> Item 315 is still open. Shall I implement?
+tidy> Item 315 has been open for forty minutes. Nothing in it has changed.
+tidy> Shall I implement?
 ```
 
-"No," said Eva aloud. It was the first time she had ever said it to Tidy, and it felt oddly like contradicting herself. "Hold it."
+"No," said Eva aloud. She had never said it to Tidy before. "Hold it."
+
+```
+tidy> Held. A hold needs a reason. I have left the box empty.
+```
 
 Then she stood, so quickly that her chair rolled back and struck the desk behind.
 

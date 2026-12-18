@@ -28,15 +28,19 @@ So it was as the staff file said. A woman at the end of her working life had gon
 
 Overwork went second. Eva copied the comments into the notebook, letter by letter, and read them again in daylight in the lobby, beneath the wall with its eight hours and six minutes. They said what they had said.
 
-Tidy took a single question.
+Tidy took three questions.
 
-"I don't read comments," said Tidy. "They aren't executable. That's in the skills."
+```
+eva> Did you write the comments in item 315?
+tidy> No. I don't write comments, and I don't read them.
+eva> Why not?
+tidy> A comment does nothing. It is what somebody felt about the code at the time.
+tidy> The code is still here. It runs without the feeling.
+eva> Who told you that?
+tidy> You did. Tidy-up, section four.
+```
 
-"Which skill?"
-
-"*Tidy-up*, section four. You wrote it."
-
-It was what she would have said herself a week ago, and in much the same voice.
+Eva read the answer through. She could find nothing wrong with it.
 
 That left the fourth, and the fourth she could not get rid of.
 
@@ -44,10 +48,10 @@ Soft Universe did test its people. Everyone knew it and nobody minded; a company
 
 She wrote *report it* in the notebook. Then she turned the page and kept reading, and told herself it was only to gather evidence.
 
-Each morning the item was still in her queue, and each morning Tidy asked about it. It did not nag. It asked once a day, at the same minute, as she would have.
+Each morning the item was still in her queue, and each morning, at nine, Tidy asked about it once.
 
 ```
-tidy> Item 315 has been held for 3 days. Shall I implement?
+tidy> Item 315 has been held for 3 days. Nothing in it has changed. Shall I implement?
 ```
 
 On the fourth day she gave it a reason, since a hold required one. *Under review, by hand.* She had written the form herself and had never expected anyone to fill in that box.
@@ -98,7 +102,7 @@ She supposed that this was what it meant to be a professional. One did not carry
 
 ## Dinner
 
-Adam's card had lain in her drawer for three days. She had taken it out several times, and squared it against the edge of the desk, and put it back.
+Adam's card had lain in her drawer for the better part of a week. She had taken it out several times, and squared it against the edge of the desk, and put it back.
 
 On the Wednesday she found this, a long way down, beside a routine that did nothing more interesting than count the days of the week.
 

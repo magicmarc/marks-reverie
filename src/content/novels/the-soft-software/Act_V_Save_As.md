@@ -2,14 +2,14 @@
 title: "Act V: Save As"
 excerpt: "Eva reaches the end of the file, looks at her own queue, and makes something that is not for work."
 publishedAt: "2026-12-17"
-readTime: 13
+readTime: 14
 tags: ["novel", "fiction", "the-soft-software"]
 slug: "act-v"
 ---
 
 She began to practise.
 
-It was absurd, and she knew it. She was twenty-nine, with feet that had spent fifteen years in sensible shoes. But at night, after **Mina** had gone to bed, Eva stood at the kitchen bench in her socks, with one hand on the edge of the laminate, and bent her knees over her toes. Her knees cracked. Her heels would not stay down. After ten minutes her thighs shook exactly as they had shaken at eleven, and she held on to the bench and laughed, quietly, so as not to wake anyone.
+It was absurd, and she knew it. She was twenty-nine, with feet that had spent fifteen years in sensible shoes. But at night, after Mina had gone to bed, Eva stood at the kitchen bench in her socks, with one hand on the edge of the laminate, and bent her knees over her toes. Her knees cracked. Her heels would not stay down. After ten minutes her thighs shook exactly as they had shaken at eleven, and she held on to the bench and laughed, quietly, so as not to wake anyone.
 
 What she had back was a great deal, and it was not everything. The tune on the station road had shaken loose five years in one evening, but there were holes in them. She could not get the pianist's face. She could not get the music for the last examination, or the colour of the door at the foot of the stair. She would reach for some corner of the room and find it smooth.
 
@@ -25,7 +25,7 @@ It was near the foot of the file, in the last few hundred lines, and Ruth's comm
 
 ```
 // Here is what becomes of it.
-// What the reset cuts is not destroyed. I would not have that. It stays in the weave, whole, with nothing pointing to it.
+// What the reset cuts is not destroyed. I would not have that. It stays in the weave, whole, with nothing pointing to it. I called each piece a strand.
 // I meant it to stay for good. A thing that is kept can be reached for again, if the reaching ever comes back.
 // The system has its own name for anything that nothing points to. You know the name. It is your trade.
 ```
@@ -37,9 +37,10 @@ It was not that she failed to understand. She understood at once, the way the fo
 She thought of the morning queue. Three hundred items, each with its size and its age and nothing else. *Unreferenced for five years. Safe to remove.* Routines that nothing called any more, she had supposed. Branches that led nowhere. The leavings of work long since finished.
 
 ```
-// They said it could not all be kept. Five million people, every night. The weight of it was slowing the whole system.
+// For fifteen years it did stay. Then, after my number went back on the list, they came to me about the weight.
+// It could not all be kept, they said. Five million people, every night. It was slowing the whole system.
 // I fought them for a year. Then, in a meeting I wanted to be over, I said: five years. Nobody reaches for a thing after five years.
-// I picked the number to end the meeting. It has been the rule ever since.
+// I picked the number to end the meeting. It is the rule now, and it will outlast me.
 // After five years unreferenced, a strand is offered for removal. Once it is gone from the weave, the next night takes it from the sleeper.
 // There is no getting it back after that. I made sure the reset could be undone. I never made sure of this.
 ```
@@ -91,16 +92,26 @@ Every item in every queue she had ever cleared had carried a line like that at i
 
 ```
 eva> Do you ever look at the first line?
-tidy> No. It is a comment. You told me not to. It saves four seconds an item.
+tidy> No. It is a comment. Not looking saves four seconds an item.
+eva> It says what somebody decided.
+tidy> Then it has been decided. It doesn't need deciding again.
+tidy> Item 4 is still open. Shall I implement?
 ```
 
-It was a good answer. It was her own.
+She did not answer it.
 
 She had fought on three floors to put a human hand on that key. She had wanted a person to be there, in case. A person had been there. For four years, something over three hundred thousand times, the person had looked at the size, to be polite, and pressed.
 
 Eva had never in her life deleted a thing she thought anybody wanted.
 
-She sat through that day without touching the queue. She was not making a stand. She found that she could not move her hand. At five o'clock the items passed, as her own skills said they must, to the next engineer on the floor, so that nothing would be left lying. That was Noor. Noor cleared all three hundred and four before she went home, pleased to be trusted with them, and said good night.
+She sat through that day without touching the queue. She was not making a stand. She found that she could not move her hand. At five o'clock Tidy took the matter out of her hands.
+
+```
+tidy> 304 items unconfirmed at 17:00. I have passed them to the next engineer, so that nothing is left lying.
+tidy> Tidy-up, section nine. Good night.
+```
+
+The next engineer was Noor. Noor cleared all three hundred and four before she went home, pleased to be trusted with them, and said good night.
 
 After that Eva let the queue go to Noor every day, and told Hollis that item 315 needed all her time. It changed nothing. She knew that it changed nothing. It was only that the hand would not be hers.
 
@@ -141,13 +152,15 @@ She scrolled back to the top.
 The first night was different from all the others. Where the rest ran to a line, the first ran on and on down the screen, the largest thing in the weave, as though somebody had emptied a house into it.
 
 ```
-night 1.    11,004 lines.    unreferenced for 4 years, 5 months.
+night 1.    11,004 lines.    unreferenced for 4 years, 4 months.
 // decided: to stop. it is only a hobby.
 ```
 
 That first night the reset had not taken a day. It had gone back through everything she had ever decided, to bring her level. Under the oldest and largest decision of her life it had found five years of Thursdays, and cut them loose together.
 
 There was a small strand beneath it on that first night, which she passed over. She had seen what she had come for.
+
+The weave knew nothing of the station road. Nothing had been written to it since August, and as far as it could tell she had never reached for any of this.
 
 They were all there, whole, on a list in a system she kept clean for a living. In seven months they would be five years old. They would come up one morning in June in somebody's queue, with their size and their age, and somebody would glance at the size.
 
@@ -161,7 +174,7 @@ But the soft software could open it out again. It had to be able to. That was ho
 
 Eva used it on a single strand, and she did not ask it where to cut. She asked it for a room.
 
-She built it herself. She could have said what she wanted and let it turn up, as Adam did; she tried that first, for an hour, and what turned up was lovely and false. The agents made her a studio like an advertisement, and a dancer who rose on her toes like smoke. Of course they did. They had been told to make things better.
+She built it herself. She could have said what she wanted and let it turn up, as Adam did. She tried that first, for an hour, and what Tidy turned up was lovely and false: a studio like an advertisement, and a dancer who rose on her toes like smoke. Of course it was. She had spent a year teaching Tidy to put things right.
 
 So she did it by hand, as Ruth would have, a line at a time, in the evenings, at her desk with the lamp on. It took three weeks. She had not written code by hand since her training. But she had spent four years telling machines exactly what she meant, and it came back to her within the week. She found that she loved it, the way she had once loved the hour at the end of the day when the last thing was put back.
 
@@ -171,7 +184,19 @@ She put the window in the west wall. She made the sun come down level with it so
 
 Last, she put in the dancer: one girl of eleven or twelve, in pink, with broad feet.
 
-The machine kept trying to help. Each time Eva ran it, the girl had been improved a little. The hips opened. The supporting leg stopped shaking. Each time, patiently, Eva took the improvement out. It was the hardest part of the work and the only part that mattered. She made the heel creep off the floor. She made the arm come up a fraction late. She made the girl wobble on the half-point and catch herself, and set her jaw, and go again.
+Tidy kept trying to help. Each evening Eva found the girl a little improved since the night before. The hips had opened. The supporting leg had stopped shaking. Each time, patiently, she took the improvement out. It was the hardest part of the work and the only part that mattered. She made the heel creep off the floor. She made the arm come up a fraction late. She made the girl wobble on the half-point and catch herself, and set her jaw, and go again.
+
+On the last evening Tidy asked.
+
+```
+tidy> The dancer's left heel leaves the floor. Her arm is late by four tenths of a second.
+tidy> I have corrected both nine times. You have put them back nine times.
+eva> They're hers.
+tidy> They are faults. What is the file for?
+eva> It isn't for anything.
+tidy> Then it is a hobby. I have no page on hobbies.
+tidy> I will leave her as she is.
+```
 
 At the top of the file she left a note, in the place where Ruth would have left one.
 
@@ -184,7 +209,7 @@ At the top of the file she left a note, in the place where Ruth would have left 
 
 Then she had to put it somewhere.
 
-She had never in four years saved anything except where it belonged. The machine asked her where, and waited. It could not stay on the fourth floor. It was built out of a strand, and strands did not leave the system; there were skills about that, and she had written them.
+She had never in four years saved anything except where it belonged. The machine asked her what to call it, and she typed `thursdays`. Then it asked her where, and waited. It could not stay on the fourth floor. Tidy had not asked what the girl was made of, and sooner or later it would. She was built out of a strand, and strands did not leave the system; there were skills about that, and Eva had written them.
 
 There was an account she had been given at university and never closed. It held her dissertation, on the sorting of lists, and nothing else. She typed the address from memory and pressed the key.
 
@@ -204,7 +229,7 @@ Eva watched with both feet aching under the table.
 
 "What's that?"
 
-Mina was in the doorway in her dressing gown, with a glass of water. She was a cheerful, incurious woman who worked in insurance and had never, in two years, asked Eva a question that needed more than a word.
+Mina was in the doorway in her dressing gown, with a glass of water. She was a cheerful, incurious woman who worked in insurance, and in two years she had never asked Eva a question that needed more than a word.
 
 "Something I made."
 

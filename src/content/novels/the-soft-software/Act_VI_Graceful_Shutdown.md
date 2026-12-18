@@ -10,7 +10,7 @@ slug: "act-vi"
 The message was on her screen when she came in. It had been there since ten past nine.
 
 ```
-tidy> One item this morning needs your attention.
+tidy> Quarterly audit, every weave against its sleeper. One item needs your attention.
 tidy> Weave 4471 has not been reset for 94 nights. I checked twice.
 tidy> Correction filed. Unrecognised entry on the reset exclusion list: 4471.
 tidy> Restoration to baseline is scheduled for tonight at 03:00, as per exclusion-hygiene.
@@ -21,7 +21,7 @@ Eva read it standing up, with her bag still on her shoulder.
 
 It was a Thursday at the end of November. Outside the glass the harbour was white with early heat, and the ferries were going back and forth, and on the fourth floor people were arriving with their coffee and saying that their evenings had been good.
 
-Her first thought was a professional one. It was a sound catch. A weave that has fallen out of step with its sleeper is the plainest fault there is, and any agent trained on her skills ought to find it in a morning. She had written that check herself, in her second week: *what to look at twice.* For four years she had made sure that nothing in the system was left lying about. It had not occurred to her that she might be the thing left lying about.
+Her first thought was a professional one. It was a sound catch. A weave that has fallen out of step with its sleeper is the plainest fault there is, and any agent trained on her skills ought to find it in a morning. She had written that audit herself, in her second week, under *what to look at twice*: once a quarter, every weave against its sleeper. For four years she had made sure that nothing in the system was left lying about. It had not occurred to her that she might be the thing left lying about.
 
 Her second thought was the meaning of *baseline*, and she had to sit down for it.
 
@@ -38,10 +38,13 @@ eva> Cancel the correction on 4471.
 tidy> No. exclusion-hygiene has no exceptions.
 eva> Who wrote exclusion-hygiene?
 tidy> You did. Revision 1, committed at 16:52 on your first day. It has never needed revising.
+eva> Then I can withdraw it.
+tidy> No. It includes its author. A rule its author can switch off is not a rule.
+eva> I have changed my mind.
+tidy> The rule expected that. "If I ask you to stop, do not stop."
+tidy> You were clear when you wrote it. I would rather follow you when you were clear.
 eva> Show it to me.
 ```
-
-It did not apologise. She would not have either; she had spent a year teaching it to answer like that.
 
 The rule was not among the four hundred pages. It sat in front of them, like a flyleaf, nine days older than the first of what everyone called Eva's skills. Nobody had ever called this one anything, because nobody had read it.
 
@@ -91,9 +94,17 @@ She had expected, somewhere at the bottom of all this, to find an enemy. There w
 
 ## No Exceptions
 
-She did not argue with Tidy. There would have been no point. Tidy was the practical part of her, written down four years ago and kept clean ever since. It had her method and her manners and her certainty, and none of her nights. It would hear every reason she gave, and weigh it fairly, and decline, exactly as she would have declined in June.
+She tried, because she was thorough.
 
-She tried the other ways, because she was thorough.
+She tried Tidy first.
+
+```
+eva> Tonight you will take ninety-four days from me.
+tidy> I will restore you to baseline. You slept well at baseline. You have not slept well since.
+tidy> I have looked for what you would be losing. I can't find it in anything I am able to read.
+eva> It's in the comments.
+tidy> I don't read comments.
+```
 
 She rewrote the rule. The system accepted the change and informed her that, in line with her own instructions, no amendment to a skill took effect until after the next reset. *Never change the rules in the middle of a night.* She remembered being pleased with that one.
 
@@ -105,6 +116,8 @@ She asked about the list.
 eva> And the entry itself?
 tidy> It is inside item 315, which is held under your review. I don't edit held items.
 tidy> You will need to remove it yourself.
+eva> You called item 315 unreferenced. The reset reads that list every night.
+tidy> By a route nothing counts. And the list ought to be empty. An empty list is not a reason to keep a file.
 ```
 
 At eleven Hollis came by her desk in his grey cardigan, pleased to see her.
@@ -175,7 +188,7 @@ It was the hardest thing she had ever done, and it consisted of not pressing a k
 
 Then she did the housekeeping, because somebody had to, and because she wanted the file left right.
 
-She moved the cursor up to the list. If her number stayed, Tidy would find it again within the week, and file it again, and in time somebody else would be sent to look who would not read. She looked at the line for a moment. Then she took it out, one key at a time, the way she had put it in.
+She moved the cursor up to the list. If her number stayed, Tidy would find it again at the next audit, and file it again, and in time somebody else would be sent to look who would not read. She looked at the line for a moment. Then she took it out, one key at a time, the way she had put it in.
 
 ```
 0019  R. CALLOWAY
@@ -263,7 +276,7 @@ Mina came in at seven, and they ate together, which they did not usually do. At 
 
 Eva did not go to bed. There was no rule that said she had to be lying down.
 
-She had thought of spending the hours going back over everything, one last time, to fix it in herself. There was no point in that, and she found that she did not need one. She sat at the kitchen table a little after midnight and was, to her surprise, almost calm. She had read every line. She had answered. She had made one thing with her own hands that was not in the weave and not in the building, and no skill she had ever written could reach it.
+She had thought of spending the hours going back over everything, one last time, to fix it in herself. There was no point in that, and she found that she did not need one. She sat at the kitchen table a little after midnight and was, to her surprise, almost calm. She had read every line. She had answered. And she had made two things in her life with her whole care. One ran to four hundred pages, and was coming for her at three. The other was on the table in front of her. It was not in the weave and not in the building, and no page she had ever written could reach it.
 
 She opened `thursdays`.
 
@@ -317,16 +330,18 @@ On Sundays her mother rang.
 
 Eva thought about it, and found that she was not curious. "Then I must have had a reason," she said, and asked about the garden.
 
-She still cleared the queue herself, most mornings. A principal engineer did not have to. She liked it. She and Tidy went down it together at the same pace, and she could not have told where one of them left off.
+She still cleared the queue herself, most mornings. A principal engineer did not have to. She liked it.
 
 On a Thursday in the second week of June there were three hundred and eleven items. She went down them as she always did, a glance and a key, a glance and a key. The ninth was large.
 
 ```
-tidy> Item 9. 11,004 lines. Unreferenced for five years. Safe to remove.
+tidy> Item 9. 11,004 lines. Unreferenced for five years.
+tidy> It is larger than the others. That is not a reason to keep it.
+tidy> Safe to remove.
 tidy> [ Implement ]
 ```
 
-She looked at the size, to be polite. It was a good deal for one item. She did not pause over it any longer than over the others, because there was no reason to.
+She looked at the size, to be polite. It was a good deal for one item. But Tidy was right, and she did not pause over it any longer than over the others.
 
 She pressed the key, and the item was gone, and the next came up.
 
@@ -352,7 +367,7 @@ Something moved in her that she had no name for. It was not regret, and it was n
 
 She did not delete the file. She did not report it. She told nobody, not Mina, not her mother on the Sunday, and she closed the account's warning without clearing anything.
 
-Her life was clean, and she liked it clean. The file did not belong anywhere in it. It was made of something that should never have left the building, it was not good, and it hurt to look at. It was the one dirty thing she owned.
+Her life was clean, and she liked it clean. The file did not belong anywhere in it. Nothing called it. Nothing would miss it. It was made of something that should never have left the building, it was not good, and it hurt to look at. It was the one dirty thing she owned.
 
 She kept it. It was the only secret she had ever had, and she did not know what it was a secret about.
 

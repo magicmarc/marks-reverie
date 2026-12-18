@@ -2,14 +2,22 @@
 title: "Act III: Legacy"
 excerpt: "Eva reads slowly, learns who wrote the margins, and types her own number into a very short list."
 publishedAt: "2026-12-17"
-readTime: 15
+readTime: 16
 tags: ["novel", "fiction", "the-soft-software"]
 slug: "act-iii"
 ---
 
 For nine weeks Eva read Ruth's file, and she read it slowly on purpose.
 
-She could have finished in a fortnight. Instead she rationed it, forty lines an evening, sometimes fewer, the way one makes the last chapters of a good book last. Each morning Tidy asked whether to implement item 315, and each morning she said no. Hollis asked once, mildly, what was keeping it. She told him the module was more tangled than expected. This was true of the module. It was not the reason.
+She could have finished in a fortnight. Instead she rationed it, eighty lines an evening, sometimes fewer, the way one makes the last chapters of a good book last. Each morning Tidy asked whether to implement item 315, and each morning she said no.
+
+```
+tidy> Item 315 has been held for 41 days. The reason given is "under review, by hand."
+tidy> I reviewed it in four seconds. It is safe to remove.
+tidy> I will ask again tomorrow.
+```
+
+Hollis asked once, mildly, what was keeping it. She told him the module was more tangled than expected. This was true of the module. It was not the reason.
 
 The reason was in the notebook, which by now held more of Ruth's sentences than of Eva's own. She had begun copying them out in her best handwriting, with the date at the head of each page, as though she were keeping the minutes of something.
 
@@ -31,7 +39,13 @@ Next she noticed that Ruth was funny, in a dry way that did not ask to be laughe
 // The directors call this the "housekeeping layer." They have never kept a house.
 ```
 
-And then, slowly, she began to see the quality in the code itself, which the comments only confirmed. Nothing in the file was ever simply thrown away. Where another programmer would have let the machine stop on an error, Ruth had it wait, and try again, and leave a note of what it had tried. Things were set aside, labelled, kept. It was the work of someone who could not leave a room until every object in it had been accounted for.
+And then, slowly, she began to see the quality in the code itself, which the comments only confirmed. Nothing in the file was ever simply thrown away. Where another programmer would have let the machine stop on an error, Ruth had it wait, and try again, and leave a note of what it had tried. Things were set aside, labelled, kept. It was the work of someone who could not leave a room until every object in it had been accounted for. She held each thing by the strongest means the machine allowed, and had left a note for a reader who might not know there were two.
+
+```
+// Terms, since nobody teaches them now. A hard reference keeps a thing. While it holds, the system may not take it.
+// A soft reference only remembers where the thing was put. The system may take it whenever it wants the room.
+// I have never used the soft kind. It is a way of caring for a thing without being obliged to keep it.
+```
 
 ```
 // I cannot bring myself to delete what somebody took the trouble to write. It is a weakness in an engineer.
@@ -105,7 +119,7 @@ The founders wanted to give people less to know. Ruth told them it was a waste o
 
 Her design went the other way. Leave people everything they knew. Take from them, each night, the having decided.
 
-It was simple to describe, and it took her fourteen months to build. While a person slept, the software would go back through her day and find each decision she had made. It would leave the decision standing: the school was still chosen, the letter was still sent. What it cut was the thread that tied the choice to the chooser. She would wake with the thing done, and no memory of the weighing, and nothing to weigh again.
+It was simple to describe, and it took her fourteen months to build. While a person slept, the software would build her day again from end to end, as one retraces one's steps through a house, and find each decision she had made. It would leave the decision standing: the school was still chosen, the letter was still sent. What it cut was the thread that tied the choice to the chooser. She would wake with the thing done, and no memory of the weighing, and nothing to weigh again.
 
 For that, the system had to know each sleeper very well. It kept a working copy of every one of them, which Ruth called a weave, and she wrote the program that kept them. Each night at three it went through them and cut the day's threads, and the band carried the cut back to the sleeper. Ruth named the job herself. She was not a fanciful woman. She called it `reset`.
 
@@ -162,7 +176,7 @@ She went to the lawyers, and asked what she was permitted to say, and to whom. T
 // I am permitted to comment my own code. Nobody thought to forbid it. Nobody reads it.
 ```
 
-So in her last winter she went back to the program she had written at forty, and wrote in the margins. She knew by then that the agents skipped comments; she had watched the habit begin. She knew that nobody opened a file any more. She wrote for the one person who might: someone who could not let a large, old, odd-numbered thing go past without looking at it.
+So in her last winter she went back to the program she had written at forty-two, and wrote in the margins. She knew by then that the agents skipped comments; she had watched the habit begin. She knew that nobody opened a file any more. She wrote for the one person who might: someone who could not let a large, old, odd-numbered thing go past without looking at it.
 
 ```
 // Doubt came late, and it came all at once, and by then there was nobody left in the building who could read this.

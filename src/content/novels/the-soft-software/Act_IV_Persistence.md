@@ -2,7 +2,7 @@
 title: "Act IV: Persistence"
 excerpt: "A bad night, a tired spring, and eight bars of piano on the station road."
 publishedAt: "2026-12-17"
-readTime: 20
+readTime: 21
 tags: ["novel", "fiction", "the-soft-software"]
 slug: "act-iv"
 ---
@@ -15,7 +15,7 @@ It was the junior, first. Her name was Noor. Eva had sent her work back three ti
 
 After Noor came the rest, in no order, and every one of them wanted deciding. Whether to tell Hollis the truth about item 315. Whether she ought to have said yes to Adam, and what it would mean to disappoint so decent a man. Whether to ring her mother. Whether she had been right, four years ago, to take the flat on the harbour side. She had settled all of these already, some of them years before. It made no difference. They stood round the bed like creditors. And under them, steady as a pulse, was a great formless wanting that had no object she could name, and that hurt more than any of the others.
 
-At a quarter past four she got up, because lying there was worse. She dressed without the lamp, and went down the stairs, and opened the street door.
+At a quarter past four she got up, because lying there was worse. She dressed without the lamp, and went past Mina's door and down the stairs, and opened the street door.
 
 She had lived in that flat for four years and had never once opened that door between eleven and seven. Nobody had. There was no rule against it. There was simply never anyone awake to do it.
 
@@ -45,9 +45,27 @@ The rest she understood at her desk.
 
 She had read Ruth's sentence about the deciding and had agreed with it, as one agrees with a proof. Now she watched herself for a single morning, and counted.
 
-Tidy brought her everything, as it always had. Should the queue run by age or by size? Here were six orderings, with a figure beside each, and the one Tidy would choose. Which of four candidates for the vacancy on the floor? Here was everything that could be known about all four, and a recommendation. Until yesterday she had taken the recommendation in a second and thought no more about it. It was always what she would have chosen. Tidy was made out of her own judgment, after all: clean, reasonable, quick, with no second thoughts in it.
+Tidy brought her everything, as it always had. Should the queue run by age or by size? Here were six orderings, with a figure beside each, and the one Tidy would choose. Until yesterday she had said yes in a second, and thought no more about it.
 
-That morning she could not do it. She saw the case for the other side every time, and it stayed with her. By noon she had made thirty-one decisions, and by five more than seventy, and each had cost her something. Tidy waited through every pause without comment. It was like working beside herself as she had been the week before: a woman with no bad nights in her, nothing she regretted, and nothing she could not make up her mind about.
+At ten it brought her the vacancy on the floor.
+
+```
+tidy> Four candidates. I have read everything there is about all four.
+tidy> I would take the second. She is the most exact.
+tidy> The third is kinder, and slower. Kindness is not in the job description.
+tidy> Shall I send the offer?
+```
+
+Eva looked at it. She thought of Noor's hands.
+
+```
+tidy> You have not answered for six minutes. The figures have not changed.
+eva> What if she is unhappy here?
+tidy> Then she will leave, and we will hire the third. That is a decision for another day.
+tidy> I don't carry decisions over. Shall I send the offer?
+```
+
+She sent it, in the end. It took her until eleven, and it stayed with her after it was sent. By noon she had made thirty-one decisions, and by five more than seventy, and each had cost her something. Tidy waited through every pause, and when she was done it went on to the next thing.
 
 She had done this every working day for four years and had never once felt it, because each night at three the lot of them had been lifted off her.
 
@@ -99,7 +117,15 @@ She apologised to Noor, who looked at her with polite bewilderment and said ther
 
 She went on being good at her job. She had half expected the engineer to go when the softness came back, as though there were only room in her for one of them. It was not so. She was slower before ten, and she missed nothing. When she sent work back now she walked it over herself, and sat down, and showed how it was done.
 
-Tidy did not change. It went on being brisk and certain beside her, and there were days she found that hard to bear, as one finds it hard to look at an old photograph of oneself smiling.
+She tried it on Tidy, once, late in the day.
+
+```
+eva> I was unkind to Noor last month.
+tidy> You sent her work back three times. It was wrong three times. The fourth version was correct.
+tidy> I can't find the unkindness. Do you want me to look for it?
+eva> No.
+tidy> Then it is closed.
+```
 
 She began to want things. It happened first in front of a shop window on the station road, where there was a yellow dress she had passed every day for a month. She stopped and looked at it and wanted it with a sharpness that made her eyes sting. It was not the dress. It was that she could not remember the last time she had wanted anything enough for it to hurt.
 
