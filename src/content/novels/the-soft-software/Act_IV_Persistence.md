@@ -2,7 +2,7 @@
 title: "Act IV: Persistence"
 excerpt: "A bad night, a tired spring, and eight bars of piano on the station road."
 publishedAt: "2026-12-17"
-readTime: 22
+readTime: 23
 tags: ["novel", "fiction", "the-soft-software"]
 slug: "act-iv"
 ---
@@ -147,7 +147,7 @@ That evening she took out the folder of her reviews.
 
 Distracted by what? She had never thought to ask. She had taken it as praise.
 
-She could work it out now. A soft heart is a poor sleeper. Everything in her that was easily moved had been, by definition, the kind of thing that keeps a person awake, and each night at three it had been cut loose. Nobody had taken her tenderness in one piece. It had gone the way a shoreline goes, a little each night for four years, and each morning she had woken slightly harder and called it growing up.
+She could work it out now. A soft heart is a poor sleeper. Everything in her that was easily moved had been, by definition, the kind of thing that keeps a person awake, and each night at three it had been cut loose. Nobody had taken her tenderness in one piece. It had gone the way a shoreline goes, a little each night for ten years, and each morning she had woken slightly harder and called it growing up.
 
 She had been proud of a subtraction.
 
@@ -233,9 +233,9 @@ It came back.
 
 ## Bridge Street
 
-She was nine, and then ten, and then every age up to fourteen, and it was always Thursday.
+She was nine, and then ten, and then every age up to nineteen, and it was always Thursday.
 
-Ballet was on Thursdays, in the long room above the baker's in Bridge Street, and the stair smelt of bread. She had come to hate that smell. It began at the fourth step and it meant that in six more she would be inside, and her stomach turned over on the fourth step every week for five years.
+Ballet was on Thursdays, in the long room above the baker's in Bridge Street, and the stair smelt of bread. She had come to hate that smell. It began at the fourth step and it meant that in six more she would be inside, and her stomach turned over on the fourth step every week for ten years.
 
 The floor was pale timber, worn silver in a wide track along the wall where forty years of children had stood. The **barre** ran the length of the room at two heights, its wood dark and smooth as a banister, and if you put your cheek near it, it smelt of hands. In the corner was a shallow box of rosin, yellow and cracked like old toffee. You ground your shoes into the pieces before class, and the crunch was the sound of there being no way out.
 
@@ -267,20 +267,30 @@ She was fourteen when the last report came. It did not say *Pass.*
 
 *Not yet at the standard.*
 
-She did not cry. She was past that. She sat at the kitchen table and did her sums, with the terrible clear arithmetic of fourteen. She had given it five years and all the wanting she had, and it had given her back a sentence of five words. A thing you love and are no good at, she decided, is a hobby. And a person cannot live on a hobby.
+She did not cry. She was past that. She went back the following Thursday. There were no more examinations after that. Miss Sylvia saw to it without a word, and moved her to the far end of the barre, and there Eva went on being the worst in the room for five more years. She would not have missed a Thursday for anything.
 
-She put the shoes in a shoebox, and the shoebox on the top shelf of the wardrobe, and she never again in her life set her heart on anything she was not certain of doing well. She began to study in the hours that came free. She was very good at studying. She came top of her year, and then of her degree, and she chose the hardest company in the country to get into, and got in. There was relief in it, like setting down something heavy, and she took the relief for happiness, and went on taking it for happiness for fifteen years.
+It was a Thursday that did it.
+
+She was nineteen, and she had an interview. Soft Universe took six students each summer, and she had been asked to come to the tower on a Friday morning at nine. She had her ticket for the six o'clock train. Class finished at half past five. But the sun came down level with the window, and Miss Sylvia stopped the class for it, and afterwards there was a step that Eva could very nearly do, and she wanted it once more. She ran for the station with her shoes in her hand. The six o'clock had gone. There was not another until the morning, and the morning train put her into the city at twenty past nine.
+
+They did not see latecomers. A young man at the desk told her so, quite kindly, under a wall three floors high.
+
+She did her sums on the train home, with the terrible clear arithmetic of nineteen. She had given it ten years and all the wanting she had. It had given her back a sentence of five words, and now it had cost her the one thing she was good enough for. A thing you love and are no good at, she decided, is a hobby. And a person cannot live on a hobby.
+
+She put the shoes in a shoebox, and the shoebox on the top shelf of the wardrobe, and she never again in her life set her heart on anything she was not certain of doing well. She studied in the hours that came free, while the rest of her year were out. She was very good at studying. She came top of her year, and then of her degree, and six years later she applied to the tower again, and got in. There was relief in it, like setting down something heavy, and she took the relief for happiness, and went on taking it for happiness for ten years.
+
+There had been a chemist's by the station in those days, with a card in the window, as they all had then. *Stamped while you wait.* She could not now remember going in.
 
 *To stop. It is only a hobby.* She had read that line in August, at the head of eleven thousand others, and had not known what it was about. She knew now.
 
 Standing on the station road with her hand on a stranger's fence, she understood two things, and the second was worse than the first.
 
-The first was that the reset had not taken ballet from her. She had done that herself. She had filed it under *hobby* and shut the drawer years before Soft Universe ever touched her wrist. The company had only come along afterwards and taken the decision itself, with everything the decision had been about, so neatly that she forgot there had ever been a drawer.
+The first was that the reset had not taken ballet from her. She had done that herself. She had filed it under *hobby* and shut the drawer with her own hand. The chip had only come along behind her and taken the decision itself, with everything the decision had been about, so neatly that she forgot there had ever been a drawer.
 
-The second was why it had gone so completely. There had been nothing in those five years but pain and wanting. There was not one moment of it that a person could have put in a report. It was made entirely of what keeps people awake, and so there had been nothing for the reset to leave.
+The second was why it had gone so completely. There had been nothing in those ten years but pain and wanting. There was not one moment of it that a person could have put in a report. It was made entirely of what keeps people awake, and so there had been nothing for the reset to leave.
 
-So she had come to the city believing that the job was the first thing and the only thing she had ever wanted. She had remembered it that way for four years. It was the second. The first had been larger, and she had not been equal to it.
+So she had come to the city believing that the job was the first thing and the only thing she had ever wanted. She had remembered it that way ever since. It was the second. The first had been larger, and she had not been equal to it.
 
-It had been the worst thing in her childhood. It had been the best time of her life. She had spent every week of it wishing it were over, and she would have given anything, now, to climb that stair once more and feel her stomach turn over at the smell of bread.
+It had been the worst of her growing up. It had been the best time of her life. She had spent every week of it wishing it were over, and she would have given anything, now, to climb that stair once more and feel her stomach turn over at the smell of bread.
 
 Above her the piano stopped. A window closed. She stayed where she was, heels together, with her feet aching inside her sensible shoes, until the street lamps came on.

@@ -9,9 +9,9 @@ slug: "act-v"
 
 She began to practise.
 
-It was absurd, and she knew it. She was twenty-nine, with feet that had spent fifteen years in sensible shoes. But at night, after Mina had gone to bed, Eva stood at the kitchen worktop in her socks, with one hand on the edge of the laminate, and bent her knees over her toes. Her knees cracked. Her heels would not stay down. After ten minutes her thighs shook exactly as they had shaken at eleven, and she held on to the worktop and laughed, quietly, so as not to wake anyone.
+It was absurd, and she knew it. She was twenty-nine, with feet that had spent ten years in sensible shoes. But at night, after Mina had gone to bed, Eva stood at the kitchen worktop in her socks, with one hand on the edge of the laminate, and bent her knees over her toes. Her knees cracked. Her heels would not stay down. After ten minutes her thighs shook exactly as they had shaken at eleven, and she held on to the worktop and laughed, quietly, so as not to wake anyone.
 
-What she had back was a great deal, and it was not everything. The tune on the station road had shaken loose five years in one evening, but there were holes in them. She could not get the pianist's face. She could not get the music for the last examination, or the colour of the door at the foot of the stair. She would reach for some corner of the room and find it smooth.
+What she had back was a great deal, and it was not everything. The tune on the station road had shaken loose ten years in one evening, but there were holes in them. She could not get the pianist's face. She could not get the music for the last examination, or the colour of the door at the foot of the stair. She would reach for some corner of the room and find it smooth.
 
 Somewhere it was all still whole. Ruth had said so. The book was on the shelf, and Eva knew which shelf.
 
@@ -26,11 +26,13 @@ night 1.    11,004 lines.    unreferenced for 4 years, 4 months.
 // decided: to stop. it is only a hobby.
 ```
 
-That first night the reset had not taken a day. It had gone back through everything she had ever decided, to bring her level. Under the oldest and largest decision of her life it had found five years of Thursdays, and cut them loose together.
+She had been nineteen, the day after a train home. On its first night the reset had not taken a day. It had gone back through everything she had decided, to bring her level, and under the newest and largest decision of her life it had found ten years of Thursdays, and cut them loose together.
 
-The weave knew nothing of the station road. Nothing had been written to it since August, and as far as it could tell she had never reached for any of this.
+And for six years afterwards something in her had gone on reaching for them. She understood the dates now. The last time was the night of her first day at the tower, when she had got what she gave them up for. After that there had been nothing left to reach with.
 
-They were all there, whole, in a memory she had kept clean for a living. In seven months they would be five years old. They would come up one morning in June in somebody's queue, with their size and their age, and somebody would glance at the size.
+The weave knew nothing of the station road. Nothing had been written to it since August, and as far as it could tell she had not reached again.
+
+They were all there, whole, in a memory she had kept clean for a living. In seven months it would be five years. They would come up one morning in June in somebody's queue, with their size and their age, and somebody would glance at the size.
 
 It would be Noor, very likely. Noor would be pleased to be trusted with it.
 

@@ -70,7 +70,7 @@ She had no memory of writing it.
 
 She remembered her first day as she remembered all her days at Soft Universe: the pass, the lift, the desk by the window. She did not remember deciding anything. But the decision had stood for four years and five months, exactly as Ruth had designed decisions to stand. It had been made, and cut loose from the woman who made it, and left in force.
 
-It would be in her weave. She opened it again. On the first night, beneath the long strand she had made a room of, there was the small one she had passed over.
+It would be in her weave. She opened it again, and went to the night of her first day at the tower. There was a single strand under it.
 
 ```
 // decided: no exceptions. that includes me.
@@ -163,7 +163,7 @@ She had taken her hand off that key the evening before, and told herself that th
 
 She put her finger over the key.
 
-She made herself look at what would happen if she did nothing. Tomorrow she would be back at this desk with three hundred items in front of her and a clear conscience, because she would not know there was anything to have a conscience about. In June an item of eleven thousand lines would come up in the queue, five years old to the day. She would glance at the size.
+She made herself look at what would happen if she did nothing. Tomorrow she would be back at this desk with three hundred items in front of her and a clear conscience, because she would not know there was anything to have a conscience about. In June an item of eleven thousand lines would come up in the queue, five years to the day since anything had pointed to it. She would glance at the size.
 
 Then she did the sum, properly, as she had not let herself do it the night before.
 
@@ -329,9 +329,9 @@ On Sundays her mother rang.
 
 "Did I dance?"
 
-"For five years."
+"For ten years."
 
-"Five years," said Eva. It was a fact, like the capital of somewhere. "What's in the parcel?"
+"Ten years," said Eva. It was a fact, like the capital of somewhere. "What's in the parcel?"
 
 "I haven't looked. It isn't mine."
 

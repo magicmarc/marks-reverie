@@ -2,7 +2,7 @@
 title: "Act III: Legacy"
 excerpt: "Eva reads slowly, learns who wrote the margins, and has until eleven o'clock to do something about it."
 publishedAt: "2026-12-17"
-readTime: 22
+readTime: 23
 tags: ["novel", "fiction", "the-soft-software"]
 slug: "act-iii"
 ---
@@ -334,9 +334,9 @@ Eva had never in her life deleted a thing she thought anybody wanted.
 
 Eva had the access to any agent's memory; she had always had it, as a caretaker has the keys. That evening she typed a number she had typed a thousand times on forms, and for the first time in her life she looked at one. It was her own. She could not see that anyone else's was her business.
 
-Her agent's memory, the fourth floor would have called it. A weave, it turned out, was a list of nights. There were more than fifteen hundred of them. Each night had its dream, set down as a close and regular pattern that she could not read, like the back of a piece of cloth. Under the dream hung the strands that had been cut in the making of it, each with its size, its age, and its one grey line.
+Her agent's memory, the fourth floor would have called it. A weave, it turned out, was a list of nights. There were more than three and a half thousand of them. Each night had its dream, set down as a close and regular pattern that she could not read, like the back of a piece of cloth. Under the dream hung the strands that had been cut in the making of it, each with its size, its age, and its one grey line.
 
-She sat and looked at it. Fifteen hundred dreams she had never known she had, every one of them woven for her. Fifteen hundred days put into a different order while she slept. And she had kept the thing that did it in good repair with her own hands.
+She sat and looked at it. Three and a half thousand dreams she had never known she had, every one of them woven for her. Ten years of days put into a different order while she slept. And she had kept the thing that did it in good repair with her own hands.
 
 Most nights were small.
 
@@ -360,9 +360,11 @@ So that was the notebook, and the excitable friend.
 
 *She will choose the same thing again tomorrow, for the same reasons.* For once it had worked in her favour.
 
-She scrolled back to the top.
+She scrolled back to the top. It took some time.
 
-The first night was different from all the others. Where the rest ran to a line, the first ran on and on down the screen, the largest thing in the weave, as though somebody had emptied a house into it.
+The first night was nearly ten years ago. She had been nineteen. She had not known it was as long as that. She had only ever remembered being stamped early, before the rest of her year.
+
+That night was different from all the others. Where the rest ran to a line, the first ran on and on down the screen, the largest thing in the weave, as though somebody had emptied a house into it.
 
 ```
 night 1.    11,004 lines.    unreferenced for 4 years, 2 months.
@@ -371,11 +373,13 @@ night 1.    11,004 lines.    unreferenced for 4 years, 2 months.
 
 She read it several times.
 
-To stop what? She had no hobbies. She had a rule about hobbies. She went through herself again, more carefully than before, and there was nothing: no gap, no ache, no sense of a room she had left. Eleven thousand lines of it had been cut from her on her first night with the chip, and she could not have said what it was about. There was no reading a strand. It was not written in anything.
+To stop what? She had no hobbies. She had a rule about hobbies. She went through herself again, more carefully than before, and there was nothing: no gap, no ache, no sense of a room she had left. Eleven thousand lines of it had been cut from her at nineteen, on her first night with the chip, and she could not have said what it was about. There was no reading a strand. It was not written in anything.
 
-There was a small strand beneath it on that first night, which she passed over.
+The age puzzled her, and she looked at it more closely. A strand cut ten years ago ought to have been swept up long since. This one had not lain quiet. Something in her had gone on pointing to it, on and off, for years after it was cut, a little more faintly each time, and each time the reset had cut it again. The last time was four years and two months ago. She knew the date. It was the night of her first day at the tower.
 
-She did the arithmetic, because it was there to be done. In ten months those eleven thousand lines would be five years old. They would come up one morning in June in somebody's queue, with their size and their age, and somebody would glance at the size.
+After that, nothing.
+
+She did the arithmetic, because it was there to be done. In ten months it would be five years since anything had pointed to those eleven thousand lines. They would come up one morning in June in somebody's queue, with their size and their age, and somebody would glance at the size.
 
 ---
 

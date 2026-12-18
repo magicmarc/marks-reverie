@@ -45,7 +45,7 @@ It was smaller than a grain of rice. It went in under the skin of the left wrist
 
 It worked. Within three years there was hardly a wrist in the city without the stamp on it. The towers went dark at eleven. The chemists shut for the night. People stopped shouting in traffic. The markets steadied, and stayed steady. Hospitals closed whole wings. Other cities sent for the chip, and then other countries, and wherever it went the same thing followed. Her mother's generation had a phrase for it, which they used without irony. They said that the world had calmed down.
 
-Eva had done without one until she was twenty-five. Inland, where she grew up, a good many people still did, her mother among them. She had hers stamped in on the morning she started at the tower, as every newcomer did. The work was known to be hard. You wanted your rest for it, and a clear head at half past eight. Once in, the chip stayed.
+Inland, where Eva grew up, a good many people still did without, her mother among them, and the young ones mostly waited until they had a job to be rested for. Eva had not waited. She could not have said now exactly when she was stamped. She remembered only that it was before anyone else in her year, and why: she had wanted a clear head, and to get on, while the others were still playing. Once in, the chip stayed.
 
 In the lobby of the tower, a wall three floors high showed a single line, renewed each dawn. *Last night the city slept for 8 hours and 6 minutes.* Beneath it, in letters small enough to seem modest, was the only thing the company had ever said in public about its work. *The soft software gives you a good night's sleep.*
 
