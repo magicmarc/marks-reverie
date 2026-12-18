@@ -39,13 +39,13 @@ Then everyone grew tired, and nobody could say why. It was not the tiredness of 
 
 There had been a great many explanations at the time, her mother said, and not one of them had helped anybody sleep.
 
-Then there was the band.
+Then there was the chip.
 
-It was finer than a hair. It went in beneath the skin of the left wrist in less time than it takes to have a tooth looked at, and left a pale line there like an old scar. Soft Universe gave it away, to anyone who asked. You lay down at eleven and the day slid from you like a coat from the shoulders, and you woke at seven with the light on the ceiling and nothing on your mind. People said they no longer dreamt. They said it the way they said they no longer smoked.
+It was smaller than a grain of rice. It went in under the skin of the left wrist with a thing like a rubber stamp: one press, as a passport is stamped at a desk, and it was done. It left a small pale square there, no bigger than a child's fingernail. Soft Universe gave it away, to anyone who asked. You lay down at eleven and the day slid from you like a coat from the shoulders, and you woke at seven with the light on the ceiling and nothing on your mind. People said they no longer dreamt. They said it the way they said they no longer smoked.
 
-It worked. Within three years there was hardly a wrist in the city without the pale line on it. The towers went dark at eleven. The chemists shut for the night. People stopped shouting in traffic. The markets steadied, and stayed steady. Hospitals closed whole wings. Other cities sent for the band, and then other countries, and wherever it went the same thing followed. Her mother's generation had a phrase for it, which they used without irony. They said that the world had calmed down.
+It worked. Within three years there was hardly a wrist in the city without the stamp on it. The towers went dark at eleven. The chemists shut for the night. People stopped shouting in traffic. The markets steadied, and stayed steady. Hospitals closed whole wings. Other cities sent for the chip, and then other countries, and wherever it went the same thing followed. Her mother's generation had a phrase for it, which they used without irony. They said that the world had calmed down.
 
-Eva had done without one until she was twenty-five. Inland, where she grew up, a good many people still did, her mother among them. She had hers put in on the morning she started at the tower, as every newcomer did. The work was known to be hard. You wanted your rest for it, and a clear head at half past eight. Once in, the band stayed.
+Eva had done without one until she was twenty-five. Inland, where she grew up, a good many people still did, her mother among them. She had hers stamped in on the morning she started at the tower, as every newcomer did. The work was known to be hard. You wanted your rest for it, and a clear head at half past eight. Once in, the chip stayed.
 
 In the lobby of the tower, a wall three floors high showed a single line, renewed each dawn. *Last night the city slept for 8 hours and 6 minutes.* Beneath it, in letters small enough to seem modest, was the only thing the company had ever said in public about its work. *The soft software gives you a good night's sleep.*
 
@@ -57,7 +57,7 @@ Every morning Eva stood in front of that wall for a few seconds with her coffee.
 
 Inside the tower they knew a little more. It was given to every new engineer in the first week, in a room on the second floor with a jug of water on the table, and it took about ten minutes.
 
-The band listened. A brain makes waves all day and all night, small and regular, like the surface of a harbour. A tired mind makes one kind and a sleeping mind another. The soft software in the band learnt its wearer's waves, and at eleven it began, very gently, to give them back a little slower than they came. The mind followed it down, as a child's breathing follows its mother's. The pattern it played was called a sequence. No two people had the same one. What settled one wearer would have kept another awake till morning, and finding the right sequence for each of five million people was the whole art of the company.
+The chip listened. A brain makes waves all day and all night, small and regular, like the surface of a harbour. A tired mind makes one kind and a sleeping mind another. The soft software in the chip learnt its wearer's waves, and at eleven it began, very gently, to give them back a little slower than they came. The mind followed it down, as a child's breathing follows its mother's. The pattern it played was called a sequence. No two people had the same one. What settled one wearer would have kept another awake till morning, and finding the right sequence for each of five million people was the whole art of the company.
 
 "So it's a lullaby," said **Noor**. She was the newest junior on the fourth floor, and she had asked Eva to go over it again.
 
@@ -75,11 +75,11 @@ It was the answer she had been given herself, in the same room, four years befor
 
 Eva knew a little more than that, because she had taken the trouble.
 
-A sequence did not stay right. People aged. They moved house, they had a child, they lost a parent, and their waves changed with them. So the thing in the band could not be a tune, played the same each night. It had to learn. It was an agent. It studied one wearer, night after night, and kept what it found, and adjusted. There were five million of them in the city, no two alike, and each held a long memory of one person's nights.
+A sequence did not stay right. People aged. They moved house, they had a child, they lost a parent, and their waves changed with them. So the thing in the chip could not be a tune, played the same each night. It had to learn. It was an agent. It studied one wearer, night after night, and kept what it found, and adjusted. There were five million of them in the city, no two alike, and each held a long memory of one person's nights.
 
 She had worked this out in her first month. It had not surprised her, since she spent her days with an agent of her own.
 
-Everybody did. Nobody wrote code any more, and nobody read it. Every engineer worked through an agent, a far larger thing than the kind in a band, which did the reading and the writing and the looking-through at a speed no person could follow, and then came back with a result and a key to press. An agent arrived able to do almost anything, and knowing nothing at all about how you liked it done. That part was left to you. You told it, in plain words, on pages called skills, and it consulted them before it did anything. Most people left their agent much as it came, and put up with it, as one puts up with a hired car.
+Everybody did. Nobody wrote code any more, and nobody read it. Every engineer worked through an agent, a far larger thing than the kind in a chip, which did the reading and the writing and the looking-through at a speed no person could follow, and then came back with a result and a key to press. An agent arrived able to do almost anything, and knowing nothing at all about how you liked it done. That part was left to you. You told it, in plain words, on pages called skills, and it consulted them before it did anything. Most people left their agent much as it came, and put up with it, as one puts up with a hired car.
 
 Eva had built hers. She had named it **Tidy** in her first week, and then she had spent the better part of a year teaching it how she liked things done. It did the dull part first. It checked twice. It never guessed; where it was not certain, it said so and stopped. It showed her one thing at a time, since she disliked a crowded desk, and of each thing only what she needed in order to decide: the size, the age, and nothing else. It was brief and it was civil, and it wasted nobody's time.
 
@@ -118,7 +118,7 @@ That a human being should press it was her own rule too. She had written it in h
 
 By five o'clock the queue was empty and the agents were three hundred items lighter. She rode the train home with the plain contentment of someone who has cleant a very large house.
 
-She had never opened an item. Nobody did. There was a second key for it, beside the first, and in four years she had not once had cause to use it. Nor had she ever read a line of what ran in the bands. Tidy read for her, and she had made Tidy herself, page by page. To go behind it would have been like checking a sum with the same hand that did it. You did not read dead code. It was what was left when a thing was finished with. It was done.
+She had never opened an item. Nobody did. There was a second key for it, beside the first, and in four years she had not once had cause to use it. Nor had she ever read a line of what ran in the chips. Tidy read for her, and she had made Tidy herself, page by page. To go behind it would have been like checking a sum with the same hand that did it. You did not read dead code. It was what was left when a thing was finished with. It was done.
 
 All the same, she looked at the size of each one before she let it go. She could not have said why. It seemed only polite.
 

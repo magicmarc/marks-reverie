@@ -154,7 +154,7 @@ He smiled. "Haven't the faintest."
 
 He laughed, pleasantly, as though she had made a joke.
 
-"And the band?" said Eva. "What do you suppose it does all night?"
+"And the chip?" said Eva. "What do you suppose it does all night?"
 
 "Plays you your sequence." He looked amused. "They tell you in the first week. You were there."
 

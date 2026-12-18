@@ -121,7 +121,7 @@ Her design went the other way. Leave people everything they knew. Take from them
 
 It was simple to describe, and it took her fourteen months to build. She did it through dreams. A sleeper has always gone back over her day in the night and put it into some sort of order. Ruth's software took over the ordering. Each night it wove the sleeper a dream out of her own day, from end to end, as one retraces one's steps through a house, and in the dream it found each decision she had made. It left the decision standing: the school was still chosen, the letter was still sent. What it cut was the thread that tied the choice to the chooser. Then it wove the rest together again, so that no gap showed. She would wake with the thing done, and no memory of the weighing, and no memory of the dream.
 
-The weaving was done at the wrist, by a small agent in the band, one to each sleeper. For that, it had to know its sleeper very well. A working copy of every one of them was kept in the building, thread for thread, and Ruth wrote the program that kept them. She called a copy a weave. Each night at three the agents wove, and the weaves were brought into step with them. Ruth named the job herself. She was not a fanciful woman. She called it `reset`.
+The weaving was done at the wrist, by a small agent in the chip, one to each sleeper. For that, it had to know its sleeper very well. A working copy of every one of them was kept in the building, thread for thread, and Ruth wrote the program that kept them. She called a copy a weave. Each night at three the agents wove, and the weaves were brought into step with them. Ruth named the job herself. She was not a fanciful woman. She called it `reset`.
 
 She tried it first on herself. There was a short list in the program of people the reset passed over, for testing, and for fourteen months her own number had been the only one on it. On a Sunday in August she took her number off, and lay down at eleven.
 
@@ -141,7 +141,7 @@ The method was the most valuable thing the company would ever own, and they wrap
 
 The company decided on nine words. *The soft software gives you a good night's sleep.* They were true. Ruth signed. She had no objection at the time. She was not a talker, and she had nobody to tell.
 
-For its own engineers the company decided on a little more: ten minutes on waves and sequences, to be given to every newcomer in the first week. That was true as well, as far as it went. The band did listen. Ruth wrote the first version of the talk herself, and thought it rather good.
+For its own engineers the company decided on a little more: ten minutes on waves and sequences, to be given to every newcomer in the first week. That was true as well, as far as it went. The chip did listen. Ruth wrote the first version of the talk herself, and thought it rather good.
 
 The public had an agreement of its own. It ran to forty pages. People's assistants read it for them, and accepted.
 
@@ -149,7 +149,7 @@ The public had an agreement of its own. It ran to forty pages. People's assistan
 
 ## Fifteen Years
 
-Within three years the city slept. Within ten the company had the tallest building on the harbour. Ruth was given a title and an office on a high floor, and went on working at her old desk. She wore the band like everyone else, and slept like a stone. She did not go to dinner. There was always the work, and now the work was a rested city, and she saw no reason to doubt an hour of it.
+Within three years the city slept. Within ten the company had the tallest building on the harbour. Ruth was given a title and an office on a high floor, and went on working at her old desk. She carried the chip like everyone else, and slept like a stone. She did not go to dinner. There was always the work, and now the work was a rested city, and she saw no reason to doubt an hour of it.
 
 She was fifty-seven when she put her own number back on the list.
 
@@ -371,7 +371,7 @@ night 1.    11,004 lines.    unreferenced for 4 years, 2 months.
 
 She read it several times.
 
-To stop what? She had no hobbies. She had a rule about hobbies. She went through herself again, more carefully than before, and there was nothing: no gap, no ache, no sense of a room she had left. Eleven thousand lines of it had been cut from her on her first night with the band, and she could not have said what it was about. There was no reading a strand. It was not written in anything.
+To stop what? She had no hobbies. She had a rule about hobbies. She went through herself again, more carefully than before, and there was nothing: no gap, no ache, no sense of a room she had left. Eleven thousand lines of it had been cut from her on her first night with the chip, and she could not have said what it was about. There was no reading a strand. It was not written in anything.
 
 There was a small strand beneath it on that first night, which she passed over.
 

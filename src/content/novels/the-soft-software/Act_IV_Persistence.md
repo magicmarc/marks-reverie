@@ -153,7 +153,7 @@ She had been proud of a subtraction.
 
 She was still proud of some of it. That was the difficult part. She did not want to give back the logic, or the nerve, or the wage that came into her own account under her own name. She had earned those. But she saw that she had been taught they could only be had in exchange for the other, and that no one had ever shown her the sum.
 
-On Sunday her mother rang, from the town four hours inland where Eva had grown up. Her mother had never worn a band. She said she had always slept, and that Eva's father used to say she would sleep through the Last Judgment.
+On Sunday her mother rang, from the town four hours inland where Eva had grown up. Her mother had never had the chip. She said she had always slept, and that Eva's father used to say she would sleep through the Last Judgment.
 
 "You sound tired," her mother said.
 

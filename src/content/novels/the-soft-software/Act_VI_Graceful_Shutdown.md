@@ -25,7 +25,7 @@ Her first thought was a professional one. It was a sound catch. An agent's memor
 
 Her second thought was the meaning of *baseline*, and she had to sit down for it.
 
-Tonight the reset would do what it had done on her first night with the band. It would not take a day. It would weave her one long dream, and in it go back through everything she had decided in ninety-four of them, and everything older that had come loose in that time, and cut her level. She went through what she had, as she had once gone through herself like a handbag at a station, and found that there was nothing else in it. Noor's hands. The yellow dress. Her mother saying *good.* The stair that smelt of bread. A lamp on an empty floor, and the plain grey lines of a file, and the voice in them. There was not one hour of the last ninety-four days that she could have put in a report.
+Tonight the reset would do what it had done on her first night with the chip. It would not take a day. It would weave her one long dream, and in it go back through everything she had decided in ninety-four of them, and everything older that had come loose in that time, and cut her level. She went through what she had, as she had once gone through herself like a handbag at a station, and found that there was nothing else in it. Noor's hands. The yellow dress. Her mother saying *good.* The stair that smelt of bread. A lamp on an empty floor, and the plain grey lines of a file, and the voice in them. There was not one hour of the last ninety-four days that she could have put in a report.
 
 ---
 
@@ -109,7 +109,7 @@ tidy> You asked me to look after this, on your first day. I am looking after it.
 
 She rewrote the rule. The system accepted the change and informed her that, in line with her own instructions, no amendment to a skill took effect until after the next reset. *Never change the rules in the middle of a night.* She remembered being pleased with that one.
 
-She looked at her wrist. The band did not come out.
+She looked at the pale square on her wrist. The chip did not come out.
 
 She asked about the list.
 
