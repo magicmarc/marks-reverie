@@ -9,11 +9,11 @@ slug: "act-iv"
 
 She woke at ten to four.
 
-She had not known it was possible. In all her adult life she had never seen that hour from the inside. The room was the colour of ash. A ferry crossed the harbour with its lights doubled in the water, and somewhere below a refrigerator hummed and stopped, and Eva lay looking at the ceiling with her eyes wide open and the whole of the previous day sitting on her chest.
+She had not known it was possible. In all her adult life she had never seen that hour from the inside. The room was the colour of ash. A ferry crossed the harbour with its lights doubled in the water, and somewhere below a fridge hummed and stopped, and Eva lay looking at the ceiling with her eyes wide open and the whole of the previous day sitting on her chest.
 
 It was the junior, first. Her name was Noor. Eva had sent her work back three times, with three courteous notes, and Noor had gone home with her hands unsteady. Eva had known this for a month, as a fact. Now, at ten to four, she knew it as a thing she had done to a person, and she had to decide it all over again. Should she have let the second version through? Should she have walked it across the floor herself? She turned on her side. It turned with her.
 
-After Noor came the rest, in no order, and every one of them wanted deciding. Whether to tell Hollis the truth about item 315. Whether she ought to have said yes to Adam, and what it would mean to disappoint so decent a man. Whether to ring her mother. Whether she had been right, four years ago, to take the flat on the harbour side. She had settled all of these already, some of them years before. It made no difference. They stood round the bed like creditors. And under them, steady as a pulse, was a great formless wanting that had no object she could name, and that hurt more than any of the others.
+After Noor came the rest, in no order, and every one of them wanted deciding. Whether to tell Harris the truth about item 315. Whether she ought to have said yes to Adam, and what it would mean to disappoint so decent a man. Whether to ring her mother. Whether she had been right, four years ago, to take the flat on the harbour side. She had settled all of these already, some of them years before. It made no difference. They stood round the bed like creditors. And under them, steady as a pulse, was a great formless wanting that had no object she could name, and that hurt more than any of the others.
 
 At a quarter past four she got up, because lying there was worse. She dressed without the lamp, and went past Mina's door and down the stairs, and opened the street door.
 
@@ -37,7 +37,7 @@ She walked home with her arms folded across her chest. She got back into bed and
 
 In the morning it was all still there.
 
-That was the discovery, and she made it standing at the bench with the kettle in her hand. She was exhausted. Her eyes felt sanded. And Noor's hands were still unsteady, and the wanting was still under her ribs, and none of it had gone smooth in the night. Yesterday had not been taken away. It lay behind her like a room with the door left open, and she could still feel the weather in it.
+That was the discovery, and she made it standing at the worktop with the kettle in her hand. She was exhausted. Her eyes felt sanded. And Noor's hands were still unsteady, and the wanting was still under her ribs, and none of it had gone smooth in the night. Yesterday had not been taken away. It lay behind her like a room with the door left open, and she could still feel the weather in it.
 
 So Ruth had told the truth. Eva noted it, standing there, as she would have noted any result.
 
@@ -61,7 +61,7 @@ Eva looked at it. She thought of Noor's hands.
 ```
 tidy> You have not answered for six minutes. The figures have not changed.
 eva> What if she is unhappy here?
-tidy> Then she will leave, and we will hire the third. That is a decision for another day.
+tidy> Then she will leave, and we will take on the third. That is a decision for another day.
 tidy> I don't carry decisions over. Shall I send the offer?
 ```
 
@@ -129,9 +129,9 @@ tidy> Then it is closed.
 
 She began to want things. It happened first in front of a shop window on the station road, where there was a yellow dress she had passed every day for a month. She stopped and looked at it and wanted it with a sharpness that made her eyes sting. It was not the dress. It was that she could not remember the last time she had wanted anything enough for it to hurt.
 
-It was spring. She had not been attending. The jacarandas along the station road were in full flower, and the footpath under them was a soft violet ruin that people walked through without looking down. Eva looked down. She stood under one tree so long that a man asked whether she had lost something, and she nearly told him.
+It was spring. She had not been attending. The jacarandas along the station road were in full flower, and the pavement under them was a soft violet ruin that people walked through without looking down. Eva looked down. She stood under one tree so long that a man asked whether she had lost something, and she nearly told him.
 
-Her softness came back, and it came without asking. She cried at a dog tied up outside the chemist, for no reason except that it was watching the door so faithfully. She carried three snails off the path. One morning she took a spider out of the kitchen sink in a paper cup, talking to it, and halfway to the balcony she stopped dead, because she knew with absolute certainty that she had done this before, many times, and had been allowed to keep none of them.
+Her softness came back, and it came without asking. She cried at a dog tied up outside the chemist's, for no reason except that it was watching the door so faithfully. She carried three snails off the path. One morning she took a spider out of the kitchen sink in a paper cup, talking to it, and halfway to the balcony she stopped dead, because she knew with absolute certainty that she had done this before, many times, and had been allowed to keep none of them.
 
 That evening she took out the folder of her reviews.
 
@@ -169,9 +169,9 @@ In that city it was a thing you might say to a doctor. His whole face changed. H
 
 So she said. She had not meant to say so much. She told him about lying awake at four with everything she had ever decided, and about being frightened, more or less continuously, of something she could not name. She told him that she did not know any longer what she was for. It was the most she had ever said to another person at one time, and he listened to all of it without once looking away.
 
-"We'll get it fixed," he said at the end. "First thing tomorrow. Leave it with me."
+"We'll get it seen to," he said at the end. "First thing tomorrow. Leave it with me."
 
-He walked her to the station, closer than usual. At the gate he held her for a long moment against the front of his coat, and she stood with her face in the wool and thought: *here it is, then. This is what Ruth meant.*
+He walked her to the station, closer than usual. At the barrier he held her for a long moment against the front of his coat, and she stood with her face in the wool and thought: *here it is, then. This is what Ruth meant.*
 
 In the morning he was at his desk before her, squared to its edges.
 
@@ -181,7 +181,7 @@ She waited. He turned back to his screen. After a minute he looked up again, ple
 
 He had not forgotten the dinner. He could have told her what they ate. But the rest of it, her fear, and whatever it had cost him to hear, had been lifted off him at three, as lightly as a coat from the shoulders. He had not failed her. He had been relieved of her.
 
-She understood him then, all at once and without bitterness. He was the steadiest person she had ever met because nothing had ever been allowed to stay with him long enough to move him. Nothing could go wrong near Adam; and nothing, for the same reason, could go right. She had leaned on him as one leans on a handrail, and a handrail does not know whose hand it is.
+She understood him then, all at once and without bitterness. He was the steadiest person she had ever met because nothing had ever been allowed to stay with him long enough to move him. Nothing could go wrong near Adam; and nothing, for the same reason, could go right. She had leant on him as one leans on a handrail, and a handrail does not know whose hand it is.
 
 She ended it the week after, as kindly as she knew how. He was hurt. He said, with dignity, that he had thought they were building something, and she believed him. That was a Wednesday.
 
@@ -213,7 +213,7 @@ Her feet stopped.
 
 Then they did something else. Her heels came together. Her toes turned out. Her weight settled, her spine lengthened, and her left hand rose a little from her side and came to rest, very lightly, on the top rail of the fence beside her, with the fingers long and the thumb tucked under.
 
-She stood like that in her work clothes on a public footpath and did not know what she was doing. Her body knew. And with the position came, before any picture, a sensation: a hot, exact pain across the tops of her toes, and a dread in the stomach like the dread of a stair.
+She stood like that in her work clothes on a public pavement and did not know what she was doing. Her body knew. And with the position came, before any picture, a sensation: a hot, exact pain across the tops of her toes, and a dread in the stomach like the dread of a stair.
 
 *And one. And two.*
 
@@ -221,13 +221,13 @@ It came back.
 
 ---
 
-## Fenner Street
+## Bridge Street
 
 She was nine, and then ten, and then every age up to fourteen, and it was always Thursday.
 
-Ballet was on Thursdays, in the long room above the bakery on Fenner Street, and the stair smelled of bread. She had come to hate that smell. It began at the fourth step and it meant that in six more she would be inside, and her stomach turned over on the fourth step every week for five years.
+Ballet was on Thursdays, in the long room above the baker's in Bridge Street, and the stair smelt of bread. She had come to hate that smell. It began at the fourth step and it meant that in six more she would be inside, and her stomach turned over on the fourth step every week for five years.
 
-The floor was pale timber, worn silver in a wide track along the wall where forty years of children had stood. The **barre** ran the length of the room at two heights, its wood dark and smooth as a banister, and if you put your cheek near it, it smelled of hands. In the corner was a shallow box of rosin, yellow and cracked like old toffee. You ground your slippers into the pieces before class, and the crunch was the sound of there being no way out.
+The floor was pale timber, worn silver in a wide track along the wall where forty years of children had stood. The **barre** ran the length of the room at two heights, its wood dark and smooth as a banister, and if you put your cheek near it, it smelt of hands. In the corner was a shallow box of rosin, yellow and cracked like old toffee. You ground your shoes into the pieces before class, and the crunch was the sound of there being no way out.
 
 There were eleven girls. **Lottie**, who was the best of them and kind about it, which made it worse. **Priya**, who could never keep her bun in and danced every class with a ribbon of hair coming down her back. The twins, who did everything half a beat apart, like an echo. A very small girl called **Su-Lin**, who held the end of the barre with both hands, as though it were the rail of a ship.
 
@@ -235,11 +235,11 @@ Eva was not good. She needed that said plainly, now that she had it back, becaus
 
 Her hips would not open. Her feet were the wrong shape, broad where they should have been arched, and when at twelve she went up on pointe they bled. She remembered that with her whole body: the blocked satin toe of the shoe, hard as a fist; peeling her tights away from the plasters afterwards, slowly, in the changing room, with her breath held; the brown stain inside the pink. Her mother dabbed surgical spirit on the raw places at night to harden the skin, and Eva sat on the edge of the bath with a flannel between her teeth.
 
-She worked harder than any of them. She practised at the kitchen bench until her calves shook. It made no difference. Every November an examiner came down from the city, a grey woman with a little brass bell on the table in front of her, and every January a report came in the post. *Pass.* There were four marks, and *Pass* was the lowest that was not failure. She had it three years running. Lottie had *Distinction*, and came over to say that she thought Eva's arms had been lovely.
+She worked harder than any of them. She practised at the kitchen worktop until her calves shook. It made no difference. Every November an examiner came down from the city, a grey woman with a little brass bell on the table in front of her, and every January a report came in the post. *Pass.* There were four marks, and *Pass* was the lowest that was not failure. She had it three years running. Lottie had *Distinction*, and came over to say that she thought Eva's arms had been lovely.
 
-There were weeks when she prayed for rain, for a fever, for the bakery to burn down. She begged, once, in the car, to be allowed to stop, and then could not explain why she was crying, and went back the following Thursday. She wished, more often than she wished anything, that she had never begun.
+There were weeks when she prayed for rain, for a temperature, for the baker's to burn down. She begged, once, in the car, to be allowed to stop, and then could not explain why she was crying, and went back the following Thursday. She wished, more often than she wished anything, that she had never begun.
 
-**Miss Adele** never told her she was good. She was too honest. She was an old woman with grey hair in a knot and a cardigan the colour of porridge, and when a foot was wrong she did not say so. She came and knelt, with her knees cracking, and took the foot in both her hands and turned it the way it ought to go, and looked up and said, "There. Can you feel that? That's you." She wore a wedding ring, and when she counted she tapped it on the barre in time, a small clear *tick* under the piano. *And one. And two. And lift from here, my darlings, not from here.*
+**Miss Sylvia** never told her she was good. She was too honest. She was an old woman with grey hair in a knot and a cardigan the colour of porridge, and when a foot was wrong she did not say so. She came and knelt, with her knees cracking, and took the foot in both her hands and turned it the way it ought to go, and looked up and said, "There. Can you feel that? That's you." She wore a wedding ring, and when she counted she tapped it on the barre in time, a small clear *tick* under the piano. *And one. And two. And lift from here, my darlings, not from here.*
 
 And then there was the window.
 
@@ -247,7 +247,7 @@ The room faced west, with one tall window over the street, and class ran from fo
 
 The shadows were beautiful. That was the thing. A shadow has no feet to bleed and no hips to refuse. On the far wall Eva was as tall and as fine as Lottie, as anyone, and when she lifted her arm the shadow lifted its arm with a grace she herself had never once managed. She used to watch it, shaking with effort, the sweat running into her eyes, and think: *that is what I am going to be.* She thought it with her whole self, in the teeth of every report. She had never wanted anything so much, before or since.
 
-Miss Adele stopped the class for it every time. "Look at that," she would say, as though it had never happened before. "Would you look at that." And they would all turn, and stand in the gold with their feet throbbing, and look.
+Miss Sylvia stopped the class for it every time. "Look at that," she would say, as though it had never happened before. "Would you look at that." And they would all turn, and stand in the gold with their feet throbbing, and look.
 
 ---
 
@@ -271,4 +271,4 @@ So she had come to the city believing that the job was the first thing and the o
 
 It had been the worst thing in her childhood. It had been the best time of her life. She had spent every week of it wishing it were over, and she would have given anything, now, to climb that stair once more and feel her stomach turn over at the smell of bread.
 
-Above her the piano stopped. A window closed. She stayed where she was, heels together, with her feet aching inside her sensible shoes, until the streetlights came on.
+Above her the piano stopped. A window closed. She stayed where she was, heels together, with her feet aching inside her sensible shoes, until the street lamps came on.

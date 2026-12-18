@@ -44,7 +44,7 @@ Eva read the answer through. She could find nothing wrong with it.
 
 That left the fourth, and the fourth she could not get rid of.
 
-Soft Universe did test its people. Everyone knew it and nobody minded; a company that looked after the sleep of a city had a right to know who was looking after it. An old comment in an old file, addressed to the reader, inviting her to go poking at a nightly job that was none of her business: it had exactly the shape of a test. The correct response was to report it to Hollis and press the key.
+Soft Universe did test its people. Everyone knew it and nobody minded; a company that looked after the sleep of a city had a right to know who was looking after it. An old comment in an old file, addressed to the reader, inviting her to go poking at a nightly job that was none of her business: it had exactly the shape of a test. The correct response was to report it to Harris and press the key.
 
 She wrote *report it* in the notebook. Then she turned the page and kept reading, and told herself it was only to gather evidence.
 
@@ -123,7 +123,7 @@ He told her about Forecasting, where he had led the model that could say in Sept
 
 "How does it decide?" asked Eva.
 
-He smiled. "No idea."
+He smiled. "Haven't the faintest."
 
 "You built it."
 
@@ -139,7 +139,7 @@ He laughed, pleasantly, as though she had made a joke.
 
 She thought of telling him about item 315, and the woman in the margins. She found that she did not want to. It was the first thing in her adult life that she had kept back from anyone, and she turned it over under the tablecloth like a coin in a pocket.
 
-He walked her to the station. At the gate he said, "Text me when you're in," and she did, and he answered within the minute: *Good. Sleep well.*
+He walked her to the station. At the barrier he said, "Text me when you're in," and she did, and he answered within the minute: *Good. Sleep well.*
 
 On the train she tried to count the questions he had asked her in three hours. She was good at counting. There were two. *Are you warm enough?* and *You worry a great deal, don't you?* He had not really wanted the answer to either.
 
@@ -153,7 +153,7 @@ In the morning she remembered the rooftop very clearly, the candles and the ferr
 
 She stayed late on the Friday. The floor emptied around her and the lights timed out, row by row, until hers was the only lamp. She had reached a hard section, a tangle of lists that referred to other lists, and she had the notebook open and was drawing arrows, and it was after nine. She was hungry and her eyes hurt.
 
-She had also, that afternoon, drafted the message to Hollis. *I believe item 315 contains a planted integrity test. Reporting as required.* It was sitting in another window, unsent. She meant to send it. She scrolled down.
+She had also, that afternoon, drafted the message to Harris. *I believe item 315 contains a planted integrity test. Reporting as required.* It was sitting in another window, unsent. She meant to send it. She scrolled down.
 
 ```
 // You don't have to fix this tonight.
@@ -170,4 +170,4 @@ The dead woman in the file wanted nothing. She had sat at a desk at nine o'clock
 
 That left a list with nothing on it.
 
-On the Monday she deleted the unsent message to Hollis. Then she cleared her queue by eleven, faster than she had ever cleared it, so as to have the afternoon, and found that she was hurrying.
+On the Monday she deleted the unsent message to Harris. Then she cleared her queue by eleven, faster than she had ever cleared it, so as to have the afternoon, and found that she was hurrying.

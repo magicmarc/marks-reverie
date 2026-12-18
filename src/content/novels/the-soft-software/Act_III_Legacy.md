@@ -17,7 +17,7 @@ tidy> I reviewed it in four seconds. It is safe to remove.
 tidy> I will ask again tomorrow.
 ```
 
-Hollis asked once, mildly, what was keeping it. She told him the module was more tangled than expected. This was true of the module. It was not the reason.
+Harris asked once, mildly, what was keeping it. She told him the module was more tangled than expected. This was true of the module. It was not the reason.
 
 The reason was in the notebook, which by now held more of Ruth's sentences than of Eva's own. She had begun copying them out in her best handwriting, with the date at the head of each page, as though she were keeping the minutes of something.
 
@@ -208,7 +208,7 @@ It was not a gentle voice. It was the voice of a woman who had been hard all her
 
 She went on having dinner with Adam. It became a thing that happened on Thursdays.
 
-He was as he had been on the rooftop. He booked, he ordered, he saw her to the station, and she texted when she was in. He never once made her wait or wonder. In a life built out of small exactitudes, Eva had never known the luxury of someone else being exact on her behalf, and she rested in it gratefully, the way you rest your weight on a bannister on a long stair.
+He was as he had been on the rooftop. He booked, he ordered, he saw her to the station, and she texted when she was in. He never once made her wait or wonder. In a life built out of small exactitudes, Eva had never known the luxury of someone else being exact on her behalf, and she rested in it gratefully, the way you rest your weight on a banister on a long stair.
 
 She reported him to Ruth, in her head, on the train, as one reports a result. *I went. It is going well.*
 
@@ -283,7 +283,7 @@ It should not have been close. She noticed that it was not close, and that it ra
 
 And it was, in the end, an experiment. One line in, one night, one result. Eva had never in her life been able to leave one of those unrun.
 
-On Monday morning, before anyone else was in, she opened item 315. Her hands were cold. She moved the cursor to the line under Ruth's name and typed, one key at a time, the way she had learned to read there.
+On Monday morning, before anyone else was in, she opened item 315. Her hands were cold. She moved the cursor to the line under Ruth's name and typed, one key at a time, the way she had learnt to read there.
 
 ```
 4471  EVA

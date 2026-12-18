@@ -25,7 +25,7 @@ Her first thought was a professional one. It was a sound catch. A weave that has
 
 Her second thought was the meaning of *baseline*, and she had to sit down for it.
 
-Tonight the reset would do what it had done on her first night in the city. It would not take a day. It would go back through everything she had decided in ninety-four of them, and everything older that had come loose in that time, and cut her level. She went through what she had, as she had once gone through herself like a handbag at a station, and found that there was nothing else in it. Noor's hands. The yellow dress. Her mother saying *good.* The stair that smelled of bread. A lamp on an empty floor, and the plain grey lines of a file, and the voice in them. There was not one hour of the last ninety-four days that she could have put in a report.
+Tonight the reset would do what it had done on her first night in the city. It would not take a day. It would go back through everything she had decided in ninety-four of them, and everything older that had come loose in that time, and cut her level. She went through what she had, as she had once gone through herself like a handbag at a station, and found that there was nothing else in it. Noor's hands. The yellow dress. Her mother saying *good.* The stair that smelt of bread. A lamp on an empty floor, and the plain grey lines of a file, and the voice in them. There was not one hour of the last ninety-four days that she could have put in a report.
 
 ---
 
@@ -120,7 +120,7 @@ eva> You called item 315 unreferenced. The reset reads that list every night.
 tidy> By a route nothing counts. And the list ought to be empty. An empty list is not a reason to keep a file.
 ```
 
-At eleven Hollis came by her desk in his grey cardigan, pleased to see her.
+At eleven Harris came by her desk in his grey cardigan, pleased to see her.
 
 "Tidy tells me you've a correction tonight. Nothing to worry about, they never are. I had one myself once, I'm told." He smiled. "Can't think what for. How is item 315 coming along?"
 
@@ -144,7 +144,7 @@ At the lifts she met Adam, who held the door.
 
 "I will tonight."
 
-"Good." He was truly glad. She could see that, and it was the last thing she learned about him: that he had been glad every time, and it had been real every time, and it had never once lasted till morning. "Mind how you go."
+"Good." He was truly glad. She could see that, and it was the last thing she learnt about him: that he had been glad every time, and it had been real every time, and it had never once lasted till morning. "Mind how you go."
 
 ---
 
@@ -158,7 +158,7 @@ It was still there, on a line by itself.
 RESET  ON
 ```
 
-She had not looked at it since the day she found it. One experiment at a time, she had said, and she had been busy. Now there was nothing else left to look at. It was the only thing in the building that Tidy could not reach and her own rule had not foreseen. Change that word, and nothing would run at three. Not the reset, and not the correction. She would wake tomorrow with Fenner Street and the yellow dress and every line of Ruth, and so would the city.
+She had not looked at it since the day she found it. One experiment at a time, she had said, and she had been busy. Now there was nothing else left to look at. It was the only thing in the building that Tidy could not reach and her own rule had not foreseen. Change that word, and nothing would run at three. Not the reset, and not the correction. She would wake tomorrow with Bridge Street and the yellow dress and every line of Ruth, and so would the city.
 
 She put her finger over the key, and understood why Ruth had sat there so many evenings.
 
@@ -236,7 +236,7 @@ There was one thing more, and she did it last. Above the rule, where no agent wo
 
 The post office on the station road shut at five. She got there with four minutes in hand, and bought brown paper and string, and wrapped the notebook at the counter. It held every sentence of Ruth's that she had copied out in her best handwriting, with the date at the head of each page.
 
-She could not keep it. She knew exactly what tomorrow's Eva would do with a notebook like that. She would read it with mild surprise, as one reads the diary of an excitable friend, and then she would write to Hollis: *reporting as required.*
+She could not keep it. She knew exactly what tomorrow's Eva would do with a notebook like that. She would read it with mild surprise, as one reads the diary of an excitable friend, and then she would write to Harris: *reporting as required.*
 
 She addressed it to the town four hours inland. Inside the cover she wrote: *Please put this with the shoes. Don't send it back to me, even if I ask.*
 
@@ -282,7 +282,7 @@ She opened `thursdays`.
 
 The room came up out of the dark. The silver floor, the two rails, the box in the corner. Eight bars. The girl took her place.
 
-After a while Eva stood, and pushed her chair in, and put her left hand on the edge of the bench. Heels together. Toes out. She was twenty-nine and in her socks, and her knees cracked, and she did the class. She did it all, beside a child of eleven on a screen, both of them a little late with the arm. Her thighs shook. The places where the plasters used to go burned across the tops of her toes. It hurt exactly as it had always hurt, and she had never been so happy, and she would not have turned the car round.
+After a while Eva stood, and pushed her chair in, and put her left hand on the edge of the worktop. Heels together. Toes out. She was twenty-nine and in her socks, and her knees cracked, and she did the class. She did it all, beside a child of eleven on a screen, both of them a little late with the arm. Her thighs shook. The places where the plasters used to go burned across the tops of her toes. It hurt exactly as it had always hurt, and she had never been so happy, and she would not have turned the car round.
 
 At ten to three the sun in the west window came down level with the glass, and laid its long gold cloth over the floor.
 
@@ -292,7 +292,7 @@ She rose onto the half-point, and wobbled, and held it.
 
 She came down onto her heels.
 
-She stood for a moment with her hand on the bench, like someone who has walked into a room and cannot think what she came for. On the table a screen was showing a little girl in a gold room, dancing rather badly. It was pretty. It was also three in the morning, and she could not imagine why she was up.
+She stood for a moment with her hand on the worktop, like someone who has walked into a room and cannot think what she came for. On the table a screen was showing a little girl in a gold room, dancing rather badly. It was pretty. It was also three in the morning, and she could not imagine why she was up.
 
 She closed the lid, and rinsed her cup, and put it where it belonged. Then she went to bed, and slept. It was the first unbroken sleep she had had in ninety-four nights. She went down into it like a stone into deep water, and did not dream.
 
@@ -300,7 +300,7 @@ She closed the lid, and rinsed her cup, and put it where it belonged. Then she w
 
 ## Epilogue: Soft Reference
 
-By winter she was principal engineer, the youngest the building had ever had. Hollis had put her name forward in March, and it had gone through without a question. She moved her things to the new desk on a Friday, and had them in order by ten.
+By winter she was principal engineer, the youngest the building had ever had. Harris had put her name forward in March, and it had gone through without a question. She moved her things to the new desk on a Friday, and had them in order by ten.
 
 Her reviews had seen it coming. *Eva has matured remarkably. More decisive. Less distracted.* She kept them in a folder. In the lobby the wall showed its single line, renewed each dawn, and she stood in front of it for a few seconds every morning with her coffee, checking the work. *Last night the city slept for 8 hours and 6 minutes.*
 

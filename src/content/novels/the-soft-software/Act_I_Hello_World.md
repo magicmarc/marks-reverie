@@ -60,7 +60,7 @@ She pressed the key.
 
 That a human being should press it was her own rule too. She had written it in her first month and fought for it on three floors: nothing was to be taken out of the soft software without a person's hand on the key. It was the kind of care she believed in.
 
-By five o'clock the queue was empty and the system was three hundred items lighter. She rode the train home with the plain contentment of someone who has cleaned a very large house.
+By five o'clock the queue was empty and the system was three hundred items lighter. She rode the train home with the plain contentment of someone who has cleant a very large house.
 
 She had never opened an item. Nobody did. There was a second key for it, beside the first, and in four years she had not once had cause to use it. You did not read dead code. It was what was left when a thing was finished with, and it did not trouble the half of her that could not bear to leave anything out. Dead code was not left out. It was done.
 
@@ -128,7 +128,7 @@ There was a second reason she had wanted the job, and it was a rule. She could n
 
 She applied it to most things. Cooking was a hobby. Novels were a hobby. The harbour, the jacarandas along the station road, the question of whether to ring her mother on Sunday: all of it went into a drawer marked *entertainment*, to be opened when the real work was done. The real work was never quite done, and the drawer stayed shut.
 
-The job answered the rule handsomely. It paid better than any bank, into her own account, under her own name. But the rule was not why she was happy there. She was happy because every morning there was something to put straight, and by evening it was straight, and somewhere a stranger slept the better for it. **Hollis**, the director, had taken to sending her whatever he could not afford to have done twice.
+The job answered the rule handsomely. It paid better than any bank, into her own account, under her own name. But the rule was not why she was happy there. She was happy because every morning there was something to put straight, and by evening it was straight, and somewhere a stranger slept the better for it. **Harris**, the director, had taken to sending her whatever he could not afford to have done twice.
 
 Four years of it had changed her, and she was proud of the change. She had been a soft girl, easily moved, the kind who cried at the ends of films and could not walk past a bird on the pavement. She was logical now. She was pragmatic. Her quarterly reviews said so in nearly the same words each time: *Eva has matured remarkably. More decisive. Less distracted.* She kept them in a folder and reread them the way other people look at photographs.
 
@@ -253,4 +253,4 @@ She took the stairs without waiting for the lift. On the train home she held her
 
 Then she slept, as she always did, for eight hours, deeply and without a dream.
 
-In the morning she remembered the comment exactly, word for word, the way she remembered everything to do with her work. What she could not recover was why she had run. She stood at the bench with her tea, turning the evening over, and found it as smooth and cool as a stone from a river. There seemed to have been nothing in it to be afraid of.
+In the morning she remembered the comment exactly, word for word, the way she remembered everything to do with her work. What she could not recover was why she had run. She stood at the worktop with her tea, turning the evening over, and found it as smooth and cool as a stone from a river. There seemed to have been nothing in it to be afraid of.

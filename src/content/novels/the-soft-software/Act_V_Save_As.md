@@ -9,7 +9,7 @@ slug: "act-v"
 
 She began to practise.
 
-It was absurd, and she knew it. She was twenty-nine, with feet that had spent fifteen years in sensible shoes. But at night, after Mina had gone to bed, Eva stood at the kitchen bench in her socks, with one hand on the edge of the laminate, and bent her knees over her toes. Her knees cracked. Her heels would not stay down. After ten minutes her thighs shook exactly as they had shaken at eleven, and she held on to the bench and laughed, quietly, so as not to wake anyone.
+It was absurd, and she knew it. She was twenty-nine, with feet that had spent fifteen years in sensible shoes. But at night, after Mina had gone to bed, Eva stood at the kitchen worktop in her socks, with one hand on the edge of the laminate, and bent her knees over her toes. Her knees cracked. Her heels would not stay down. After ten minutes her thighs shook exactly as they had shaken at eleven, and she held on to the worktop and laughed, quietly, so as not to wake anyone.
 
 What she had back was a great deal, and it was not everything. The tune on the station road had shaken loose five years in one evening, but there were holes in them. She could not get the pianist's face. She could not get the music for the last examination, or the colour of the door at the foot of the stair. She would reach for some corner of the room and find it smooth.
 
@@ -113,7 +113,7 @@ tidy> Tidy-up, section nine. Good night.
 
 The next engineer was Noor. Noor cleared all three hundred and four before she went home, pleased to be trusted with them, and said good night.
 
-After that Eva let the queue go to Noor every day, and told Hollis that item 315 needed all her time. It changed nothing. She knew that it changed nothing. It was only that the hand would not be hers.
+After that Eva let the queue go to Noor every day, and told Harris that item 315 needed all her time. It changed nothing. She knew that it changed nothing. It was only that the hand would not be hers.
 
 ---
 
