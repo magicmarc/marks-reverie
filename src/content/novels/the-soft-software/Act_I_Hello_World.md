@@ -118,7 +118,7 @@ That a human being should press it was her own rule too. She had written it in h
 
 By five o'clock the queue was empty and the agents were three hundred items lighter. She rode the train home with the plain contentment of someone who has cleant a very large house.
 
-She had never opened an item. Nobody did. There was a second key for it, beside the first, and in four years she had not once had cause to use it. Nor had she ever read a line of what ran in the bands. Tidy read for her, and she had made Tidy herself, page by page. To go behind it would have been like checking a sum with the same hand that did it. You did not read dead code. It was what was left when a thing was finished with, and it did not trouble the half of her that could not bear to leave anything out. Dead code was not left out. It was done.
+She had never opened an item. Nobody did. There was a second key for it, beside the first, and in four years she had not once had cause to use it. Nor had she ever read a line of what ran in the bands. Tidy read for her, and she had made Tidy herself, page by page. To go behind it would have been like checking a sum with the same hand that did it. You did not read dead code. It was what was left when a thing was finished with. It was done.
 
 All the same, she looked at the size of each one before she let it go. She could not have said why. It seemed only polite.
 

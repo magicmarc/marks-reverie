@@ -317,7 +317,7 @@ Her reviews had seen it coming. *Eva has matured remarkably. More decisive. Less
 
 She slept very well. Everyone did. She did not dream, so far as she knew, and she could not have said why sleep seemed to her, some mornings, such a particular mercy.
 
-She woke each morning with nothing left over from the day before, and she thought it the cleanest way a person could live. A day was done, and put away, and the next one came up bare, like a desk under a lamp. If anyone had asked her, she would have said that it was better so. She had always wanted things clean.
+She woke each morning with nothing left over from the day before, and she thought it the cleanest way a person could live. A day was done, and put away, and the next one came up clean, like a desk with nothing on it. If anyone had asked her, she would have said that it was better so. She had always wanted things clean.
 
 Adam said good morning to her, and she said it back. She had a clear recollection of several dinners, and of their having stopped, and she thought it had all been nice. He was the kind of man you noticed as you notice a handrail.
 
