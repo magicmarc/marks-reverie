@@ -9,9 +9,7 @@ slug: "act-i"
 
 Eva liked things to be where they belonged.
 
-She liked a drawer that shut properly and a list with every line ticked. She liked the hour at the end of a day when the last thing had been put back and a desk was only a desk again, bare and quiet under the lamp. As a small girl she had arranged her pencils by length, and then, feeling sorry for the shortest one out on the end, had moved it to the middle where it would have company.
-
-She had never grown out of either half of that. She wanted things in order, and she could not bear for anything to be left out.
+She liked a drawer that shut properly and a list with every line ticked. She liked the hour at the end of a day when the last thing had been put back and a desk was only a desk again. As a little girl she had arranged her pencils by length, and then, feeling sorry for the shortest one out on the end, had moved it to the middle where it would have company.
 
 At twenty-nine she kept her days the way she had kept the pencils. She was up at seven and at her desk by half past eight. She wrote a list each morning and finished it. She did the dull part of a job first, and did it properly, and checked her own work twice before anyone else had the chance. None of it felt like effort to her. Discipline was simply what held a day together, as a seam holds a sleeve.
 
