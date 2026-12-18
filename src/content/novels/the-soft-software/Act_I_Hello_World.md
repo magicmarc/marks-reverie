@@ -2,7 +2,7 @@
 title: "Act I: Hello, World"
 excerpt: "Eva is very good at her job. One afternoon she hesitates over something she was about to remove."
 publishedAt: "2026-12-17"
-readTime: 16
+readTime: 17
 tags: ["novel", "fiction", "the-soft-software"]
 slug: "act-i"
 ---
@@ -19,19 +19,37 @@ She was a senior engineer at Soft Universe, and had been there four years. Other
 
 ---
 
-## Tidy
+## The Soft Software
+
+Soft Universe made one thing, and nearly everyone Eva knew was wearing it.
+
+It was a band, finer than a hair, that sat beneath the skin of the left wrist and left a pale line there like an old scar. Eva's had been put in on the morning she joined. Inland, where she grew up, a good many people still did without. In the city nobody did. Once it was in, it did not come out again, and nobody had ever been known to want it out.
+
+In the band ran the soft software. It was an agent, a small and quiet one, one to each wearer, and its whole business was to see that person through the night.
+
+It gave you a good night's sleep. You lay down at eleven and the day slid from you like a coat from the shoulders, and you woke at seven with the light on the ceiling and nothing on your mind. You never felt it working. That was why it was called soft. What the agent did there all night, nobody outside the building could have told you, and very few inside. People said they no longer dreamt. They said it the way they said they no longer smoked.
+
+There were five million bands in this city alone, and the first of them had been running for forty years.
+
+---
+
+## Housekeeping
 
 Eva's job was to keep the agents running.
 
-That was what the soft software came to, so far as anyone on her floor had cause to know: an agent, a small and quiet one, which ran on a band worn at the wrist and saw its wearer through the night. It was the one thing the company made. There were five million of them in this city alone, one to a sleeper, and the first had been running for forty years. Anything that runs for that long leaves things behind. Every night each of them shed a little: routines that nothing called any more, branches that led nowhere, the leavings of work long since finished. Engineers called it dead code. It did no harm at first. But it gathered, as dust gathers, and an agent choked with it grew slow and heavy, and somewhere across the water a stranger slept a little worse.
+Anything that runs for forty years leaves things behind. Every night each of the five million shed a little, and what they shed came back to the building: routines that nothing called any more, branches that led nowhere, the leavings of work long since finished. Engineers called it dead code. It did no harm at first. But it gathered, as dust gathers, and the whole system grew slow and heavy under it, and somewhere across the water a stranger slept a little worse.
 
 Clearing it out fell to Eva's team, on the fourth floor. The floors above called them housekeeping, and did not mean it kindly.
 
 Eva did not mind. Housekeeping was the one part of the company that would be missed by lunchtime if it stopped, and she liked it. It was maintenance, plain and useful: five million small machines to be kept clean. She had never supposed it was anything else.
 
+---
+
+## Tidy
+
 She did not do it by hand. Nobody did anything by hand.
 
-Nobody wrote code any more, and nobody read it. Every engineer had an agent of her own, a working one, a good deal larger than the kind people wore, which did the reading and the writing and the looking-through at a speed no person could follow, and then came back with a result and a key to press. An agent arrived able to do almost anything, and knowing nothing at all about how you liked it done. That part was left to you. You told it, in plain words, on pages called skills, and it consulted them before it did anything. Most people left their agent much as it came, and put up with it, as one puts up with a hired car.
+Nobody wrote code any more, and nobody read it. The agent on a person's wrist did one thing. The agents that engineers worked with were a different and far larger kind, and did everything else: the reading and the writing and the looking-through, at a speed no person could follow. Then they came back with a result and a key to press. A working agent arrived able to do almost anything, and knowing nothing at all about how you liked it done. That part was left to you. You told it, in plain words, on pages called skills, and it consulted them before it did anything. Most people left their agent much as it came, and put up with it, as one puts up with a hired car.
 
 Eva had built hers. She had named it **Tidy** in her first week, and then she had spent the better part of a year teaching it how she liked things done. It did the dull part first. It checked twice. It never guessed; where it was not certain, it said so and stopped. It showed her one thing at a time, since she disliked a crowded desk, and of each thing only what she needed in order to decide: the size, the age, and nothing else. It was brief and it was civil, and it wasted nobody's time.
 
@@ -104,7 +122,7 @@ There had been a great many explanations at the time, her mother said, and not o
 
 Soft Universe had changed it.
 
-It gave the soft software away, to anyone who asked. You wore it in a band, finer than a hair, that sat beneath the skin of the left wrist and left a pale line there like an old scar. What the agent in the band did there all night, nobody outside the building could have told you, and very few inside. You never felt it working. That was why it was called soft. You lay down at eleven and the day slid from you like a coat from the shoulders, and you woke at seven with the light on the ceiling and nothing on your mind. People said they no longer dreamt. They said it the way they said they no longer smoked.
+It gave the soft software away, to anyone who asked. Within three years there was hardly a wrist in the city without the pale line on it. The towers went dark at eleven. The chemists shut for the night.
 
 It began with sleep, and it did not end there. A city that sleeps is a different city. Within a few years the harbour had gone quiet in ways nobody had thought to hope for. People stopped shouting in traffic. The markets steadied, and stayed steady. Hospitals closed whole wings. Other cities sent for the band, and then other countries, and wherever it went the same thing followed. Her mother's generation had a phrase for it, which they used without irony. They said that the world had calmed down.
 

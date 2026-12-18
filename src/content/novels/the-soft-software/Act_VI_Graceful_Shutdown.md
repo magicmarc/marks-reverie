@@ -25,7 +25,7 @@ Her first thought was a professional one. It was a sound catch. A weave that has
 
 Her second thought was the meaning of *baseline*, and she had to sit down for it.
 
-Tonight the reset would do what it had done on her first night in the city. It would not take a day. It would weave her one long dream, and in it go back through everything she had decided in ninety-four of them, and everything older that had come loose in that time, and cut her level. She went through what she had, as she had once gone through herself like a handbag at a station, and found that there was nothing else in it. Noor's hands. The yellow dress. Her mother saying *good.* The stair that smelt of bread. A lamp on an empty floor, and the plain grey lines of a file, and the voice in them. There was not one hour of the last ninety-four days that she could have put in a report.
+Tonight the reset would do what it had done on her first night with the band. It would not take a day. It would weave her one long dream, and in it go back through everything she had decided in ninety-four of them, and everything older that had come loose in that time, and cut her level. She went through what she had, as she had once gone through herself like a handbag at a station, and found that there was nothing else in it. Noor's hands. The yellow dress. Her mother saying *good.* The stair that smelt of bread. A lamp on an empty floor, and the plain grey lines of a file, and the voice in them. There was not one hour of the last ninety-four days that she could have put in a report.
 
 ---
 

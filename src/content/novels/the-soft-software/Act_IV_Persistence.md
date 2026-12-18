@@ -21,7 +21,7 @@ At a quarter past four she got up, because lying there was worse. She dressed wi
 
 She had lived in that flat for four years and had never once opened that door between eleven and seven. Nobody had. There was no rule against it. There was simply never anyone awake to do it.
 
-It was not the street she knew. The lamps burned at a quarter of their strength, since there was nobody to light it for. Every window in every building was black. In a city of five million there was not one voice, and she had not known until then that a voice was what silence was missing. Things moved that she had never seen: a low machine going along the gutter with a hiss, a van with nobody in it stopping at each door in turn. The agents did the city's night work, and they did it in the dark, since they had no need of light.
+It was not the street she knew. The lamps burned at a quarter of their strength, since there was nobody to light it for. Every window in every building was black. In a city of five million there was not one voice, and she had not known until then that a voice was what silence was missing. Things moved that she had never seen: a low machine going along the gutter with a hiss, a van with nobody in it stopping at each door in turn. Working agents did the city's night work, and they did it in the dark, since they had no need of light.
 
 She walked as far as the harbour. The towers stood along the water unlit, with a row of small red lamps at the top of the tallest. The water was black, and went a long way out. Over it there were stars, far more than she had ever been told about, and she found that she did not like them. They were very old, and there were too many to count.
 
