@@ -2,7 +2,7 @@
 title: "Act I: Hello, World"
 excerpt: "Eva is very good at her job. One afternoon she hesitates over something she was about to remove."
 publishedAt: "2026-12-17"
-readTime: 18
+readTime: 19
 tags: ["novel", "fiction", "the-soft-software"]
 slug: "act-i"
 ---
@@ -35,7 +35,7 @@ What the company made was sleep. Anyone in the street would have told you so.
 
 There had been a time, before Eva was born, when nobody slept. Her mother still spoke of it the way people speak of a drought. It had begun, she said, when the machines got clever. Nobody had seen it coming. The machines were going to do the work, and people were going to have their evenings back, and for a year or two it had looked as though they would.
 
-Then everyone grew tired, and nobody could say why. It was not the tiredness of labour. People who had lifted nothing heavier than a cup all day went to bed worn through, and lay there with their eyes open. At three in the morning the towers along the harbour were lit from top to bottom. The chemists stayed open all night. There were quarrels in queues and on trains, and the markets lurched about from week to week like a man who has not been to bed. People spoke of being tired the way they spoke of the weather, without expecting it to change.
+Then everyone grew tired, and nobody could say why. It was not the tiredness of labour. People who had lifted nothing heavier than a cup all day went to bed worn through, and lay there with their eyes open. The children slept, her mother said, as children always have. It was the grown-ups who could not. At three in the morning the towers along the harbour were lit from top to bottom. The chemists stayed open all night. There were quarrels in queues and on trains, and the markets lurched about from week to week like a man who has not been to bed. People spoke of being tired the way they spoke of the weather, without expecting it to change.
 
 There had been a great many explanations at the time, her mother said, and not one of them had helped anybody sleep.
 
@@ -45,7 +45,9 @@ It was smaller than a grain of rice. It went in under the skin of the left wrist
 
 It worked. Within three years there was hardly a wrist in the city without the stamp on it. The towers went dark at eleven. The chemists shut for the night. People stopped shouting in traffic. The markets steadied, and stayed steady. Hospitals closed whole wings. Other cities sent for the chip, and then other countries, and wherever it went the same thing followed. Her mother's generation had a phrase for it, which they used without irony. They said that the world had calmed down.
 
-Inland, where Eva grew up, a good many people still did without, her mother among them, and the young ones mostly waited until they had a job to be rested for. Eva had not waited. Rest, to her, was a discipline like any other. You slept properly so that you could attend properly, and a day was only as good as the night before it. She could not have said now exactly when she was stamped. She remembered only that it was before anyone else in her year, while the others were still sitting up late and calling it fun. Once in, the chip stayed.
+So it was not a thing for children. People mostly had it done when they first went into an office, and found out what the days there were like. Inland, where Eva grew up, a good many still did without altogether, her mother among them.
+
+Eva had not waited. She had never been able to see herself staying inland, in work that began when it began and stopped when the light went, with no chip and nothing to hold a day together. Rest, to her, was a discipline like any other. You slept properly so that you could attend properly, and a day was only as good as the night before it. She could not have said now exactly when she was stamped. She remembered only that it was before anyone else in her year, and that she had liked it at once. She was asleep while the others were still sitting up, and awake an hour before any of them, with the whole morning to herself.
 
 In the lobby of the tower, a wall three floors high showed a single line, renewed each dawn. *Last night the city slept for 8 hours and 6 minutes.* Beneath it, in letters small enough to seem modest, was the only thing the company had ever said in public about its work. *The soft software gives you a good night's sleep.*
 
