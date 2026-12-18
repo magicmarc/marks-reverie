@@ -265,7 +265,7 @@ There was a silence on the line, and then a sound that might have been a laugh.
 
 "Something of mine. Will you keep it for me? Even if I forget I sent it."
 
-Her mother had lived through the Tired Years, and had never worn a band, and was not a stupid woman.
+Her mother had lived through the Tired Years, and had never had the chip, and was not a stupid woman.
 
 "I'll keep it till you come for it," she said. "You sound like yourself, Eva. I'd like that put down somewhere."
 
