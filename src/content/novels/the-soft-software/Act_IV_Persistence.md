@@ -123,7 +123,7 @@ And everything had its weight again. That was the only way she could describe it
 
 She apologised to Noor, who looked at her with polite bewilderment and said there was nothing to forgive, and plainly meant it.
 
-She went on being good at her job. She had half expected the engineer to go when the softness came back, as though there were only room in her for one of them. It was not so. She was slower before ten, and she missed nothing. When she sent work back now she walked it over herself, and sat down, and showed how it was done.
+She went on being good at her job. She had half expected the engineer to go when the softness came back, as though there were only room in her for one of them. It was not so. She was slower before ten, and she missed nothing. When she sent work back now she walked it over herself, and sat down, and stayed until it came right.
 
 She tried it on Tidy, once, late in the day.
 

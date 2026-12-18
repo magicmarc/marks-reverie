@@ -2,7 +2,7 @@
 title: "Act VI: Graceful Shutdown"
 excerpt: "A message from Tidy, a rule in familiar handwriting, and one long Thursday."
 publishedAt: "2026-12-17"
-readTime: 21
+readTime: 22
 tags: ["novel", "fiction", "the-soft-software"]
 slug: "act-vi"
 ---
@@ -382,4 +382,10 @@ Her life was clean, and she liked it clean. The file did not belong anywhere in 
 
 She kept it. It was the only secret she had ever had, and she did not know what it was a secret about.
 
-The following Thursday, when the flat was quiet, she opened it again. The eight bars climbed and came down. The girl wobbled, and went on, and the light crossed the floor. Eva sat in the dark with her hand on the edge of the table and her feet aching, and watched until the gold had gone from the far wall.
+It was Noor who noticed, in the weeks that followed. She had the desk opposite by then, and she was quick.
+
+On Thursdays Eva left at five to the minute, which she had never done. And sometimes, waiting for the lift, she stood with her heels together and her toes turned out, and one hand resting on the rail beside the doors, very lightly, with the fingers long. Once Noor saw her lips move, as though she were counting.
+
+Noor thought it over, and concluded that Eva was probably a little mad. She did not mind in the least. She had observed that the clever ones generally were.
+
+On Thursday evenings, when the flat was quiet, Eva opened the file. The eight bars climbed and came down. The girl wobbled, and went on, and the light crossed the floor. Eva sat in the dark with her hand on the edge of the table and her feet aching, and watched until the gold had gone from the far wall.

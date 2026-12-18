@@ -2,7 +2,7 @@
 title: "The Soft Software"
 excerpt: "The soft software, soft like Eva's heart, gives Eva a good night's sleep."
 publishedAt: "2026-12-17"
-readTime: 105
+readTime: 106
 tags: ["novel", "fiction", "science-fiction", "the-soft-software"]
 slug: "the-soft-software"
 author: "Mark"

@@ -25,7 +25,7 @@ People in the city did not say that they hoped to work at Soft Universe. They sa
 
 Its tower was the tallest on the harbour: a column of pale glass that caught the morning before anything else in the city did. When her mother was a girl the tall buildings on the water had belonged to the banks, and a clever child who meant to get on was pointed at them as a matter of course. Money had been the serious business of the world. It was not now. Health was. The banks were still there. They were the shorter towers, and every spring their brightest people applied to Soft Universe like everybody else.
 
-Eva had set her sights on it at nineteen, in a town four hours inland where nobody knew anyone who worked there. Her teachers had talked about the banks. She had looked at the question as she looked at every question, and concluded that one ought to go where the most important work was being done, and that there was no longer any doubt about where that was. She arrived at twenty-five, and by now a good part of the building ran on instructions she had written.
+Eva had set her sights on it at nineteen, in a town four hours inland where nobody knew anyone who worked there. She arrived at twenty-five, and by now a good part of the building ran on instructions she had written.
 
 ---
 
@@ -35,17 +35,17 @@ What the company made was sleep. Anyone in the street would have told you so.
 
 There had been a time, before Eva was born, when nobody slept. Her mother still spoke of it the way people speak of a drought. It had begun, she said, when the machines got clever. Nobody had seen it coming. The machines were going to do the work, and people were going to have their evenings back, and for a year or two it had looked as though they would.
 
-Then everyone grew tired, and nobody could say why. It was not the tiredness of labour. People who had lifted nothing heavier than a cup all day went to bed worn through, and lay there with their eyes open. At three in the morning the towers along the harbour were lit from top to bottom. The chemists stayed open all night. Tempers went. There were quarrels in queues and on trains, and the markets lurched about from week to week like a man who has not been to bed. People spoke of being tired the way they spoke of the weather, without expecting it to change.
+Then everyone grew tired, and nobody could say why. It was not the tiredness of labour. People who had lifted nothing heavier than a cup all day went to bed worn through, and lay there with their eyes open. At three in the morning the towers along the harbour were lit from top to bottom. The chemists stayed open all night. There were quarrels in queues and on trains, and the markets lurched about from week to week like a man who has not been to bed. People spoke of being tired the way they spoke of the weather, without expecting it to change.
 
 There had been a great many explanations at the time, her mother said, and not one of them had helped anybody sleep.
 
 Then there was the chip.
 
-It was smaller than a grain of rice. It went in under the skin of the left wrist with a thing like a rubber stamp: one press, as a passport is stamped at a desk, and it was done. It left a small pale square there, no bigger than a child's fingernail. Soft Universe gave it away, to anyone who asked. You lay down at eleven and the day slid from you like a coat from the shoulders, and you woke at seven with the light on the ceiling and nothing on your mind. People said they no longer dreamt. They said it the way they said they no longer smoked.
+It was smaller than a grain of rice. It went in under the skin of the left wrist with a thing like a rubber stamp: one press, as a passport is stamped at a desk, and it was done. It left a small pale square there, no bigger than a child's fingernail. Soft Universe gave it away, to anyone who asked. You lay down at eleven and the day slid from you like a coat from the shoulders, and you woke at seven with the light on the ceiling and nothing on your mind.
 
 It worked. Within three years there was hardly a wrist in the city without the stamp on it. The towers went dark at eleven. The chemists shut for the night. People stopped shouting in traffic. The markets steadied, and stayed steady. Hospitals closed whole wings. Other cities sent for the chip, and then other countries, and wherever it went the same thing followed. Her mother's generation had a phrase for it, which they used without irony. They said that the world had calmed down.
 
-Inland, where Eva grew up, a good many people still did without, her mother among them, and the young ones mostly waited until they had a job to be rested for. Eva had not waited. She could not have said now exactly when she was stamped. She remembered only that it was before anyone else in her year, and why: she had wanted a clear head, and to get on, while the others were still playing. Once in, the chip stayed.
+Inland, where Eva grew up, a good many people still did without, her mother among them, and the young ones mostly waited until they had a job to be rested for. Eva had not waited. Rest, to her, was a discipline like any other. You slept properly so that you could attend properly, and a day was only as good as the night before it. She could not have said now exactly when she was stamped. She remembered only that it was before anyone else in her year, while the others were still sitting up late and calling it fun. Once in, the chip stayed.
 
 In the lobby of the tower, a wall three floors high showed a single line, renewed each dawn. *Last night the city slept for 8 hours and 6 minutes.* Beneath it, in letters small enough to seem modest, was the only thing the company had ever said in public about its work. *The soft software gives you a good night's sleep.*
 
@@ -59,15 +59,21 @@ Inside the tower they knew a little more. It was given to every new engineer in 
 
 The chip listened. A brain makes waves all day and all night, small and regular, like the surface of a harbour. A tired mind makes one kind and a sleeping mind another. The soft software in the chip learnt its wearer's waves, and at eleven it began, very gently, to give them back a little slower than they came. The mind followed it down, as a child's breathing follows its mother's. The pattern it played was called a sequence. No two people had the same one. What settled one wearer would have kept another awake till morning, and finding the right sequence for each of five million people was the whole art of the company.
 
-"So it's a lullaby," said **Noor**. She was the newest junior on the fourth floor, and she had asked Eva to go over it again.
+"So it's a lullaby," said **Noor**. She was the newest junior on the fourth floor, and it was her second week.
 
-"More or less."
+Eva considered it. It was better than anything in the talk.
 
-"And that's all it is?"
+"Yes," she said. "That's exactly what it is. I shall use that."
 
-"That's what it is," said Eva.
+Noor looked pleased, and tried not to show it. She was quick. Eva had thought so on her first morning, and was glad to be right.
 
-It was the answer she had been given herself, in the same room, four years before.
+"Bring your chair round," said Eva. "I'll show you the queue."
+
+She showed her: how an item came up, what the size meant and what the age meant, when to press, and when to stop and ask. She did the first five herself, slowly. Then she had Noor do twenty while she watched, and twenty more. It was how Eva taught everything. You learnt a job by doing it properly a great many times, and the reasons could be had afterwards by anyone who wanted them.
+
+"Ask me whatever you like," she said, and meant it. "I'm only over there."
+
+By the Friday Noor was clearing forty an hour, and getting none of them wrong.
 
 ---
 
